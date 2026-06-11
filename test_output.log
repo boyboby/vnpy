@@ -1,0 +1,655 @@
+================================================================================
+ V12.0 实际数据测试 - 股票AI预测系统
+================================================================================
+
+📦 导入模块...
+✅ 配置文件加载成功（优化版 v11.0）
+   ✅ 配置文件加载成功
+   ✅ 数据加载模块加载成功
+   ✅ 特征工程模块加载成功
+   ✅ 模型模块加载成功（V12.0 - 全面优化版）
+   ✅ 风险管理模块加载成功
+
+✅ Boruta 已安装
+✅ DEAP (遗传算法) 已安装
+✅ Optuna (贝叶斯优化) 已安装
+
+📋 测试股票列表: ['sh.600036', 'sh.600519', 'sz.000858', 'sz.002594', 'sh.601318']
+
+📊 加载测试数据（5 只股票，最近 12 个月）...
+login success!
+✅ baostock 登录成功
+   清除旧缓存...
+
+   [1/5] 处理 sh.600036...
+      从baostock获取 sh.600036... ✅ 获取 241 条真实数据
+      获取到 241 条数据
+      调用 prepare_features()...
+      返回值: X.shape=(138, 122), y_2d.shape=(138,)
+      ✅ 特征工程完成：138 样本，122 特征
+         y_2d: mean=-0.0014, std=0.0145
+         y_5d_max: mean=0.0171, std=0.0132
+
+   [2/5] 处理 sh.600519...
+      从baostock获取 sh.600519... ✅ 获取 241 条真实数据
+      获取到 241 条数据
+      调用 prepare_features()...
+      返回值: X.shape=(138, 122), y_2d.shape=(138,)
+      ✅ 特征工程完成：138 样本，122 特征
+         y_2d: mean=-0.0005, std=0.0185
+         y_5d_max: mean=0.0211, std=0.0257
+
+   [3/5] 处理 sz.000858...
+      从baostock获取 sz.000858... ✅ 获取 241 条真实数据
+      获取到 241 条数据
+      调用 prepare_features()...
+      返回值: X.shape=(138, 122), y_2d.shape=(138,)
+      ✅ 特征工程完成：138 样本，122 特征
+         y_2d: mean=-0.0031, std=0.0168
+         y_5d_max: mean=0.0159, std=0.0191
+
+   [4/5] 处理 sz.002594...
+      从baostock获取 sz.002594... ✅ 获取 241 条真实数据
+      获取到 241 条数据
+      调用 prepare_features()...
+      返回值: X.shape=(138, 122), y_2d.shape=(138,)
+      ✅ 特征工程完成：138 样本，122 特征
+         y_2d: mean=-0.0003, std=0.0231
+         y_5d_max: mean=0.0301, std=0.0272
+
+   [5/5] 处理 sh.601318...
+      从baostock获取 sh.601318... ✅ 获取 241 条真实数据
+      获取到 241 条数据
+      调用 prepare_features()...
+      返回值: X.shape=(138, 122), y_2d.shape=(138,)
+      ✅ 特征工程完成：138 样本，122 特征
+         y_2d: mean=-0.0003, std=0.0239
+         y_5d_max: mean=0.0299, std=0.0248
+
+✅ 数据加载完成：成功 5/5 只股票
+
+================================================================================
+开始测试 V12 高级功能
+================================================================================
+
+================================================================================
+测试 1: 高级特征选择（Boruta / 遗传算法）
+================================================================================
+
+使用股票 sh.600036 的数据：138 样本，122 特征
+
+   [1.1] Boruta特征选择...
+🔍 使用Boruta进行特征选择...
+✅ Boruta选择完成：122 → 0 个特征
+      ✅ Boruta选择完成
+         原始特征: 122
+         选择后: 0
+         选择比例: 0.0%
+         耗时: 2.1秒
+
+   [1.2] 遗传算法特征选择...
+🧬 使用遗传算法进行特征选择...
+✅ 遗传算法选择完成：122 → 42 个特征
+      ✅ 遗传算法选择完成
+         原始特征: 122
+         选择后: 42
+         选择比例: 34.4%
+         耗时: 8.9秒
+
+   [1.3] 自动选择方法（'auto'）...
+      ✅ 自动选择方法配置成功
+         方法: auto
+         已安装 Boruta: True
+         已安装遗传算法: True
+
+✅ 特征选择测试完成
+
+================================================================================
+测试 2: 贝叶斯超参数优化（Optuna）
+================================================================================
+
+使用股票 sh.600036 的数据：138 样本，122 特征
+（为了减少时间，使用部分数据）
+
+   [2.1] 优化 Random Forest...
+🎯 开始Random Forest贝叶斯优化...
+[I 2026-04-29 17:31:21,455] A new study created in memory with name: no-name-5754ba42-a781-4664-b99e-f9f62d2425f7
+[I 2026-04-29 17:31:23,843] Trial 6 finished with value: -0.3088054761822426 and parameters: {'n_estimators': 87, 'max_depth': 27, 'min_samples_split': 2, 'min_samples_leaf': 2, 'max_features': 'sqrt', 'bootstrap': True}. Best is trial 6 with value: -0.3088054761822426.
+[I 2026-04-29 17:31:23,860] Trial 0 finished with value: -0.8607152940627252 and parameters: {'n_estimators': 77, 'max_depth': 10, 'min_samples_split': 8, 'min_samples_leaf': 1, 'max_features': 'sqrt', 'bootstrap': False}. Best is trial 6 with value: -0.3088054761822426.
+[I 2026-04-29 17:31:23,958] Trial 1 finished with value: -0.17623960571463612 and parameters: {'n_estimators': 440, 'max_depth': 17, 'min_samples_split': 6, 'min_samples_leaf': 9, 'max_features': 'log2', 'bootstrap': False}. Best is trial 1 with value: -0.17623960571463612.
+[I 2026-04-29 17:31:23,982] Trial 4 finished with value: -0.24071956978033113 and parameters: {'n_estimators': 105, 'max_depth': 13, 'min_samples_split': 2, 'min_samples_leaf': 4, 'max_features': 'log2', 'bootstrap': False}. Best is trial 1 with value: -0.17623960571463612.
+[I 2026-04-29 17:31:24,221] Trial 2 finished with value: -0.5407724057437177 and parameters: {'n_estimators': 201, 'max_depth': 21, 'min_samples_split': 19, 'min_samples_leaf': 2, 'max_features': 'sqrt', 'bootstrap': False}. Best is trial 1 with value: -0.17623960571463612.
+[I 2026-04-29 17:31:24,259] Trial 3 finished with value: -0.90486650199843 and parameters: {'n_estimators': 199, 'max_depth': 6, 'min_samples_split': 19, 'min_samples_leaf': 9, 'max_features': None, 'bootstrap': False}. Best is trial 1 with value: -0.17623960571463612.
+[I 2026-04-29 17:31:24,283] Trial 5 finished with value: -0.28455708627418747 and parameters: {'n_estimators': 465, 'max_depth': 6, 'min_samples_split': 8, 'min_samples_leaf': 2, 'max_features': 'sqrt', 'bootstrap': True}. Best is trial 1 with value: -0.17623960571463612.
+[I 2026-04-29 17:31:24,388] Trial 7 finished with value: -0.10523653717885868 and parameters: {'n_estimators': 362, 'max_depth': 5, 'min_samples_split': 4, 'min_samples_leaf': 7, 'max_features': 'log2', 'bootstrap': True}. Best is trial 7 with value: -0.10523653717885868.
+[I 2026-04-29 17:31:24,552] Trial 8 finished with value: -0.24814825363480977 and parameters: {'n_estimators': 191, 'max_depth': 9, 'min_samples_split': 18, 'min_samples_leaf': 5, 'max_features': None, 'bootstrap': True}. Best is trial 7 with value: -0.10523653717885868.
+[I 2026-04-29 17:31:24,591] Trial 11 finished with value: -0.2487102082850338 and parameters: {'n_estimators': 59, 'max_depth': 30, 'min_samples_split': 14, 'min_samples_leaf': 8, 'max_features': 'sqrt', 'bootstrap': False}. Best is trial 7 with value: -0.10523653717885868.
+[I 2026-04-29 17:31:24,652] Trial 9 finished with value: -1.26847395424967 and parameters: {'n_estimators': 135, 'max_depth': 29, 'min_samples_split': 19, 'min_samples_leaf': 5, 'max_features': None, 'bootstrap': False}. Best is trial 7 with value: -0.10523653717885868.
+[I 2026-04-29 17:31:25,073] Trial 10 finished with value: -1.2554858008188559 and parameters: {'n_estimators': 281, 'max_depth': 26, 'min_samples_split': 14, 'min_samples_leaf': 6, 'max_features': None, 'bootstrap': False}. Best is trial 7 with value: -0.10523653717885868.
+[I 2026-04-29 17:31:25,423] Trial 12 finished with value: -1.4653747559397026 and parameters: {'n_estimators': 278, 'max_depth': 14, 'min_samples_split': 18, 'min_samples_leaf': 2, 'max_features': None, 'bootstrap': False}. Best is trial 7 with value: -0.10523653717885868.
+[I 2026-04-29 17:31:25,574] Trial 16 finished with value: -0.11279282772102173 and parameters: {'n_estimators': 127, 'max_depth': 11, 'min_samples_split': 18, 'min_samples_leaf': 6, 'max_features': 'sqrt', 'bootstrap': True}. Best is trial 7 with value: -0.10523653717885868.
+[I 2026-04-29 17:31:25,604] Trial 15 finished with value: -0.11696325834238815 and parameters: {'n_estimators': 274, 'max_depth': 28, 'min_samples_split': 4, 'min_samples_leaf': 10, 'max_features': 'sqrt', 'bootstrap': True}. Best is trial 7 with value: -0.10523653717885868.
+[I 2026-04-29 17:31:25,713] Trial 13 finished with value: -0.3479454612387312 and parameters: {'n_estimators': 434, 'max_depth': 16, 'min_samples_split': 13, 'min_samples_leaf': 4, 'max_features': None, 'bootstrap': True}. Best is trial 7 with value: -0.10523653717885868.
+[I 2026-04-29 17:31:25,804] Trial 17 finished with value: -0.10391385202365695 and parameters: {'n_estimators': 355, 'max_depth': 20, 'min_samples_split': 13, 'min_samples_leaf': 7, 'max_features': 'log2', 'bootstrap': True}. Best is trial 17 with value: -0.10391385202365695.
+[I 2026-04-29 17:31:25,990] Trial 18 finished with value: -0.1077215857342196 and parameters: {'n_estimators': 409, 'max_depth': 18, 'min_samples_split': 6, 'min_samples_leaf': 7, 'max_features': 'log2', 'bootstrap': True}. Best is trial 17 with value: -0.10391385202365695.
+[I 2026-04-29 17:31:26,088] Trial 19 finished with value: -0.0783391493966014 and parameters: {'n_estimators': 423, 'max_depth': 18, 'min_samples_split': 5, 'min_samples_leaf': 10, 'max_features': 'log2', 'bootstrap': True}. Best is trial 19 with value: -0.0783391493966014.
+[I 2026-04-29 17:31:26,188] Trial 14 finished with value: -1.2208016357900695 and parameters: {'n_estimators': 480, 'max_depth': 16, 'min_samples_split': 9, 'min_samples_leaf': 6, 'max_features': None, 'bootstrap': False}. Best is trial 19 with value: -0.0783391493966014.
+[I 2026-04-29 17:31:26,213] Trial 20 finished with value: -0.07739569289126373 and parameters: {'n_estimators': 410, 'max_depth': 21, 'min_samples_split': 6, 'min_samples_leaf': 10, 'max_features': 'log2', 'bootstrap': True}. Best is trial 20 with value: -0.07739569289126373.
+[I 2026-04-29 17:31:26,351] Trial 21 finished with value: -0.10524717483029862 and parameters: {'n_estimators': 366, 'max_depth': 6, 'min_samples_split': 13, 'min_samples_leaf': 7, 'max_features': 'log2', 'bootstrap': True}. Best is trial 20 with value: -0.07739569289126373.
+[I 2026-04-29 17:31:26,417] Trial 22 finished with value: -0.09319904812688022 and parameters: {'n_estimators': 396, 'max_depth': 3, 'min_samples_split': 13, 'min_samples_leaf': 7, 'max_features': 'log2', 'bootstrap': True}. Best is trial 20 with value: -0.07739569289126373.
+[I 2026-04-29 17:31:26,525] Trial 23 finished with value: -0.0919830857557764 and parameters: {'n_estimators': 375, 'max_depth': 3, 'min_samples_split': 11, 'min_samples_leaf': 7, 'max_features': 'log2', 'bootstrap': True}. Best is trial 20 with value: -0.07739569289126373.
+[I 2026-04-29 17:31:26,563] Trial 24 finished with value: -0.09242797914566074 and parameters: {'n_estimators': 370, 'max_depth': 3, 'min_samples_split': 11, 'min_samples_leaf': 7, 'max_features': 'log2', 'bootstrap': True}. Best is trial 20 with value: -0.07739569289126373.
+[I 2026-04-29 17:31:26,639] Trial 25 finished with value: -0.09124107883287835 and parameters: {'n_estimators': 349, 'max_depth': 3, 'min_samples_split': 11, 'min_samples_leaf': 7, 'max_features': 'log2', 'bootstrap': True}. Best is trial 20 with value: -0.07739569289126373.
+[I 2026-04-29 17:31:26,764] Trial 26 finished with value: -0.07127326492325503 and parameters: {'n_estimators': 355, 'max_depth': 22, 'min_samples_split': 11, 'min_samples_leaf': 10, 'max_features': 'log2', 'bootstrap': True}. Best is trial 26 with value: -0.07127326492325503.
+[I 2026-04-29 17:31:26,801] Trial 27 finished with value: -0.07127326492325503 and parameters: {'n_estimators': 355, 'max_depth': 22, 'min_samples_split': 11, 'min_samples_leaf': 10, 'max_features': 'log2', 'bootstrap': True}. Best is trial 26 with value: -0.07127326492325503.
+[I 2026-04-29 17:31:26,851] Trial 28 finished with value: -0.07224915612342626 and parameters: {'n_estimators': 363, 'max_depth': 22, 'min_samples_split': 12, 'min_samples_leaf': 10, 'max_features': 'log2', 'bootstrap': True}. Best is trial 26 with value: -0.07127326492325503.
+[I 2026-04-29 17:31:26,972] Trial 29 finished with value: -0.07062642066197895 and parameters: {'n_estimators': 348, 'max_depth': 22, 'min_samples_split': 11, 'min_samples_leaf': 10, 'max_features': 'log2', 'bootstrap': True}. Best is trial 29 with value: -0.07062642066197895.
+[I 2026-04-29 17:31:27,086] Trial 31 finished with value: -0.06948881935516542 and parameters: {'n_estimators': 320, 'max_depth': 21, 'min_samples_split': 10, 'min_samples_leaf': 10, 'max_features': 'log2', 'bootstrap': True}. Best is trial 31 with value: -0.06948881935516542.
+[I 2026-04-29 17:31:27,160] Trial 30 finished with value: -0.07537823216030722 and parameters: {'n_estimators': 398, 'max_depth': 24, 'min_samples_split': 10, 'min_samples_leaf': 10, 'max_features': 'log2', 'bootstrap': True}. Best is trial 31 with value: -0.06948881935516542.
+[I 2026-04-29 17:31:27,180] Trial 32 finished with value: -0.069933021086045 and parameters: {'n_estimators': 316, 'max_depth': 23, 'min_samples_split': 10, 'min_samples_leaf': 10, 'max_features': 'log2', 'bootstrap': True}. Best is trial 31 with value: -0.06948881935516542.
+[I 2026-04-29 17:31:27,277] Trial 33 finished with value: -0.07141899790397906 and parameters: {'n_estimators': 330, 'max_depth': 23, 'min_samples_split': 6, 'min_samples_leaf': 10, 'max_features': 'log2', 'bootstrap': True}. Best is trial 31 with value: -0.06948881935516542.
+[I 2026-04-29 17:31:27,342] Trial 34 finished with value: -0.07004949065219816 and parameters: {'n_estimators': 319, 'max_depth': 24, 'min_samples_split': 6, 'min_samples_leaf': 10, 'max_features': 'log2', 'bootstrap': True}. Best is trial 31 with value: -0.06948881935516542.
+[I 2026-04-29 17:31:27,428] Trial 36 finished with value: -0.07955857523719294 and parameters: {'n_estimators': 315, 'max_depth': 24, 'min_samples_split': 16, 'min_samples_leaf': 9, 'max_features': 'log2', 'bootstrap': True}. Best is trial 31 with value: -0.06948881935516542.
+[I 2026-04-29 17:31:27,460] Trial 35 finished with value: -0.08251892277246113 and parameters: {'n_estimators': 326, 'max_depth': 24, 'min_samples_split': 16, 'min_samples_leaf': 9, 'max_features': 'log2', 'bootstrap': True}. Best is trial 31 with value: -0.06948881935516542.
+[I 2026-04-29 17:31:27,551] Trial 37 finished with value: -0.08182283380414823 and parameters: {'n_estimators': 300, 'max_depth': 24, 'min_samples_split': 9, 'min_samples_leaf': 9, 'max_features': 'log2', 'bootstrap': True}. Best is trial 31 with value: -0.06948881935516542.
+[I 2026-04-29 17:31:27,615] Trial 38 finished with value: -0.08038704709105897 and parameters: {'n_estimators': 314, 'max_depth': 25, 'min_samples_split': 9, 'min_samples_leaf': 9, 'max_features': 'log2', 'bootstrap': True}. Best is trial 31 with value: -0.06948881935516542.
+[I 2026-04-29 17:31:27,664] Trial 39 finished with value: -0.08038704709105897 and parameters: {'n_estimators': 314, 'max_depth': 24, 'min_samples_split': 16, 'min_samples_leaf': 9, 'max_features': 'log2', 'bootstrap': True}. Best is trial 31 with value: -0.06948881935516542.
+[I 2026-04-29 17:31:27,735] Trial 40 finished with value: -0.08182283380414823 and parameters: {'n_estimators': 300, 'max_depth': 24, 'min_samples_split': 9, 'min_samples_leaf': 9, 'max_features': 'log2', 'bootstrap': True}. Best is trial 31 with value: -0.06948881935516542.
+[I 2026-04-29 17:31:27,790] Trial 41 finished with value: -0.07979385464112809 and parameters: {'n_estimators': 311, 'max_depth': 25, 'min_samples_split': 9, 'min_samples_leaf': 9, 'max_features': 'log2', 'bootstrap': True}. Best is trial 31 with value: -0.06948881935516542.
+[I 2026-04-29 17:31:27,877] Trial 42 finished with value: -0.07979385464112809 and parameters: {'n_estimators': 311, 'max_depth': 24, 'min_samples_split': 8, 'min_samples_leaf': 9, 'max_features': 'log2', 'bootstrap': True}. Best is trial 31 with value: -0.06948881935516542.
+[I 2026-04-29 17:31:27,957] Trial 44 finished with value: -0.0857434063928082 and parameters: {'n_estimators': 221, 'max_depth': 19, 'min_samples_split': 8, 'min_samples_leaf': 8, 'max_features': 'log2', 'bootstrap': True}. Best is trial 31 with value: -0.06948881935516542.
+[I 2026-04-29 17:31:28,007] Trial 43 finished with value: -0.07617729739865194 and parameters: {'n_estimators': 242, 'max_depth': 25, 'min_samples_split': 8, 'min_samples_leaf': 9, 'max_features': 'log2', 'bootstrap': True}. Best is trial 31 with value: -0.06948881935516542.
+[I 2026-04-29 17:31:28,043] Trial 45 finished with value: -0.08067263262631623 and parameters: {'n_estimators': 237, 'max_depth': 26, 'min_samples_split': 8, 'min_samples_leaf': 8, 'max_features': 'log2', 'bootstrap': True}. Best is trial 31 with value: -0.06948881935516542.
+[I 2026-04-29 17:31:28,084] Trial 46 finished with value: -0.08209132964053063 and parameters: {'n_estimators': 242, 'max_depth': 20, 'min_samples_split': 7, 'min_samples_leaf': 8, 'max_features': 'log2', 'bootstrap': True}. Best is trial 31 with value: -0.06948881935516542.
+[I 2026-04-29 17:31:28,109] Trial 47 finished with value: -0.0823841509360373 and parameters: {'n_estimators': 244, 'max_depth': 19, 'min_samples_split': 7, 'min_samples_leaf': 8, 'max_features': 'log2', 'bootstrap': True}. Best is trial 31 with value: -0.06948881935516542.
+[I 2026-04-29 17:31:28,156] Trial 48 finished with value: -0.0834059028277816 and parameters: {'n_estimators': 248, 'max_depth': 19, 'min_samples_split': 7, 'min_samples_leaf': 8, 'max_features': 'log2', 'bootstrap': True}. Best is trial 31 with value: -0.06948881935516542.
+[I 2026-04-29 17:31:28,183] Trial 49 finished with value: -0.08498438014796512 and parameters: {'n_estimators': 222, 'max_depth': 20, 'min_samples_split': 7, 'min_samples_leaf': 8, 'max_features': 'log2', 'bootstrap': True}. Best is trial 31 with value: -0.06948881935516542.
+✅ Random Forest优化完成
+   最优参数: {'n_estimators': 320, 'max_depth': 21, 'min_samples_split': 10, 'min_samples_leaf': 10, 'max_features': 'log2', 'bootstrap': True}
+   最优R²: -0.0695
+   试验次数: 50
+      ✅ RF优化完成
+         最优R²: -0.0695
+         最优参数: {'n_estimators': 320, 'max_depth': 21, 'min_samples_split': 10, 'min_samples_leaf': 10, 'max_features': 'log2', 'bootstrap': True}
+         耗时: 6.7秒
+
+   [2.2] 优化 Gradient Boosting...
+🎯 开始Gradient Boosting贝叶斯优化...
+[I 2026-04-29 17:31:28,185] A new study created in memory with name: no-name-218fcd87-7a98-4b03-9956-83659ac50b55
+[I 2026-04-29 17:31:28,824] Trial 2 finished with value: -1.4952033302987715 and parameters: {'n_estimators': 430, 'max_depth': 8, 'learning_rate': 0.16772560846894266, 'subsample': 0.6546046838890188, 'min_samples_split': 10, 'min_samples_leaf': 1, 'loss': 'squared_error'}. Best is trial 2 with value: -1.4952033302987715.
+[I 2026-04-29 17:31:28,862] Trial 1 finished with value: -1.2007758692735766 and parameters: {'n_estimators': 215, 'max_depth': 11, 'learning_rate': 0.09933655260965772, 'subsample': 0.6073851083466001, 'min_samples_split': 9, 'min_samples_leaf': 5, 'loss': 'squared_error'}. Best is trial 1 with value: -1.2007758692735766.
+[I 2026-04-29 17:31:29,162] Trial 0 finished with value: -0.7668936175247199 and parameters: {'n_estimators': 409, 'max_depth': 15, 'learning_rate': 0.06494102766743372, 'subsample': 0.6877640477126679, 'min_samples_split': 7, 'min_samples_leaf': 7, 'loss': 'huber'}. Best is trial 0 with value: -0.7668936175247199.
+[I 2026-04-29 17:31:29,635] Trial 7 finished with value: -1.49594254160514 and parameters: {'n_estimators': 115, 'max_depth': 11, 'learning_rate': 0.18696153946666216, 'subsample': 0.9081851064759285, 'min_samples_split': 17, 'min_samples_leaf': 3, 'loss': 'squared_error'}. Best is trial 0 with value: -0.7668936175247199.
+[I 2026-04-29 17:31:29,706] Trial 3 finished with value: -0.39535206821518315 and parameters: {'n_estimators': 410, 'max_depth': 13, 'learning_rate': 0.07262261604986127, 'subsample': 0.8142517640298913, 'min_samples_split': 19, 'min_samples_leaf': 4, 'loss': 'absolute_error'}. Best is trial 3 with value: -0.39535206821518315.
+[I 2026-04-29 17:31:30,136] Trial 5 finished with value: -1.225355657851648 and parameters: {'n_estimators': 398, 'max_depth': 13, 'learning_rate': 0.19684223198733383, 'subsample': 0.7918237318080034, 'min_samples_split': 4, 'min_samples_leaf': 6, 'loss': 'squared_error'}. Best is trial 3 with value: -0.39535206821518315.
+[I 2026-04-29 17:31:30,292] Trial 4 finished with value: -1.0836586574870963 and parameters: {'n_estimators': 113, 'max_depth': 11, 'learning_rate': 0.06745811414464466, 'subsample': 0.9729876172726243, 'min_samples_split': 8, 'min_samples_leaf': 7, 'loss': 'squared_error'}. Best is trial 3 with value: -0.39535206821518315.
+[I 2026-04-29 17:31:30,627] Trial 8 finished with value: -0.5250678601969088 and parameters: {'n_estimators': 178, 'max_depth': 13, 'learning_rate': 0.06550331412386123, 'subsample': 0.9230881129676026, 'min_samples_split': 11, 'min_samples_leaf': 9, 'loss': 'huber'}. Best is trial 3 with value: -0.39535206821518315.
+[I 2026-04-29 17:31:30,683] Trial 6 finished with value: -0.4280884770826019 and parameters: {'n_estimators': 452, 'max_depth': 3, 'learning_rate': 0.011299809859690077, 'subsample': 0.8605834806493172, 'min_samples_split': 2, 'min_samples_leaf': 8, 'loss': 'huber'}. Best is trial 3 with value: -0.39535206821518315.
+[I 2026-04-29 17:31:31,135] Trial 10 finished with value: -0.4211086835638001 and parameters: {'n_estimators': 95, 'max_depth': 9, 'learning_rate': 0.24054243025404617, 'subsample': 0.998523154481349, 'min_samples_split': 14, 'min_samples_leaf': 2, 'loss': 'huber'}. Best is trial 3 with value: -0.39535206821518315.
+[I 2026-04-29 17:31:31,559] Trial 13 finished with value: -0.9423926222557362 and parameters: {'n_estimators': 69, 'max_depth': 9, 'learning_rate': 0.19290322958692463, 'subsample': 0.6758317661043312, 'min_samples_split': 19, 'min_samples_leaf': 9, 'loss': 'squared_error'}. Best is trial 3 with value: -0.39535206821518315.
+[I 2026-04-29 17:31:31,595] Trial 11 finished with value: -0.4924425384992057 and parameters: {'n_estimators': 311, 'max_depth': 9, 'learning_rate': 0.1640594955352766, 'subsample': 0.6582666556916569, 'min_samples_split': 11, 'min_samples_leaf': 1, 'loss': 'absolute_error'}. Best is trial 3 with value: -0.39535206821518315.
+[I 2026-04-29 17:31:31,702] Trial 14 finished with value: -0.07517904961097817 and parameters: {'n_estimators': 76, 'max_depth': 11, 'learning_rate': 0.011064013806271991, 'subsample': 0.7661246574941974, 'min_samples_split': 20, 'min_samples_leaf': 9, 'loss': 'huber'}. Best is trial 14 with value: -0.07517904961097817.
+[I 2026-04-29 17:31:31,720] Trial 12 finished with value: -1.231099414244394 and parameters: {'n_estimators': 207, 'max_depth': 10, 'learning_rate': 0.15543087645996398, 'subsample': 0.8989192911931188, 'min_samples_split': 7, 'min_samples_leaf': 10, 'loss': 'squared_error'}. Best is trial 14 with value: -0.07517904961097817.
+[I 2026-04-29 17:31:31,892] Trial 9 finished with value: -0.3318995706818122 and parameters: {'n_estimators': 448, 'max_depth': 8, 'learning_rate': 0.05185087666569387, 'subsample': 0.833021919894937, 'min_samples_split': 8, 'min_samples_leaf': 1, 'loss': 'absolute_error'}. Best is trial 14 with value: -0.07517904961097817.
+[I 2026-04-29 17:31:32,215] Trial 16 finished with value: -1.068893022588458 and parameters: {'n_estimators': 242, 'max_depth': 4, 'learning_rate': 0.05225643699145332, 'subsample': 0.9111369509926976, 'min_samples_split': 4, 'min_samples_leaf': 3, 'loss': 'squared_error'}. Best is trial 14 with value: -0.07517904961097817.
+[I 2026-04-29 17:31:32,298] Trial 15 finished with value: -0.35663085765737823 and parameters: {'n_estimators': 248, 'max_depth': 7, 'learning_rate': 0.13162204025657062, 'subsample': 0.8689960227348812, 'min_samples_split': 20, 'min_samples_leaf': 10, 'loss': 'absolute_error'}. Best is trial 14 with value: -0.07517904961097817.
+[I 2026-04-29 17:31:32,789] Trial 17 finished with value: -0.2892071850774585 and parameters: {'n_estimators': 333, 'max_depth': 6, 'learning_rate': 0.024212721268357888, 'subsample': 0.7661178566317665, 'min_samples_split': 20, 'min_samples_leaf': 4, 'loss': 'absolute_error'}. Best is trial 14 with value: -0.07517904961097817.
+[I 2026-04-29 17:31:32,962] Trial 18 finished with value: -0.18687614557282176 and parameters: {'n_estimators': 319, 'max_depth': 5, 'learning_rate': 0.013224682212495623, 'subsample': 0.7885346692411561, 'min_samples_split': 16, 'min_samples_leaf': 3, 'loss': 'absolute_error'}. Best is trial 14 with value: -0.07517904961097817.
+[I 2026-04-29 17:31:33,172] Trial 19 finished with value: -0.24687773629402207 and parameters: {'n_estimators': 319, 'max_depth': 6, 'learning_rate': 0.021792069386233112, 'subsample': 0.7728229538422973, 'min_samples_split': 15, 'min_samples_leaf': 3, 'loss': 'absolute_error'}. Best is trial 14 with value: -0.07517904961097817.
+[I 2026-04-29 17:31:33,607] Trial 20 finished with value: -0.27411064989592276 and parameters: {'n_estimators': 325, 'max_depth': 6, 'learning_rate': 0.024093012990620118, 'subsample': 0.7710446221031618, 'min_samples_split': 19, 'min_samples_leaf': 4, 'loss': 'absolute_error'}. Best is trial 14 with value: -0.07517904961097817.
+[I 2026-04-29 17:31:33,708] Trial 21 finished with value: -0.2927784917918365 and parameters: {'n_estimators': 325, 'max_depth': 6, 'learning_rate': 0.02615759481870849, 'subsample': 0.7752396627052333, 'min_samples_split': 20, 'min_samples_leaf': 4, 'loss': 'absolute_error'}. Best is trial 14 with value: -0.07517904961097817.
+[I 2026-04-29 17:31:33,987] Trial 22 finished with value: -0.29534622510603575 and parameters: {'n_estimators': 302, 'max_depth': 6, 'learning_rate': 0.026151205542957575, 'subsample': 0.755181000914507, 'min_samples_split': 14, 'min_samples_leaf': 4, 'loss': 'absolute_error'}. Best is trial 14 with value: -0.07517904961097817.
+[I 2026-04-29 17:31:34,402] Trial 23 finished with value: -0.20600114673241077 and parameters: {'n_estimators': 302, 'max_depth': 6, 'learning_rate': 0.010640093797872615, 'subsample': 0.7538346779350167, 'min_samples_split': 14, 'min_samples_leaf': 5, 'loss': 'absolute_error'}. Best is trial 14 with value: -0.07517904961097817.
+[I 2026-04-29 17:31:34,453] Trial 24 finished with value: -0.14548536344333307 and parameters: {'n_estimators': 321, 'max_depth': 5, 'learning_rate': 0.012791006654954246, 'subsample': 0.7527919053963277, 'min_samples_split': 15, 'min_samples_leaf': 5, 'loss': 'absolute_error'}. Best is trial 14 with value: -0.07517904961097817.
+[I 2026-04-29 17:31:34,847] Trial 25 finished with value: -0.2006657622880267 and parameters: {'n_estimators': 334, 'max_depth': 5, 'learning_rate': 0.012516494979485785, 'subsample': 0.7418552328488836, 'min_samples_split': 15, 'min_samples_leaf': 5, 'loss': 'absolute_error'}. Best is trial 14 with value: -0.07517904961097817.
+[I 2026-04-29 17:31:34,997] Trial 27 finished with value: -0.1861347003819458 and parameters: {'n_estimators': 155, 'max_depth': 5, 'learning_rate': 0.010091063577395957, 'subsample': 0.7348075522315578, 'min_samples_split': 14, 'min_samples_leaf': 5, 'loss': 'huber'}. Best is trial 14 with value: -0.07517904961097817.
+[I 2026-04-29 17:31:35,345] Trial 26 finished with value: -0.38024463103641026 and parameters: {'n_estimators': 340, 'max_depth': 6, 'learning_rate': 0.010115158372194274, 'subsample': 0.7407748103177315, 'min_samples_split': 15, 'min_samples_leaf': 5, 'loss': 'huber'}. Best is trial 14 with value: -0.07517904961097817.
+[I 2026-04-29 17:31:35,598] Trial 28 finished with value: -0.22377416123680774 and parameters: {'n_estimators': 354, 'max_depth': 5, 'learning_rate': 0.010843815991730755, 'subsample': 0.740643858557778, 'min_samples_split': 15, 'min_samples_leaf': 5, 'loss': 'absolute_error'}. Best is trial 14 with value: -0.07517904961097817.
+[I 2026-04-29 17:31:36,065] Trial 29 finished with value: -0.404485920946768 and parameters: {'n_estimators': 367, 'max_depth': 4, 'learning_rate': 0.010114684378885495, 'subsample': 0.7028867523606194, 'min_samples_split': 15, 'min_samples_leaf': 6, 'loss': 'huber'}. Best is trial 14 with value: -0.07517904961097817.
+[I 2026-04-29 17:31:36,433] Trial 31 finished with value: -0.3936591993833712 and parameters: {'n_estimators': 358, 'max_depth': 4, 'learning_rate': 0.010045683942484437, 'subsample': 0.7228243324570209, 'min_samples_split': 16, 'min_samples_leaf': 6, 'loss': 'huber'}. Best is trial 14 with value: -0.07517904961097817.
+[I 2026-04-29 17:31:36,450] Trial 32 finished with value: -0.25935317177117856 and parameters: {'n_estimators': 155, 'max_depth': 4, 'learning_rate': 0.015688473423932557, 'subsample': 0.7190701156601759, 'min_samples_split': 16, 'min_samples_leaf': 7, 'loss': 'huber'}. Best is trial 14 with value: -0.07517904961097817.
+[I 2026-04-29 17:31:36,791] Trial 34 finished with value: -0.28616108226712395 and parameters: {'n_estimators': 155, 'max_depth': 3, 'learning_rate': 0.01678546672890937, 'subsample': 0.7149763590562979, 'min_samples_split': 12, 'min_samples_leaf': 6, 'loss': 'huber'}. Best is trial 14 with value: -0.07517904961097817.
+[I 2026-04-29 17:31:36,811] Trial 30 finished with value: -0.6921934791829147 and parameters: {'n_estimators': 498, 'max_depth': 4, 'learning_rate': 0.010325229378300714, 'subsample': 0.724787109432411, 'min_samples_split': 16, 'min_samples_leaf': 2, 'loss': 'huber'}. Best is trial 14 with value: -0.07517904961097817.
+[I 2026-04-29 17:31:37,081] Trial 35 finished with value: -0.3117075009460987 and parameters: {'n_estimators': 155, 'max_depth': 3, 'learning_rate': 0.01710016462345831, 'subsample': 0.7049182534094515, 'min_samples_split': 12, 'min_samples_leaf': 6, 'loss': 'huber'}. Best is trial 14 with value: -0.07517904961097817.
+[I 2026-04-29 17:31:37,138] Trial 33 finished with value: -0.48422448661738043 and parameters: {'n_estimators': 368, 'max_depth': 3, 'learning_rate': 0.01611904384602241, 'subsample': 0.717456499398372, 'min_samples_split': 16, 'min_samples_leaf': 6, 'loss': 'huber'}. Best is trial 14 with value: -0.07517904961097817.
+[I 2026-04-29 17:31:37,306] Trial 36 finished with value: -0.30383745735969453 and parameters: {'n_estimators': 154, 'max_depth': 15, 'learning_rate': 0.01679055982192637, 'subsample': 0.7084582364734182, 'min_samples_split': 12, 'min_samples_leaf': 7, 'loss': 'huber'}. Best is trial 14 with value: -0.07517904961097817.
+[I 2026-04-29 17:31:37,306] Trial 38 finished with value: -0.07345261929070757 and parameters: {'n_estimators': 50, 'max_depth': 3, 'learning_rate': 0.01644945769970421, 'subsample': 0.807291563481707, 'min_samples_split': 17, 'min_samples_leaf': 7, 'loss': 'huber'}. Best is trial 38 with value: -0.07345261929070757.
+[I 2026-04-29 17:31:37,423] Trial 37 finished with value: -0.325604677040444 and parameters: {'n_estimators': 160, 'max_depth': 15, 'learning_rate': 0.01757793163885955, 'subsample': 0.7019238888380153, 'min_samples_split': 12, 'min_samples_leaf': 7, 'loss': 'huber'}. Best is trial 38 with value: -0.07345261929070757.
+[I 2026-04-29 17:31:37,657] Trial 41 finished with value: -0.2410972366751475 and parameters: {'n_estimators': 51, 'max_depth': 14, 'learning_rate': 0.0355538483452846, 'subsample': 0.8102955474460908, 'min_samples_split': 18, 'min_samples_leaf': 8, 'loss': 'huber'}. Best is trial 38 with value: -0.07345261929070757.
+[I 2026-04-29 17:31:37,834] Trial 42 finished with value: -0.08653729782167037 and parameters: {'n_estimators': 63, 'max_depth': 15, 'learning_rate': 0.01375257691960401, 'subsample': 0.8132912384037962, 'min_samples_split': 18, 'min_samples_leaf': 8, 'loss': 'huber'}. Best is trial 38 with value: -0.07345261929070757.
+[I 2026-04-29 17:31:38,139] Trial 40 finished with value: -0.3921041745661422 and parameters: {'n_estimators': 263, 'max_depth': 12, 'learning_rate': 0.015520960808887041, 'subsample': 0.811128108521332, 'min_samples_split': 17, 'min_samples_leaf': 7, 'loss': 'huber'}. Best is trial 38 with value: -0.07345261929070757.
+[I 2026-04-29 17:31:38,208] Trial 39 finished with value: -0.5090110193249792 and parameters: {'n_estimators': 488, 'max_depth': 3, 'learning_rate': 0.016226017411282205, 'subsample': 0.8112187165500802, 'min_samples_split': 12, 'min_samples_leaf': 8, 'loss': 'huber'}. Best is trial 38 with value: -0.07345261929070757.
+[I 2026-04-29 17:31:38,231] Trial 44 finished with value: -0.23537529096249532 and parameters: {'n_estimators': 57, 'max_depth': 12, 'learning_rate': 0.03118774664955259, 'subsample': 0.6034962330976043, 'min_samples_split': 18, 'min_samples_leaf': 8, 'loss': 'huber'}. Best is trial 38 with value: -0.07345261929070757.
+[I 2026-04-29 17:31:38,332] Trial 45 finished with value: -0.27225693302996135 and parameters: {'n_estimators': 67, 'max_depth': 12, 'learning_rate': 0.034738956652426205, 'subsample': 0.6029651996232249, 'min_samples_split': 18, 'min_samples_leaf': 8, 'loss': 'huber'}. Best is trial 38 with value: -0.07345261929070757.
+[I 2026-04-29 17:31:38,376] Trial 43 finished with value: -0.6178693962807275 and parameters: {'n_estimators': 271, 'max_depth': 8, 'learning_rate': 0.03525208864141852, 'subsample': 0.6082395820526458, 'min_samples_split': 18, 'min_samples_leaf': 8, 'loss': 'huber'}. Best is trial 38 with value: -0.07345261929070757.
+[I 2026-04-29 17:31:38,395] Trial 46 finished with value: -0.24011786806731802 and parameters: {'n_estimators': 56, 'max_depth': 12, 'learning_rate': 0.034050222199390155, 'subsample': 0.8048566075038732, 'min_samples_split': 18, 'min_samples_leaf': 8, 'loss': 'huber'}. Best is trial 38 with value: -0.07345261929070757.
+[I 2026-04-29 17:31:38,521] Trial 47 finished with value: -0.3981233525409859 and parameters: {'n_estimators': 114, 'max_depth': 12, 'learning_rate': 0.03350436554951545, 'subsample': 0.6077814327142433, 'min_samples_split': 18, 'min_samples_leaf': 8, 'loss': 'huber'}. Best is trial 38 with value: -0.07345261929070757.
+[I 2026-04-29 17:31:38,568] Trial 48 finished with value: -0.12317576730226998 and parameters: {'n_estimators': 88, 'max_depth': 12, 'learning_rate': 0.013339762617003561, 'subsample': 0.8347879303165202, 'min_samples_split': 18, 'min_samples_leaf': 8, 'loss': 'huber'}. Best is trial 38 with value: -0.07345261929070757.
+[I 2026-04-29 17:31:38,649] Trial 49 finished with value: -0.12405599761513653 and parameters: {'n_estimators': 98, 'max_depth': 8, 'learning_rate': 0.012827770960416792, 'subsample': 0.8351044981439819, 'min_samples_split': 18, 'min_samples_leaf': 8, 'loss': 'huber'}. Best is trial 38 with value: -0.07345261929070757.
+✅ Gradient Boosting优化完成
+   最优参数: {'n_estimators': 50, 'max_depth': 3, 'learning_rate': 0.01644945769970421, 'subsample': 0.807291563481707, 'min_samples_split': 17, 'min_samples_leaf': 7, 'loss': 'huber'}
+   最优R²: -0.0735
+   试验次数: 50
+      ✅ GB优化完成
+         最优R²: -0.0735
+         最优参数: {'n_estimators': 50, 'max_depth': 3, 'learning_rate': 0.01644945769970421, 'subsample': 0.807291563481707, 'min_samples_split': 17, 'min_samples_leaf': 7, 'loss': 'huber'}
+         耗时: 10.5秒
+
+✅ 贝叶斯优化测试完成
+
+================================================================================
+测试 3: 完整模型训练（V12 + 所有高级功能）
+================================================================================
+
+[1/5] 训练模型 - sh.600036
+--------------------------------------------------------------------------------
+   开始训练...
+
+🔍 开始高级特征选择（方法: auto）...
+🔍 使用Boruta进行特征选择...
+✅ Boruta选择完成：122 → 2 个特征
+✅ 特征选择完成：122 → 2 个特征
+
+🔧 应用贝叶斯优化后的超参数...
+🏋️  开始训练模型...
+📦 创建模型版本：sh_600036_v20260429_173145
+✅ 模型训练完成
+   R² (2日): 0.8972
+   R² (5日最高): 0.9195
+   模型版本: 20260429_173145
+   性能得分: 0.9068
+
+
+   ✅ 训练完成（耗时 7.2秒）
+      R² (2日): 0.8972
+      R² (5日最高): 0.9195
+      R² (5日实际): 0.9259
+      版本: 20260429_173145
+      性能得分: 0.9068
+      特征选择: 122 → 2
+
+💾 保存模型（前缀: sh_600036）...
+✅ 模型已保存至 models_v12/sh.600036
+   版本: 20260429_173145
+   性能得分: 0.9067616967123406
+
+      模型已保存
+
+[2/5] 训练模型 - sh.600519
+--------------------------------------------------------------------------------
+   开始训练...
+
+🔍 开始高级特征选择（方法: auto）...
+🔍 使用Boruta进行特征选择...
+✅ Boruta选择完成：122 → 7 个特征
+✅ 特征选择完成：122 → 7 个特征
+
+🔧 应用贝叶斯优化后的超参数...
+🏋️  开始训练模型...
+📦 创建模型版本：sh_600519_v20260429_173153
+✅ 模型训练完成
+   R² (2日): 0.9617
+   R² (5日最高): 0.9858
+   模型版本: 20260429_173153
+   性能得分: 0.9710
+
+
+   ✅ 训练完成（耗时 7.4秒）
+      R² (2日): 0.9617
+      R² (5日最高): 0.9858
+      R² (5日实际): 0.9817
+      版本: 20260429_173153
+      性能得分: 0.9710
+      特征选择: 122 → 7
+
+💾 保存模型（前缀: sh_600519）...
+✅ 模型已保存至 models_v12/sh.600519
+   版本: 20260429_173153
+   性能得分: 0.9709587836701071
+
+      模型已保存
+
+[3/5] 训练模型 - sz.000858
+--------------------------------------------------------------------------------
+   开始训练...
+
+🔍 开始高级特征选择（方法: auto）...
+🔍 使用Boruta进行特征选择...
+✅ Boruta选择完成：122 → 3 个特征
+✅ 特征选择完成：122 → 3 个特征
+
+🔧 应用贝叶斯优化后的超参数...
+🏋️  开始训练模型...
+📦 创建模型版本：sz_000858_v20260429_173200
+✅ 模型训练完成
+   R² (2日): 0.9417
+   R² (5日最高): 0.9620
+   模型版本: 20260429_173200
+   性能得分: 0.9500
+
+
+   ✅ 训练完成（耗时 7.2秒）
+      R² (2日): 0.9417
+      R² (5日最高): 0.9620
+      R² (5日实际): 0.9640
+      版本: 20260429_173200
+      性能得分: 0.9500
+      特征选择: 122 → 3
+
+💾 保存模型（前缀: sz_000858）...
+✅ 模型已保存至 models_v12/sz.000858
+   版本: 20260429_173200
+   性能得分: 0.9500259802306286
+
+      模型已保存
+
+[4/5] 训练模型 - sz.002594
+--------------------------------------------------------------------------------
+   开始训练...
+
+🔍 开始高级特征选择（方法: auto）...
+🔍 使用Boruta进行特征选择...
+✅ Boruta选择完成：122 → 5 个特征
+✅ 特征选择完成：122 → 5 个特征
+
+🔧 应用贝叶斯优化后的超参数...
+🏋️  开始训练模型...
+📦 创建模型版本：sz_002594_v20260429_173203
+✅ 模型训练完成
+   R² (2日): 0.9436
+   R² (5日最高): 0.9733
+   模型版本: 20260429_173203
+   性能得分: 0.9552
+
+
+   ✅ 训练完成（耗时 2.8秒）
+      R² (2日): 0.9436
+      R² (5日最高): 0.9733
+      R² (5日实际): 0.9699
+      版本: 20260429_173203
+      性能得分: 0.9552
+      特征选择: 122 → 5
+
+💾 保存模型（前缀: sz_002594）...
+✅ 模型已保存至 models_v12/sz.002594
+   版本: 20260429_173203
+   性能得分: 0.9551547883344974
+
+      模型已保存
+
+[5/5] 训练模型 - sh.601318
+--------------------------------------------------------------------------------
+   开始训练...
+
+🔍 开始高级特征选择（方法: auto）...
+🔍 使用Boruta进行特征选择...
+✅ Boruta选择完成：122 → 2 个特征
+✅ 特征选择完成：122 → 2 个特征
+
+🔧 应用贝叶斯优化后的超参数...
+🏋️  开始训练模型...
+📦 创建模型版本：sh_601318_v20260429_173205
+✅ 模型训练完成
+   R² (2日): 0.9191
+   R² (5日最高): 0.9405
+   模型版本: 20260429_173205
+   性能得分: 0.9274
+
+
+   ✅ 训练完成（耗时 2.2秒）
+      R² (2日): 0.9191
+      R² (5日最高): 0.9405
+      R² (5日实际): 0.9374
+      版本: 20260429_173205
+      性能得分: 0.9274
+      特征选择: 122 → 2
+
+💾 保存模型（前缀: sh_601318）...
+✅ 模型已保存至 models_v12/sh.601318
+   版本: 20260429_173205
+   性能得分: 0.9273777093432167
+
+      模型已保存
+
+✅ 完整训练测试完成：成功 5/5 只股票
+
+================================================================================
+测试 4: 模型加载和预测
+================================================================================
+
+[1/5] 测试模型 - sh.600036
+--------------------------------------------------------------------------------
+   加载模型...
+
+📂 加载模型（前缀: sh_600036）...
+✅ 模型已从 models_v12/sh.600036 加载
+   版本: 20260429_173145
+   性能得分: 0.9067616967123406
+   特征选择: 启用
+   贝叶斯优化: 启用
+
+   ✅ 模型加载成功
+      版本: 20260429_173145
+      性能得分: 0.9068
+      特征选择: 启用
+      调用 prepare_features(recent_data)...
+      返回值类型: <class 'tuple'>
+      X_latest.shape = (17, 122)
+      取最后一行: X_latest.shape = (1, 122)
+   进行预测...
+   ✅ 预测完成
+      2日预测收益率: 0.0002 (0.02%)
+      5日最高预测收益率: 0.0208 (2.08%)
+
+   交易建议: ⏸️  持有/观望
+   预测2日收益: 0.02%
+   预测5日最高收益: 2.08%
+
+[2/5] 测试模型 - sh.600519
+--------------------------------------------------------------------------------
+   加载模型...
+
+📂 加载模型（前缀: sh_600519）...
+✅ 模型已从 models_v12/sh.600519 加载
+   版本: 20260429_173153
+   性能得分: 0.9709587836701071
+   特征选择: 启用
+   贝叶斯优化: 启用
+
+   ✅ 模型加载成功
+      版本: 20260429_173153
+      性能得分: 0.9710
+      特征选择: 启用
+      调用 prepare_features(recent_data)...
+      返回值类型: <class 'tuple'>
+      X_latest.shape = (17, 122)
+      取最后一行: X_latest.shape = (1, 122)
+   进行预测...
+   ✅ 预测完成
+      2日预测收益率: 0.0019 (0.19%)
+      5日最高预测收益率: 0.0203 (2.03%)
+
+   交易建议: ⏸️  持有/观望
+   预测2日收益: 0.19%
+   预测5日最高收益: 2.03%
+
+[3/5] 测试模型 - sz.000858
+--------------------------------------------------------------------------------
+   加载模型...
+
+📂 加载模型（前缀: sz_000858）...
+✅ 模型已从 models_v12/sz.000858 加载
+   版本: 20260429_173200
+   性能得分: 0.9500259802306286
+   特征选择: 启用
+   贝叶斯优化: 启用
+
+   ✅ 模型加载成功
+      版本: 20260429_173200
+      性能得分: 0.9500
+      特征选择: 启用
+      调用 prepare_features(recent_data)...
+      返回值类型: <class 'tuple'>
+      X_latest.shape = (17, 122)
+      取最后一行: X_latest.shape = (1, 122)
+   进行预测...
+   ✅ 预测完成
+      2日预测收益率: 0.0144 (1.44%)
+      5日最高预测收益率: 0.0301 (3.01%)
+
+   交易建议: 📈 买入信号
+   预测2日收益: 1.44%
+   预测5日最高收益: 3.01%
+
+[4/5] 测试模型 - sz.002594
+--------------------------------------------------------------------------------
+   加载模型...
+
+📂 加载模型（前缀: sz_002594）...
+✅ 模型已从 models_v12/sz.002594 加载
+   版本: 20260429_173203
+   性能得分: 0.9551547883344974
+   特征选择: 启用
+   贝叶斯优化: 启用
+
+   ✅ 模型加载成功
+      版本: 20260429_173203
+      性能得分: 0.9552
+      特征选择: 启用
+      调用 prepare_features(recent_data)...
+      返回值类型: <class 'tuple'>
+      X_latest.shape = (17, 122)
+      取最后一行: X_latest.shape = (1, 122)
+   进行预测...
+   ✅ 预测完成
+      2日预测收益率: -0.0045 (-0.45%)
+      5日最高预测收益率: 0.0201 (2.01%)
+
+   交易建议: ⏸️  持有/观望
+   预测2日收益: -0.45%
+   预测5日最高收益: 2.01%
+
+[5/5] 测试模型 - sh.601318
+--------------------------------------------------------------------------------
+   加载模型...
+
+📂 加载模型（前缀: sh_601318）...
+✅ 模型已从 models_v12/sh.601318 加载
+   版本: 20260429_173205
+   性能得分: 0.9273777093432167
+   特征选择: 启用
+   贝叶斯优化: 启用
+
+   ✅ 模型加载成功
+      版本: 20260429_173205
+      性能得分: 0.9274
+      特征选择: 启用
+      调用 prepare_features(recent_data)...
+      返回值类型: <class 'tuple'>
+      X_latest.shape = (17, 122)
+      取最后一行: X_latest.shape = (1, 122)
+   进行预测...
+   ✅ 预测完成
+      2日预测收益率: 0.0179 (1.79%)
+      5日最高预测收益率: 0.0311 (3.11%)
+
+   交易建议: 📈 买入信号
+   预测2日收益: 1.79%
+   预测5日最高收益: 3.11%
+
+✅ 模型加载和预测测试完成
+
+================================================================================
+测试 5: 版本控制和性能追踪
+================================================================================
+
+[1/5] 测试版本控制 - sh.600036
+--------------------------------------------------------------------------------
+   版本控制:
+      版本数量: 5
+      最佳版本: 20260429_173145
+      性能得分: 0.9068
+
+   性能追踪:
+      记录了 5 次预测结果
+      性能趋势: stable
+      最近R²均值: 0.7666
+
+[2/5] 测试版本控制 - sh.600519
+--------------------------------------------------------------------------------
+   版本控制:
+      版本数量: 5
+      最佳版本: 20260429_130515
+      性能得分: 0.9727
+
+   性能追踪:
+      记录了 5 次预测结果
+      性能趋势: declining
+      最近R²均值: 0.7554
+
+[3/5] 测试版本控制 - sz.000858
+--------------------------------------------------------------------------------
+   版本控制:
+      版本数量: 4
+      最佳版本: 20260429_173200
+      性能得分: 0.9500
+
+   性能追踪:
+      记录了 5 次预测结果
+      性能趋势: declining
+      最近R²均值: 0.7453
+
+[4/5] 测试版本控制 - sz.002594
+--------------------------------------------------------------------------------
+   版本控制:
+      版本数量: 4
+      最佳版本: 20260429_130525
+      性能得分: 0.9591
+
+   性能追踪:
+      记录了 5 次预测结果
+      性能趋势: declining
+      最近R²均值: 0.7818
+
+[5/5] 测试版本控制 - sh.601318
+--------------------------------------------------------------------------------
+   版本控制:
+      版本数量: 4
+      最佳版本: 20260429_130530
+      性能得分: 0.9475
+
+   性能追踪:
+      记录了 5 次预测结果
+      性能趋势: declining
+      最近R²均值: 0.7519
+
+✅ 版本控制和性能追踪测试完成
+
+================================================================================
+生成测试报告
+================================================================================
+
+✅ 测试报告已保存: ./v12_test_report_20260429_173205.json
+
+--------------------------------------------------------------------------------
+测试摘要
+--------------------------------------------------------------------------------
+测试股票数量: 5
+配置:
+  - 高级功能: 启用
+  - 特征选择方法: auto
+  - 贝叶斯优化: 启用
+
+平均性能:
+  R² (2日): 0.9327
+  R² (5日最高): 0.9562
+--------------------------------------------------------------------------------
+
+
+================================================================================
+测试完成
+================================================================================
+总耗时: 56.5 秒 (0.9 分钟)
+成功测试股票数: 5/5
+================================================================================
+

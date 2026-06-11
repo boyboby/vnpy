@@ -1,0 +1,541 @@
+[
+  {
+    "symbol": "000301",
+    "current_price": 76.32,
+    "action": "STRONG_BUY",
+    "emoji": "🟢",
+    "buy_score": 13,
+    "predicted_2d_return": 0.06444213682485415,
+    "predicted_5d_max_return": 0.2569820780593901,
+    "predicted_5d_return": 0.16132684985430104,
+    "reasons": [
+      "🤖 预测2日收益 6.44%",
+      "🤖 预测5日最高 25.70%",
+      "📊 RSI=57.6 健康",
+      "📊 MACD多头",
+      "📊 均线多头排列",
+      "✅ 模型准确R²=0.822"
+    ],
+    "model_r2": {
+      "r2_2d": 0.822,
+      "r2_5d_max": 0.804
+    },
+    "technical_indicators": {
+      "rsi": 57.56,
+      "macd_hist": 1.4829,
+      "kdj_k": 81.8,
+      "ma_bull": 3.0,
+      "vol_ratio": 1.14
+    }
+  },
+  {
+    "symbol": "000001",
+    "current_price": 23.33,
+    "action": "BUY",
+    "emoji": "🟡",
+    "buy_score": 9,
+    "predicted_2d_return": -0.025235531788152826,
+    "predicted_5d_max_return": 0.0971999641485107,
+    "predicted_5d_return": -0.09622458228270629,
+    "reasons": [
+      "🤖 预测5日最高 9.72%",
+      "📊 RSI=65.2 健康",
+      "📊 MACD多头",
+      "📊 均线多头",
+      "✅ 模型准确R²=0.819"
+    ],
+    "model_r2": {
+      "r2_2d": 0.819,
+      "r2_5d_max": 0.837
+    },
+    "technical_indicators": {
+      "rsi": 65.19,
+      "macd_hist": 0.9627,
+      "kdj_k": 96.33,
+      "ma_bull": 2.0,
+      "vol_ratio": 1.26
+    }
+  },
+  {
+    "symbol": "000063",
+    "current_price": 19.66,
+    "action": "BUY",
+    "emoji": "🟡",
+    "buy_score": 9,
+    "predicted_2d_return": 0.0057693590775844475,
+    "predicted_5d_max_return": 0.05562961891988414,
+    "predicted_5d_return": 0.012754946198665497,
+    "reasons": [
+      "🤖 预测2日正收益",
+      "🤖 预测5日最高 5.56%",
+      "📊 MACD多头",
+      "📊 均线多头",
+      "✅ 模型准确R²=0.766"
+    ],
+    "model_r2": {
+      "r2_2d": 0.766,
+      "r2_5d_max": 0.866
+    },
+    "technical_indicators": {
+      "rsi": 91.99,
+      "macd_hist": 0.0615,
+      "kdj_k": 73.13,
+      "ma_bull": 2.0,
+      "vol_ratio": 0.87
+    }
+  },
+  {
+    "symbol": "000100",
+    "current_price": 18.01,
+    "action": "BUY",
+    "emoji": "🟡",
+    "buy_score": 9,
+    "predicted_2d_return": -0.006757943019942124,
+    "predicted_5d_max_return": 0.04645518299801934,
+    "predicted_5d_return": -0.0002045152200722966,
+    "reasons": [
+      "🤖 预测5日最高 4.65%",
+      "📊 RSI=46.8 超卖反弹",
+      "📊 均线多头排列",
+      "✅ 模型准确R²=0.827"
+    ],
+    "model_r2": {
+      "r2_2d": 0.827,
+      "r2_5d_max": 0.872
+    },
+    "technical_indicators": {
+      "rsi": 46.78,
+      "macd_hist": -0.0533,
+      "kdj_k": 67.07,
+      "ma_bull": 3.0,
+      "vol_ratio": 0.97
+    }
+  },
+  {
+    "symbol": "000166",
+    "current_price": 27.65,
+    "action": "BUY",
+    "emoji": "🟡",
+    "buy_score": 9,
+    "predicted_2d_return": -0.007414301251233963,
+    "predicted_5d_max_return": 0.03393970666092181,
+    "predicted_5d_return": -0.010155826732446381,
+    "reasons": [
+      "🤖 预测5日最高 3.39%",
+      "📊 RSI=59.9 健康",
+      "📊 MACD多头",
+      "📊 均线多头排列",
+      "✅ 模型准确R²=0.791"
+    ],
+    "model_r2": {
+      "r2_2d": 0.791,
+      "r2_5d_max": 0.947
+    },
+    "technical_indicators": {
+      "rsi": 59.93,
+      "macd_hist": 0.0193,
+      "kdj_k": 80.63,
+      "ma_bull": 3.0,
+      "vol_ratio": 1.05
+    }
+  },
+  {
+    "symbol": "000425",
+    "current_price": 18.46,
+    "action": "BUY",
+    "emoji": "🟡",
+    "buy_score": 8,
+    "predicted_2d_return": -0.011000058731681054,
+    "predicted_5d_max_return": 0.12800635521157905,
+    "predicted_5d_return": 0.016653218002388413,
+    "reasons": [
+      "🤖 预测5日最高 12.80%",
+      "📊 RSI=50.0 超卖反弹",
+      "📊 MACD多头",
+      "✅ 模型准确R²=0.761"
+    ],
+    "model_r2": {
+      "r2_2d": 0.761,
+      "r2_5d_max": 0.798
+    },
+    "technical_indicators": {
+      "rsi": 50.0,
+      "macd_hist": 0.2014,
+      "kdj_k": 52.52,
+      "ma_bull": 1.0,
+      "vol_ratio": 0.91
+    }
+  },
+  {
+    "symbol": "000960",
+    "current_price": 11.86,
+    "action": "BUY",
+    "emoji": "🟡",
+    "buy_score": 8,
+    "predicted_2d_return": 0.004982478152222857,
+    "predicted_5d_max_return": 0.07033090257129937,
+    "predicted_5d_return": 0.014328276779611026,
+    "reasons": [
+      "🤖 预测2日正收益",
+      "🤖 预测5日最高 7.03%",
+      "📊 RSI=41.5 超卖反弹",
+      "✅ 模型准确R²=0.884"
+    ],
+    "model_r2": {
+      "r2_2d": 0.884,
+      "r2_5d_max": 0.918
+    },
+    "technical_indicators": {
+      "rsi": 41.54,
+      "macd_hist": -0.0551,
+      "kdj_k": 66.21,
+      "ma_bull": 1.0,
+      "vol_ratio": 1.08
+    }
+  },
+  {
+    "symbol": "000858",
+    "current_price": 24.78,
+    "action": "BUY",
+    "emoji": "🟡",
+    "buy_score": 8,
+    "predicted_2d_return": -0.006143741600479768,
+    "predicted_5d_max_return": 0.06377138853727252,
+    "predicted_5d_return": -0.020511574780870734,
+    "reasons": [
+      "🤖 预测5日最高 6.38%",
+      "📊 RSI=56.5 健康",
+      "📊 均线多头",
+      "✅ 模型准确R²=0.837"
+    ],
+    "model_r2": {
+      "r2_2d": 0.837,
+      "r2_5d_max": 0.829
+    },
+    "technical_indicators": {
+      "rsi": 56.45,
+      "macd_hist": -0.0143,
+      "kdj_k": 74.03,
+      "ma_bull": 2.0,
+      "vol_ratio": 0.94
+    }
+  },
+  {
+    "symbol": "000408",
+    "current_price": 32.25,
+    "action": "BUY",
+    "emoji": "🟡",
+    "buy_score": 8,
+    "predicted_2d_return": 0.0017392620193660481,
+    "predicted_5d_max_return": 0.06319286582320993,
+    "predicted_5d_return": -0.006147883785439516,
+    "reasons": [
+      "🤖 预测2日正收益",
+      "🤖 预测5日最高 6.32%",
+      "📊 RSI=53.7 健康",
+      "📊 MACD多头",
+      "✅ 模型准确R²=0.871"
+    ],
+    "model_r2": {
+      "r2_2d": 0.871,
+      "r2_5d_max": 0.876
+    },
+    "technical_indicators": {
+      "rsi": 53.68,
+      "macd_hist": 0.0269,
+      "kdj_k": 87.41,
+      "ma_bull": 0.0,
+      "vol_ratio": 0.82
+    }
+  },
+  {
+    "symbol": "000651",
+    "current_price": 37.03,
+    "action": "BUY",
+    "emoji": "🟡",
+    "buy_score": 8,
+    "predicted_2d_return": -0.01218556511182819,
+    "predicted_5d_max_return": 0.04836578784382588,
+    "predicted_5d_return": -0.01844035191379264,
+    "reasons": [
+      "🤖 预测5日最高 4.84%",
+      "📊 RSI=60.4 健康",
+      "📊 MACD多头",
+      "📊 均线多头",
+      "✅ 模型准确R²=0.801"
+    ],
+    "model_r2": {
+      "r2_2d": 0.801,
+      "r2_5d_max": 0.859
+    },
+    "technical_indicators": {
+      "rsi": 60.39,
+      "macd_hist": 0.0723,
+      "kdj_k": 68.01,
+      "ma_bull": 2.0,
+      "vol_ratio": 1.14
+    }
+  },
+  {
+    "symbol": "000002",
+    "current_price": 222.8,
+    "action": "BUY",
+    "emoji": "🟡",
+    "buy_score": 7,
+    "predicted_2d_return": -0.044274048713671785,
+    "predicted_5d_max_return": 0.19401440928571784,
+    "predicted_5d_return": 0.1373884866858008,
+    "reasons": [
+      "🤖 预测5日最高 19.40%",
+      "📊 RSI=43.3 超卖反弹",
+      "✅ 模型准确R²=0.878"
+    ],
+    "model_r2": {
+      "r2_2d": 0.878,
+      "r2_5d_max": 0.922
+    },
+    "technical_indicators": {
+      "rsi": 43.3,
+      "macd_hist": -8.1792,
+      "kdj_k": 67.59,
+      "ma_bull": 1.0,
+      "vol_ratio": 1.36
+    }
+  },
+  {
+    "symbol": "002001",
+    "current_price": 19.23,
+    "action": "BUY",
+    "emoji": "🟡",
+    "buy_score": 7,
+    "predicted_2d_return": 0.005265576186296195,
+    "predicted_5d_max_return": 0.05846600594227734,
+    "predicted_5d_return": 0.02249411401873329,
+    "reasons": [
+      "🤖 预测2日正收益",
+      "🤖 预测5日最高 5.85%",
+      "📊 MACD多头",
+      "✅ 模型准确R²=0.859"
+    ],
+    "model_r2": {
+      "r2_2d": 0.859,
+      "r2_5d_max": 0.92
+    },
+    "technical_indicators": {
+      "rsi": 74.21,
+      "macd_hist": 0.055,
+      "kdj_k": 81.1,
+      "ma_bull": 1.0,
+      "vol_ratio": 0.95
+    }
+  },
+  {
+    "symbol": "000338",
+    "current_price": 17.82,
+    "action": "BUY",
+    "emoji": "🟡",
+    "buy_score": 7,
+    "predicted_2d_return": -0.05230808524137129,
+    "predicted_5d_max_return": 0.053308353790393975,
+    "predicted_5d_return": -0.07347519592213173,
+    "reasons": [
+      "🤖 预测5日最高 5.33%",
+      "📊 RSI=43.3 超卖反弹",
+      "✅ 模型准确R²=0.800"
+    ],
+    "model_r2": {
+      "r2_2d": 0.8,
+      "r2_5d_max": 0.829
+    },
+    "technical_indicators": {
+      "rsi": 43.28,
+      "macd_hist": -0.1919,
+      "kdj_k": 67.14,
+      "ma_bull": 0.0,
+      "vol_ratio": 1.26
+    }
+  },
+  {
+    "symbol": "002049",
+    "current_price": 5.25,
+    "action": "BUY",
+    "emoji": "🟡",
+    "buy_score": 7,
+    "predicted_2d_return": 0.0005455841373193023,
+    "predicted_5d_max_return": 0.049307791840247396,
+    "predicted_5d_return": -0.016903802810433993,
+    "reasons": [
+      "🤖 预测2日正收益",
+      "🤖 预测5日最高 4.93%",
+      "📊 RSI=50.1 健康",
+      "📊 MACD多头",
+      "✅ 模型准确R²=0.800"
+    ],
+    "model_r2": {
+      "r2_2d": 0.8,
+      "r2_5d_max": 0.734
+    },
+    "technical_indicators": {
+      "rsi": 50.15,
+      "macd_hist": 0.025,
+      "kdj_k": 85.75,
+      "ma_bull": 1.0,
+      "vol_ratio": 1.11
+    }
+  },
+  {
+    "symbol": "000596",
+    "current_price": 28.18,
+    "action": "HOLD",
+    "emoji": "⚪",
+    "buy_score": 6,
+    "predicted_2d_return": 0.01114807929541093,
+    "predicted_5d_max_return": 0.07644606265227316,
+    "predicted_5d_return": 0.030493326056396222,
+    "reasons": [
+      "🤖 预测2日正收益",
+      "🤖 预测5日最高 7.64%",
+      "✅ 模型准确R²=0.850"
+    ],
+    "model_r2": {
+      "r2_2d": 0.85,
+      "r2_5d_max": 0.747
+    },
+    "technical_indicators": {
+      "rsi": 15.61,
+      "macd_hist": -0.2311,
+      "kdj_k": 66.27,
+      "ma_bull": 0.0,
+      "vol_ratio": 0.81
+    }
+  },
+  {
+    "symbol": "000876",
+    "current_price": 36.7,
+    "action": "HOLD",
+    "emoji": "⚪",
+    "buy_score": 6,
+    "predicted_2d_return": 0.004937244856448895,
+    "predicted_5d_max_return": 0.0687299042305472,
+    "predicted_5d_return": 0.016966739413450352,
+    "reasons": [
+      "🤖 预测2日正收益",
+      "🤖 预测5日最高 6.87%",
+      "✅ 模型准确R²=0.746"
+    ],
+    "model_r2": {
+      "r2_2d": 0.746,
+      "r2_5d_max": 0.846
+    },
+    "technical_indicators": {
+      "rsi": 19.11,
+      "macd_hist": -0.1171,
+      "kdj_k": 72.81,
+      "ma_bull": 0.0,
+      "vol_ratio": 1.2
+    }
+  },
+  {
+    "symbol": "000333",
+    "current_price": 11.87,
+    "action": "HOLD",
+    "emoji": "⚪",
+    "buy_score": 6,
+    "predicted_2d_return": -0.010707596480138781,
+    "predicted_5d_max_return": 0.02580389186462468,
+    "predicted_5d_return": -0.009604262524426777,
+    "reasons": [
+      "📊 RSI=59.9 健康",
+      "📊 MACD多头",
+      "📊 均线多头",
+      "✅ 模型准确R²=0.773"
+    ],
+    "model_r2": {
+      "r2_2d": 0.773,
+      "r2_5d_max": 0.867
+    },
+    "technical_indicators": {
+      "rsi": 59.94,
+      "macd_hist": 0.0101,
+      "kdj_k": 82.32,
+      "ma_bull": 2.0,
+      "vol_ratio": 0.74
+    }
+  },
+  {
+    "symbol": "000538",
+    "current_price": 19.69,
+    "action": "HOLD",
+    "emoji": "⚪",
+    "buy_score": 5,
+    "predicted_2d_return": -0.002448571320271559,
+    "predicted_5d_max_return": 0.052953584823353016,
+    "predicted_5d_return": -0.020848461929678815,
+    "reasons": [
+      "🤖 预测5日最高 5.30%",
+      "✅ 模型准确R²=0.859"
+    ],
+    "model_r2": {
+      "r2_2d": 0.859,
+      "r2_5d_max": 0.911
+    },
+    "technical_indicators": {
+      "rsi": 28.58,
+      "macd_hist": -0.0719,
+      "kdj_k": 62.66,
+      "ma_bull": 0.0,
+      "vol_ratio": 1.38
+    }
+  },
+  {
+    "symbol": "000568",
+    "current_price": 18.51,
+    "action": "HOLD",
+    "emoji": "⚪",
+    "buy_score": 5,
+    "predicted_2d_return": -0.001361761713546337,
+    "predicted_5d_max_return": 0.045265682745756486,
+    "predicted_5d_return": 0.0010441481059871665,
+    "reasons": [
+      "🤖 预测5日最高 4.53%",
+      "📊 RSI=50.9 健康",
+      "✅ 模型准确R²=0.866"
+    ],
+    "model_r2": {
+      "r2_2d": 0.866,
+      "r2_5d_max": 0.853
+    },
+    "technical_indicators": {
+      "rsi": 50.88,
+      "macd_hist": -0.0353,
+      "kdj_k": 76.27,
+      "ma_bull": 1.0,
+      "vol_ratio": 1.13
+    }
+  },
+  {
+    "symbol": "000157",
+    "current_price": 52.79,
+    "action": "HOLD",
+    "emoji": "⚪",
+    "buy_score": 4,
+    "predicted_2d_return": -0.0008733426750936345,
+    "predicted_5d_max_return": 0.04103926407243483,
+    "predicted_5d_return": -0.0021315808017475005,
+    "reasons": [
+      "🤖 预测5日最高 4.10%",
+      "✅ 模型准确R²=0.782"
+    ],
+    "model_r2": {
+      "r2_2d": 0.782,
+      "r2_5d_max": 0.756
+    },
+    "technical_indicators": {
+      "rsi": 22.85,
+      "macd_hist": -0.1441,
+      "kdj_k": 57.31,
+      "ma_bull": 0.0,
+      "vol_ratio": 1.1
+    }
+  }
+]

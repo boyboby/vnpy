@@ -1,0 +1,38 @@
+{
+  "timestamp": "2026-05-22T23:30:16.272570",
+  "sample_count": 1243113,
+  "feature_count": 17,
+  "features": [
+    "return_1d",
+    "return_5d",
+    "return_10d",
+    "ma_ratio_5",
+    "ma_ratio_10",
+    "ma_ratio_20",
+    "ma_ratio_30",
+    "volatility_5",
+    "volatility_20",
+    "rsi6",
+    "rsi12",
+    "macd",
+    "macd_signal",
+    "vol_ratio",
+    "momentum_5",
+    "momentum_10",
+    "bb_position"
+  ],
+  "models": {
+    "rf": {
+      "cv_score": 0.01571788511789334
+    },
+    "gb": {
+      "cv_score": 0.008781217921040385
+    },
+    "xgb": {
+      "cv_score": 0.014886298041400315
+    },
+    "lgb": {
+      "cv_score": 0.016078803715022506
+    }
+  }
+}

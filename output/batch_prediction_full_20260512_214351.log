@@ -1,0 +1,259 @@
+✅ 配置文件加载成功（优化版 v11.0）
+📊 将只分析前 1000 只股票
+login success!
+✅ baostock 登录成功
+======================================================================
+🚀 中证1000成分股批量预测系统
+======================================================================
+⏰ 开始时间: 2026-05-12 21:43:54
+📊 分析范围: 中证1000成分股（去掉ST股票）（新兴行业）
+🧠 特征: 基础122 + V2特征4 + V3股票特征 = 股票专用特征集
+🔄 数据更新: 强制从akshare获取最新成分股列表
+======================================================================
+📊 获取中证1000成分股列表（新兴行业）...
+📊 正在从akshare获取中证1000成分股...
+✅ 过滤ST后剩余 1000 只
+🏭 正在获取行业分类，过滤非新兴行业股票...
+⚠️ 获取行业分类失败，使用全部非ST股票: module 'akshare' has no attribute 'sw_index_second_cons_sina'
+✅ 共获取 1000 只中证1000非ST新兴行业成分股
+💾 股票列表已保存至 /Users/felix/Dev/vnpy/zz1000_stocks.txt
+✅ 共获取 1000 只中证1000新兴行业成分股
+   前10只: ['sz.000012', 'sz.000019', 'sz.000028', 'sz.000029', 'sz.000030', 'sz.000035', 'sz.000048', 'sz.000049', 'sz.000058', 'sz.000059']
+
+📊 共 1000 只中证1000非ST新兴行业成分股待分析
+
+
+🔄 开始预更新缓存数据（增量更新）...
+📊 共需更新 1000 只股票
+  📈 进度: 50/1000 (50已更新, 0失败) - 预计剩余: 1秒
+  📈 进度: 100/1000 (100已更新, 0失败) - 预计剩余: 1秒
+  📈 进度: 150/1000 (150已更新, 0失败) - 预计剩余: 1秒
+  📈 进度: 200/1000 (200已更新, 0失败) - 预计剩余: 1秒
+  📈 进度: 250/1000 (250已更新, 0失败) - 预计剩余: 1秒
+  📈 进度: 300/1000 (300已更新, 0失败) - 预计剩余: 1秒
+  📈 进度: 350/1000 (350已更新, 0失败) - 预计剩余: 1秒
+  📈 进度: 400/1000 (400已更新, 0失败) - 预计剩余: 1秒
+  📈 进度: 450/1000 (450已更新, 0失败) - 预计剩余: 1秒
+  📈 进度: 500/1000 (500已更新, 0失败) - 预计剩余: 1秒
+  📈 进度: 550/1000 (550已更新, 0失败) - 预计剩余: 1秒
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      全量下载 sh.600315... ✅ 299 条新数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      全量下载 sh.600320... ✅ 299 条新数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 294. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      全量下载 sh.600323... ✅ 299 条新数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      全量下载 sh.600325... ✅ 299 条新数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      全量下载 sh.600328... ✅ 299 条新数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      全量下载 sh.600330... ✅ 299 条新数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      全量下载 sh.600331... ✅ 299 条新数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      全量下载 sh.600335... ✅ 299 条新数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      全量下载 sh.600338... ✅ 299 条新数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      全量下载 sh.600353... ✅ 299 条新数据
+  📈 进度: 600/1000 (600已更新, 0失败) - 预计剩余: 4秒
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      全量下载 sh.600361... ✅ 299 条新数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      全量下载 sh.600366... ✅ 299 条新数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      全量下载 sh.600373... ✅ 299 条新数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      全量下载 sh.600388... ✅ 299 条新数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      全量下载 sh.600389... ✅ 299 条新数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      全量下载 sh.600395... ✅ 299 条新数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 295. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      全量下载 sh.600399... ✅ 299 条新数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      全量下载 sh.600403... ✅ 299 条新数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      全量下载 sh.600409... ✅ 299 条新数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      全量下载 sh.600416... ✅ 299 条新数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      全量下载 sh.600420... ✅ 299 条新数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      全量下载 sh.600422... ✅ 299 条新数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      全量下载 sh.600428... ✅ 299 条新数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      全量下载 sh.600446... ✅ 299 条新数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      全量下载 sh.600452... ✅ 299 条新数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      全量下载 sh.600456... ✅ 299 条新数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      全量下载 sh.600458... ✅ 299 条新数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      全量下载 sh.600459... ✅ 299 条新数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      全量下载 sh.600461... ✅ 299 条新数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      全量下载 sh.600475... ✅ 299 条新数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      全量下载 sh.600478... ✅ 299 条新数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      全量下载 sh.600480... ✅ 299 条新数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      全量下载 sh.600490... ✅ 299 条新数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      全量下载 sh.600502... ✅ 299 条新数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      全量下载 sh.600507... ✅ 299 条新数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      全量下载 sh.600508... ✅ 299 条新数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      全量下载 sh.600509... ✅ 299 条新数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      全量下载 sh.600529... ✅ 299 条新数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      全量下载 sh.600531... ✅ 299 条新数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      全量下载 sh.600550... ✅ 299 条新数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      全量下载 sh.600552... ✅ 299 条新数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      全量下载 sh.600556... ✅ 299 条新数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      全量下载 sh.600557... ✅ 299 条新数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      全量下载 sh.600559...

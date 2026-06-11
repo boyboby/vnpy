@@ -1,0 +1,20 @@
+======================================================================
+🚀 全流程自动化: 构建池->筛选概念->更新数据->预测
+📅 2026-06-03 11:25:10
+======================================================================
+
+📋 Step 1: 获取5个概念板块的股票...
+  0%|          | 0/4 [00:00<?, ?it/s] 25%|██▌       | 1/4 [00:00<00:00,  3.96it/s] 50%|█████     | 2/4 [00:00<00:00,  3.91it/s] 75%|███████▌  | 3/4 [00:00<00:00,  3.80it/s]100%|██████████| 4/4 [00:01<00:00,  3.90it/s]                                               0%|          | 0/7 [00:00<?, ?it/s] 14%|█▍        | 1/7 [00:00<00:01,  3.75it/s] 29%|██▊       | 2/7 [00:00<00:01,  3.78it/s] 43%|████▎     | 3/7 [00:00<00:01,  3.81it/s] 57%|█████▋    | 4/7 [00:01<00:00,  3.82it/s]                                               ⚠️ 人工智能 获取失败: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+  ✅ 人工智能: 0 只股票
+  0%|          | 0/2 [00:00<?, ?it/s] 50%|█████     | 1/2 [00:00<00:00,  3.98it/s]100%|██████████| 2/2 [00:00<00:00,  3.99it/s]                                               ✅ 固态电池: 211 只股票
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00,  4.17it/s]                                               ✅ 存储芯片: 117 只股票
+0it [00:00, ?it/s]                    ⚠️ 人形机器人 获取失败: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+  ⚠️ 机器人概念 获取失败: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+  ⚠️ 虚拟机器人 获取失败: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+  ✅ 机器人: 35 只股票
+0it [00:00, ?it/s]                    ✅ 高带宽内存: 28 只股票
+
+  📊 5个概念合计(去重): 371 只
+
+📋 Step 2: 构建全量股票池 (创业板+科创板+北交所, 剔除ST)...
+  ❌ 获取失败: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))

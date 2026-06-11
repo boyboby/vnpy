@@ -1,0 +1,331 @@
+✅ 配置文件加载成功（优化版 v11.0）
+🔄 强制更新模式：将清除缓存并重新下载最新数据
+login success!
+✅ baostock 登录成功
+======================================================================
+🚀 中证1000成分股批量预测系统
+======================================================================
+⏰ 开始时间: 2026-05-10 23:37:04
+📊 分析范围: 中证1000成分股（去掉ST股票）
+🧠 特征: 基础122 + V2特征4 + V3股票特征 = 股票专用特征集
+🔄 数据更新: 强制从akshare获取最新成分股列表
+======================================================================
+📊 获取中证1000成分股列表（去掉ST股票）...
+📊 正在从akshare获取中证1000成分股...
+✅ 获取到 994 只非ST中证1000成分股
+💾 股票列表已保存至 /Users/felix/Dev/vnpy/zz1000_stocks.txt
+✅ 共获取 994 只中证1000非ST成分股
+   前10只: ['sz.000012', 'sz.000019', 'sz.000028', 'sz.000029', 'sz.000030', 'sz.000035', 'sz.000048', 'sz.000049', 'sz.000058', 'sz.000059']
+
+📊 共 994 只中证1000非ST成分股待分析
+
+⚡ 使用 32 个线程并行处理...
+  🔄 已清除缓存，重新下载数据
+  🔄 已清除缓存，重新下载数据
+  🔄 已清除缓存，重新下载数据
+  🔄 已清除缓存，重新下载数据
+  🔄 已清除缓存，重新下载数据
+  🔄 已清除缓存，重新下载数据
+  🔄 已清除缓存，重新下载数据  🔄 已清除缓存，重新下载数据  🔄 已清除缓存，重新下载数据  🔄 已清除缓存，重新下载数据  🔄 已清除缓存，重新下载数据
+  🔄 已清除缓存，重新下载数据  🔄 已清除缓存，重新下载数据  🔄 已清除缓存，重新下载数据  🔄 已清除缓存，重新下载数据  🔄 已清除缓存，重新下载数据  🔄 已清除缓存，重新下载数据  🔄 已清除缓存，重新下载数据  🔄 已清除缓存，重新下载数据  🔄 已清除缓存，重新下载数据  🔄 已清除缓存，重新下载数据  🔄 已清除缓存，重新下载数据
+  🔄 已清除缓存，重新下载数据
+  🔄 已清除缓存，重新下载数据  🔄 已清除缓存，重新下载数据  🔄 已清除缓存，重新下载数据
+  🔄 已清除缓存，重新下载数据
+
+
+
+  🔄 已清除缓存，重新下载数据
+      从baostock获取 sz.000012...
+
+
+
+  🔄 已清除缓存，重新下载数据
+
+
+
+  🔄 已清除缓存，重新下载数据  🔄 已清除缓存，重新下载数据
+      从baostock获取 sz.000403...      从baostock获取 sz.000581...      从baostock获取 sz.000422...  🔄 已清除缓存，重新下载数据      从baostock获取 sz.000029...      从baostock获取 sz.000503...
+      从baostock获取 sz.000550...
+      从baostock获取 sz.000048...
+      从baostock获取 sz.000019...      从baostock获取 sz.000028...      从baostock获取 sz.000030...      从baostock获取 sz.000552...
+      从baostock获取 sz.000420...
+      从baostock获取 sz.000600...      从baostock获取 sz.000058...
+      从baostock获取 sz.000555...      从baostock获取 sz.000597...      从baostock获取 sz.000567...      从baostock获取 sz.000049...      从baostock获取 sz.000099...
+
+      从baostock获取 sz.000498...      从baostock获取 sz.000543...      从baostock获取 sz.000603...      从baostock获取 sz.000589...      从baostock获取 sz.000061...      从baostock获取 sz.000156...      从baostock获取 sz.000557...      从baostock获取 sz.000065...      从baostock获取 sz.000035...      从baostock获取 sz.000089...      从baostock获取 sz.000612...      从baostock获取 sz.000059...'utf-8' codec can't decode byte 0xd2 in position 0: invalid continuation byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+  ⚠️ 数据不足: 0 条
+[1/994] sz.000557: ❌ 失败
+  🔄 已清除缓存，重新下载数据
+      从baostock获取 sz.000620...'utf-8' codec can't decode byte 0xe8 in position 3: invalid continuation byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+  ⚠️ 数据不足: 0 条
+[2/994] sz.000030: ❌ 失败
+  🔄 已清除缓存，重新下载数据
+      从baostock获取 sz.000628...Error -3 while decompressing data: invalid distance too far back
+接收数据异常，请稍后再试。
+ ❌ 无数据
+  ⚠️ 数据不足: 0 条
+[3/994] sz.000420: ❌ 失败
+  🔄 已清除缓存，重新下载数据
+      从baostock获取 sz.000636...'utf-8' codec can't decode byte 0xda in position 3: invalid continuation byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+  ⚠️ 数据不足: 0 条
+[4/994] sz.000403: ❌ 失败
+  🔄 已清除缓存，重新下载数据
+      从baostock获取 sz.000650...'utf-8' codec can't decode byte 0xec in position 1: invalid continuation byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+  ⚠️ 数据不足: 0 条
+[5/994] sz.000089: ❌ 失败
+  🔄 已清除缓存，重新下载数据
+      从baostock获取 sz.000672...'utf-8' codec can't decode byte 0x9e in position 0: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+  ⚠️ 数据不足: 0 条
+[6/994] sz.000058: ❌ 失败
+  🔄 已清除缓存，重新下载数据
+      从baostock获取 sz.000676...'utf-8' codec can't decode byte 0x8c in position 4: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+  ⚠️ 数据不足: 0 条
+[7/994] sz.000012: ❌ 失败
+  🔄 已清除缓存，重新下载数据
+      从baostock获取 sz.000680...'utf-8' codec can't decode byte 0xfe in position 5: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+  ⚠️ 数据不足: 0 条
+[8/994] sz.000650: ❌ 失败
+  🔄 已清除缓存，重新下载数据
+      从baostock获取 sz.000681...'utf-8' codec can't decode byte 0xa9 in position 0: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+  ⚠️ 数据不足: 0 条
+[9/994] sz.000498: ❌ 失败
+  🔄 已清除缓存，重新下载数据
+      从baostock获取 sz.000682...'utf-8' codec can't decode byte 0xdf in position 1: invalid continuation byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+  ⚠️ 数据不足: 0 条
+[10/994] sz.000682: ❌ 失败
+  🔄 已清除缓存，重新下载数据
+      从baostock获取 sz.000685...'utf-8' codec can't decode byte 0xdf in position 0: invalid continuation byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+  ⚠️ 数据不足: 0 条
+[11/994] sz.000581: ❌ 失败
+  🔄 已清除缓存，重新下载数据
+      从baostock获取 sz.000686...'utf-8' codec can't decode byte 0x85 in position 2: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+  ⚠️ 数据不足: 0 条
+[12/994] sz.000680: ❌ 失败
+  🔄 已清除缓存，重新下载数据
+      从baostock获取 sz.000688...'utf-8' codec can't decode byte 0xc4 in position 1: invalid continuation byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+  ⚠️ 数据不足: 0 条
+[13/994] sz.000049: ❌ 失败
+  🔄 已清除缓存，重新下载数据
+      从baostock获取 sz.000690...'utf-8' codec can't decode byte 0xa6 in position 7: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+  ⚠️ 数据不足: 0 条
+[14/994] sz.000676: ❌ 失败
+  🔄 已清除缓存，重新下载数据
+      从baostock获取 sz.000712...'utf-8' codec can't decode byte 0xff in position 1: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+  ⚠️ 数据不足: 0 条
+[15/994] sz.000685: ❌ 失败
+  🔄 已清除缓存，重新下载数据
+      从baostock获取 sz.000719...'utf-8' codec can't decode byte 0x80 in position 1: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+  ⚠️ 数据不足: 0 条
+[16/994] sz.000555: ❌ 失败
+  🔄 已清除缓存，重新下载数据
+      从baostock获取 sz.000727...'utf-8' codec can't decode byte 0xac in position 3: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+  ⚠️ 数据不足: 0 条
+[17/994] sz.000672: ❌ 失败
+  🔄 已清除缓存，重新下载数据
+      从baostock获取 sz.000737...'utf-8' codec can't decode byte 0x9b in position 4: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+  ⚠️ 数据不足: 0 条
+[18/994] sz.000567: ❌ 失败
+  🔄 已清除缓存，重新下载数据
+      从baostock获取 sz.000756...'utf-8' codec can't decode byte 0xa7 in position 2: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+  ⚠️ 数据不足: 0 条
+[19/994] sz.000597: ❌ 失败
+  🔄 已清除缓存，重新下载数据
+      从baostock获取 sz.000758...'utf-8' codec can't decode byte 0xfb in position 4: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+  ⚠️ 数据不足: 0 条
+[20/994] sz.000029: ❌ 失败
+  🔄 已清除缓存，重新下载数据
+      从baostock获取 sz.000761...Error -3 while decompressing data: invalid distance too far back
+接收数据异常，请稍后再试。
+ ❌ 无数据
+  ⚠️ 数据不足: 0 条
+[21/994] sz.000422: ❌ 失败
+  🔄 已清除缓存，重新下载数据
+      从baostock获取 sz.000762...'utf-8' codec can't decode byte 0xc4 in position 1: invalid continuation byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+  ⚠️ 数据不足: 0 条
+[22/994] sz.000543: ❌ 失败
+  🔄 已清除缓存，重新下载数据
+      从baostock获取 sz.000766...'utf-8' codec can't decode byte 0xdf in position 0: invalid continuation byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+  ⚠️ 数据不足: 0 条
+[23/994] sz.000756: ❌ 失败
+  🔄 已清除缓存，重新下载数据
+      从baostock获取 sz.000767...Error -3 while decompressing data: invalid distance too far back
+接收数据异常，请稍后再试。
+ ❌ 无数据
+  ⚠️ 数据不足: 0 条
+[24/994] sz.000636: ❌ 失败
+  🔄 已清除缓存，重新下载数据
+      从baostock获取 sz.000778...'utf-8' codec can't decode bytes in position 0-1: invalid continuation byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+  ⚠️ 数据不足: 0 条
+[25/994] sz.000628: ❌ 失败
+  🔄 已清除缓存，重新下载数据
+      从baostock获取 sz.000791...'utf-8' codec can't decode byte 0x8f in position 0: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+  ⚠️ 数据不足: 0 条
+[26/994] sz.000600: ❌ 失败
+  🔄 已清除缓存，重新下载数据
+      从baostock获取 sz.000795...'utf-8' codec can't decode byte 0xd8 in position 0: invalid continuation byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+  ⚠️ 数据不足: 0 条
+[27/994] sz.000791: ❌ 失败
+  🔄 已清除缓存，重新下载数据
+      从baostock获取 sz.000801...'utf-8' codec can't decode byte 0xdd in position 0: invalid continuation byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+  ⚠️ 数据不足: 0 条
+[28/994] sz.000065: ❌ 失败
+  🔄 已清除缓存，重新下载数据
+      从baostock获取 sz.000810...'utf-8' codec can't decode byte 0xac in position 2: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+  ⚠️ 数据不足: 0 条
+[29/994] sz.000690: ❌ 失败
+  🔄 已清除缓存，重新下载数据
+      从baostock获取 sz.000811...'utf-8' codec can't decode byte 0xf0 in position 1: invalid continuation byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+  ⚠️ 数据不足: 0 条
+[30/994] sz.000035: ❌ 失败
+  🔄 已清除缓存，重新下载数据
+      从baostock获取 sz.000813...'utf-8' codec can't decode byte 0xd7 in position 0: invalid continuation byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+  ⚠️ 数据不足: 0 条
+[31/994] sz.000737: ❌ 失败
+  🔄 已清除缓存，重新下载数据
+      从baostock获取 sz.000828...'utf-8' codec can't decode byte 0xbf in position 2: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+  ⚠️ 数据不足: 0 条
+[32/994] sz.000019: ❌ 失败
+  🔄 已清除缓存，重新下载数据
+      从baostock获取 sz.000829...Error -5 while decompressing data: incomplete or truncated stream
+接收数据异常，请稍后再试。
+ ❌ 无数据
+  ⚠️ 数据不足: 0 条
+[33/994] sz.000727: ❌ 失败
+  🔄 已清除缓存，重新下载数据
+      从baostock获取 sz.000833...'utf-8' codec can't decode byte 0xb5 in position 2: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+  ⚠️ 数据不足: 0 条
+[34/994] sz.000061: ❌ 失败
+  🔄 已清除缓存，重新下载数据
+      从baostock获取 sz.000837...'utf-8' codec can't decode byte 0xf9 in position 1: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+  ⚠️ 数据不足: 0 条
+[35/994] sz.000795: ❌ 失败
+  🔄 已清除缓存，重新下载数据
+      从baostock获取 sz.000848...Error -3 while decompressing data: invalid distance too far back
+接收数据异常，请稍后再试。
+ ❌ 无数据
+  ⚠️ 数据不足: 0 条
+[36/994] sz.000550: ❌ 失败
+  🔄 已清除缓存，重新下载数据
+      从baostock获取 sz.000860...'utf-8' codec can't decode byte 0x8c in position 0: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+  ⚠️ 数据不足: 0 条
+[37/994] sz.000612: ❌ 失败
+  🔄 已清除缓存，重新下载数据
+      从baostock获取 sz.000875...'utf-8' codec can't decode byte 0xbd in position 2: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+  ⚠️ 数据不足: 0 条
+[38/994] sz.000758: ❌ 失败
+  🔄 已清除缓存，重新下载数据
+      从baostock获取 sz.000880...'utf-8' codec can't decode byte 0x89 in position 3: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+  ⚠️ 数据不足: 0 条
+[39/994] sz.000686: ❌ 失败
+  🔄 已清除缓存，重新下载数据
+      从baostock获取 sz.000885...'utf-8' codec can't decode byte 0xe5 in position 0: invalid continuation byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+  ⚠️ 数据不足: 0 条
+[40/994] sz.000860: ❌ 失败
+  🔄 已清除缓存，重新下载数据
+      从baostock获取 sz.000899...'utf-8' codec can't decode byte 0xd9 in position 1: invalid continuation byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+  ⚠️ 数据不足: 0 条
+[41/994] sz.000829: ❌ 失败
+  🔄 已清除缓存，重新下载数据
+      从baostock获取 sz.000901...'utf-8' codec can't decode byte 0xb7 in position 0: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+  ⚠️ 数据不足: 0 条
+[42/994] sz.000620: ❌ 失败
+  🔄 已清除缓存，重新下载数据
+      从baostock获取 sz.000902...'utf-8' codec can't decode byte 0xb5 in position 0: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+  ⚠️ 数据不足: 0 条
+[43/994] sz.000712: ❌ 失败
+  🔄 已清除缓存，重新下载数据
+      从baostock获取 sz.000913...'utf-8' codec can't decode byte 0xe2 in position 1: invalid continuation byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+  ⚠️ 数据不足: 0 条
+[44/994] sz.000099: ❌ 失败
+  🔄 已清除缓存，重新下载数据
+      从baostock获取 sz.000917...'utf-8' codec can't decode byte 0xee in position 0: invalid continuation byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+  ⚠️ 数据不足: 0 条
+[45/994] sz.000603: ❌ 失败
+  🔄 已清除缓存，重新下载数据
+      从baostock获取 sz.000923...'utf-8' codec can't decode bytes in position 0-1: invalid continuation byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+  ⚠️ 数据不足: 0 条
+[46/994] sz.000503: ❌ 失败
+  🔄 已清除缓存，重新下载数据
+      从baostock获取 sz.000927...

@@ -1,0 +1,25 @@
+{
+  "stock": [
+    {
+      "version": "20260429_163928",
+      "timestamp": "2026-04-29T16:39:28.093706",
+      "metrics": {
+        "r2_2d": 0.9951187757225314,
+        "r2_5d_max": 0.8645497280592672,
+        "r2_5d": 0.8849628925640352,
+        "mse_2d": 0.0010468008859967062,
+        "mse_5d_max": 0.013315110981682065,
+        "r2_2d_cv": null,
+        "feature_importance": "[1.]",
+        "n_features_original": 20,
+        "n_features_selected": 1,
+        "version": null,
+        "performance_score": null,
+        "mse_5d": 0.006188718948500645
+      },
+      "params": {},
+      "prefix": "stock",
+      "performance_score": 0.9449324731077026
+    }
+  ]
+}

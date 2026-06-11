@@ -1,0 +1,16 @@
+✅ 配置文件加载成功（优化版 v11.0）
+======================================================================
+🚀 股票池缓存更新 + 批量预测
+======================================================================
+📊 股票池: 1000只
+login success!
+Traceback (most recent call last):
+  File "/Users/felix/Dev/vnpy/update_and_predict.py", line 255, in <module>
+    main()
+  File "/Users/felix/Dev/vnpy/update_and_predict.py", line 135, in main
+    latest_date = get_latest_trade_date()
+                  ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/felix/Dev/vnpy/update_and_predict.py", line 24, in get_latest_trade_date
+    rs = bs.query_history_k_data_plus('sh.600000', 'date', 
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: query_history_k_data_plus() got an unexpected keyword argument 'adjustdiv'

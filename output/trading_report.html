@@ -1,0 +1,483 @@
+
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A股AI预测报告 - 2026-05-06 16:31</title>
+    <script src="https://cdn.jsdelivr.net/npm/echarts@5.4.3/dist/echarts.min.js"></script>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 20px;
+            color: #333;
+        }
+        
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+            overflow: hidden;
+        }
+        
+        .header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 40px;
+            text-align: center;
+        }
+        
+        .header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+        }
+        
+        .header p {
+            font-size: 1.2em;
+            opacity: 0.9;
+        }
+        
+        .stats {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            padding: 40px;
+            background: #f8f9fa;
+        }
+        
+        .stat-card {
+            background: white;
+            padding: 25px;
+            border-radius: 15px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            text-align: center;
+            transition: transform 0.3s;
+        }
+        
+        .stat-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 12px rgba(0,0,0,0.15);
+        }
+        
+        .stat-card h3 {
+            color: #667eea;
+            font-size: 0.9em;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+        }
+        
+        .stat-card .value {
+            font-size: 2.5em;
+            font-weight: bold;
+            color: #333;
+        }
+        
+        .stat-card .value.positive { color: #10b981; }
+        .stat-card .value.negative { color: #ef4444; }
+        
+        .stocks-section {
+            padding: 40px;
+        }
+        
+        .stocks-section h2 {
+            font-size: 2em;
+            margin-bottom: 30px;
+            color: #333;
+            border-bottom: 3px solid #667eea;
+            padding-bottom: 10px;
+        }
+        
+        .stock-card {
+            background: white;
+            border: 2px solid #e5e7eb;
+            border-radius: 15px;
+            padding: 25px;
+            margin-bottom: 20px;
+            transition: all 0.3s;
+            cursor: pointer;
+        }
+        
+        .stock-card:hover {
+            border-color: #667eea;
+            box-shadow: 0 8px 16px rgba(102, 126, 234, 0.2);
+            transform: translateX(5px);
+        }
+        
+        .stock-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 15px;
+        }
+        
+        .stock-code {
+            font-size: 1.8em;
+            font-weight: bold;
+            color: #667eea;
+        }
+        
+        .stock-action {
+            padding: 8px 20px;
+            border-radius: 20px;
+            font-weight: bold;
+            font-size: 0.9em;
+        }
+        
+        .stock-action.STRONG_BUY {
+            background: #10b981;
+            color: white;
+        }
+        
+        .stock-action.BUY {
+            background: #3b82f6;
+            color: white;
+        }
+        
+        .stock-action.HOLD {
+            background: #f59e0b;
+            color: white;
+        }
+        
+        .stock-action.WATCH {
+            background: #ef4444;
+            color: white;
+        }
+        
+        .stock-details {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 15px;
+            margin-top: 15px;
+        }
+        
+        .detail-item {
+            background: #f8f9fa;
+            padding: 12px;
+            border-radius: 8px;
+        }
+        
+        .detail-item .label {
+            font-size: 0.85em;
+            color: #6b7280;
+            margin-bottom: 5px;
+        }
+        
+        .detail-item .value {
+            font-size: 1.2em;
+            font-weight: bold;
+            color: #333;
+        }
+        
+        .detail-item .value.positive { color: #10b981; }
+        .detail-item .value.negative { color: #ef4444; }
+        
+        .reasons {
+            margin-top: 15px;
+            padding: 15px;
+            background: #f0f9ff;
+            border-radius: 8px;
+        }
+        
+        .reasons h4 {
+            color: #667eea;
+            margin-bottom: 10px;
+        }
+        
+        .reasons ul {
+            list-style: none;
+            padding-left: 0;
+        }
+        
+        .reasons li {
+            padding: 5px 0;
+            color: #4b5563;
+        }
+        
+        .chart-container {
+            margin-top: 20px;
+            height: 400px;
+        }
+        
+        .footer {
+            background: #f8f9fa;
+            padding: 30px;
+            text-align: center;
+            color: #6b7280;
+            border-top: 1px solid #e5e7eb;
+        }
+        
+        @media (max-width: 768px) {
+            .header h1 { font-size: 1.8em; }
+            .stats { grid-template-columns: 1fr; }
+            .stock-details { grid-template-columns: 1fr 1fr; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🤖 A股AI预测报告</h1>
+            <p>生成时间：2026-05-06 16:31 | 中证1000成分股分析</p>
+        </div>
+        
+        <div class="stats">
+            <div class="stat-card">
+                <h3>分析股票数</h3>
+                <div class="value">5</div>
+            </div>
+            <div class="stat-card">
+                <h3>强烈买入</h3>
+                <div class="value positive">5</div>
+            </div>
+            <div class="stat-card">
+                <h3>买入</h3>
+                <div class="value" style="color: #3b82f6;">0</div>
+            </div>
+            <div class="stat-card">
+                <h3>持有/观望</h3>
+                <div class="value" style="color: #f59e0b;">0</div>
+            </div>
+        </div>
+        
+        <div class="stocks-section">
+            <h2>🏆 最佳买入机会 Top 5</h2>
+            
+<div class="stock-card" onclick="toggleChart('0')">
+    <div class="stock-header">
+        <div>
+            <div class="stock-code">600726</div>
+            <div style="color: #6b7280; margin-top: 5px;">当前价: 6.59 | 评分: 27</div>
+        </div>
+        <div class="stock-action STRONG_BUY">🟢 强烈买入</div>
+    </div>
+    
+    <div class="stock-details">
+        <div class="detail-item">
+            <div class="label">预测2日收益</div>
+            <div class="value positive">+19.47%</div>
+        </div>
+        <div class="detail-item">
+            <div class="label">预测5日最高</div>
+            <div class="value positive">+29.57%</div>
+        </div>
+        <div class="detail-item">
+            <div class="label">模型R² (2日)</div>
+            <div class="value">0.986</div>
+        </div>
+        <div class="detail-item">
+            <div class="label">模型R² (5日最高)</div>
+            <div class="value">0.994</div>
+        </div>
+    </div>
+    
+    <div class="reasons">
+        <h4>📊 买入理由</h4>
+        <ul>
+            <li>🤖 预测2日收益 19.47%</li>
+            <li>🤖 预测5日最高 29.57%</li>
+            <li>📊 RSI=90.2 超买</li>
+            <li>📊 MACD多头</li>
+            <li>📊 均线多头</li>
+            
+        </ul>
+    </div>
+    
+    <div id="chart-0" class="chart-container" style="display: none;"></div>
+</div>
+
+<div class="stock-card" onclick="toggleChart('1')">
+    <div class="stock-header">
+        <div>
+            <div class="stock-code">688048</div>
+            <div style="color: #6b7280; margin-top: 5px;">当前价: 352.03 | 评分: 27</div>
+        </div>
+        <div class="stock-action STRONG_BUY">🟢 强烈买入</div>
+    </div>
+    
+    <div class="stock-details">
+        <div class="detail-item">
+            <div class="label">预测2日收益</div>
+            <div class="value positive">+14.64%</div>
+        </div>
+        <div class="detail-item">
+            <div class="label">预测5日最高</div>
+            <div class="value positive">+21.04%</div>
+        </div>
+        <div class="detail-item">
+            <div class="label">模型R² (2日)</div>
+            <div class="value">0.949</div>
+        </div>
+        <div class="detail-item">
+            <div class="label">模型R² (5日最高)</div>
+            <div class="value">0.972</div>
+        </div>
+    </div>
+    
+    <div class="reasons">
+        <h4>📊 买入理由</h4>
+        <ul>
+            <li>🤖 预测2日收益 14.64%</li>
+            <li>🤖 预测5日最高 21.04%</li>
+            <li>📊 RSI=56.8 健康</li>
+            <li>📊 MACD多头</li>
+            <li>📊 均线多头</li>
+            
+        </ul>
+    </div>
+    
+    <div id="chart-1" class="chart-container" style="display: none;"></div>
+</div>
+
+<div class="stock-card" onclick="toggleChart('2')">
+    <div class="stock-header">
+        <div>
+            <div class="stock-code">002192</div>
+            <div style="color: #6b7280; margin-top: 5px;">当前价: 109.22 | 评分: 25</div>
+        </div>
+        <div class="stock-action STRONG_BUY">🟢 强烈买入</div>
+    </div>
+    
+    <div class="stock-details">
+        <div class="detail-item">
+            <div class="label">预测2日收益</div>
+            <div class="value positive">+19.32%</div>
+        </div>
+        <div class="detail-item">
+            <div class="label">预测5日最高</div>
+            <div class="value positive">+45.46%</div>
+        </div>
+        <div class="detail-item">
+            <div class="label">模型R² (2日)</div>
+            <div class="value">0.969</div>
+        </div>
+        <div class="detail-item">
+            <div class="label">模型R² (5日最高)</div>
+            <div class="value">0.989</div>
+        </div>
+    </div>
+    
+    <div class="reasons">
+        <h4>📊 买入理由</h4>
+        <ul>
+            <li>🤖 预测2日收益 19.32%</li>
+            <li>🤖 预测5日最高 45.46%</li>
+            <li>📊 RSI=62.1 健康</li>
+            <li>📊 量能放大1.8倍</li>
+            <li>📊 ROC=6.9% 强势上涨</li>
+            
+        </ul>
+    </div>
+    
+    <div id="chart-2" class="chart-container" style="display: none;"></div>
+</div>
+
+<div class="stock-card" onclick="toggleChart('3')">
+    <div class="stock-header">
+        <div>
+            <div class="stock-code">000767</div>
+            <div style="color: #6b7280; margin-top: 5px;">当前价: 3.78 | 评分: 25</div>
+        </div>
+        <div class="stock-action STRONG_BUY">🟢 强烈买入</div>
+    </div>
+    
+    <div class="stock-details">
+        <div class="detail-item">
+            <div class="label">预测2日收益</div>
+            <div class="value positive">+15.43%</div>
+        </div>
+        <div class="detail-item">
+            <div class="label">预测5日最高</div>
+            <div class="value positive">+31.77%</div>
+        </div>
+        <div class="detail-item">
+            <div class="label">模型R² (2日)</div>
+            <div class="value">0.957</div>
+        </div>
+        <div class="detail-item">
+            <div class="label">模型R² (5日最高)</div>
+            <div class="value">0.995</div>
+        </div>
+    </div>
+    
+    <div class="reasons">
+        <h4>📊 买入理由</h4>
+        <ul>
+            <li>🤖 预测2日收益 15.43%</li>
+            <li>🤖 预测5日最高 31.77%</li>
+            <li>📊 RSI=61.1 健康</li>
+            <li>📊 ADX=26.3 强上升趋势</li>
+            <li>📊 价格高于VWAP 2%</li>
+            
+        </ul>
+    </div>
+    
+    <div id="chart-3" class="chart-container" style="display: none;"></div>
+</div>
+
+<div class="stock-card" onclick="toggleChart('4')">
+    <div class="stock-header">
+        <div>
+            <div class="stock-code">601869</div>
+            <div style="color: #6b7280; margin-top: 5px;">当前价: 353.90 | 评分: 20</div>
+        </div>
+        <div class="stock-action STRONG_BUY">🟢 强烈买入</div>
+    </div>
+    
+    <div class="stock-details">
+        <div class="detail-item">
+            <div class="label">预测2日收益</div>
+            <div class="value positive">+15.68%</div>
+        </div>
+        <div class="detail-item">
+            <div class="label">预测5日最高</div>
+            <div class="value positive">+36.38%</div>
+        </div>
+        <div class="detail-item">
+            <div class="label">模型R² (2日)</div>
+            <div class="value">0.967</div>
+        </div>
+        <div class="detail-item">
+            <div class="label">模型R² (5日最高)</div>
+            <div class="value">0.985</div>
+        </div>
+    </div>
+    
+    <div class="reasons">
+        <h4>📊 买入理由</h4>
+        <ul>
+            <li>🤖 预测2日收益 15.68%</li>
+            <li>🤖 预测5日最高 36.38%</li>
+            <li>📊 RSI=51.9 健康</li>
+            <li>📊 ROC=9.4% 强势上涨</li>
+            <li>📊 CMF=-0.155 资金流出</li>
+            
+        </ul>
+    </div>
+    
+    <div id="chart-4" class="chart-container" style="display: none;"></div>
+</div>
+
+        </div>
+        
+        <div class="footer">
+            <p>⚠️ 免责声明：本报告仅供参考，不构成投资建议。股市有风险，投资需谨慎。</p>
+            <p>Powered by A股AI预测系统 v10.0</p>
+        </div>
+    </div>
+    
+    <script>
+        // 这里可以添加ECharts图表初始化代码
+        console.log('报告加载完成');
+    </script>
+</body>
+</html>

@@ -1,0 +1,5 @@
+✅ 配置文件加载成功（优化版 v11.0）
+usage: zz1000_stock_predictor.py [-h] [--max-stocks MAX_STOCKS]
+                                 [--update-data] [--stock-file STOCK_FILE]
+                                 [--continue]
+zz1000_stock_predictor.py: error: unrecognized arguments: --fast

@@ -22,7 +22,6 @@ import joblib
 
 # 导入模块
 from data_loader import BaostockDataLoader, ZZ1000Loader
-from feature_engineering_v3 import generate_all_advanced_features
 
 
 class FastBatchPredictor:
@@ -46,7 +45,7 @@ class FastBatchPredictor:
         
         with open(f"{self.model_dir}/meta_optimized.json", 'r') as f:
             self.meta = json.load(f)
-        print(f"   ✅ 模型加载完成 (XGB R²: {self.meta['models']['xgb']['cv_score']:.4f}, LGB R²: {self.meta['models']['lgb']['cv_score']:.4f})")
+        print(f"   ✅ 模型加载完成 (XGB RankIC: {self.meta.get('xgb_rank_ic', self.meta.get('models',{}).get('xgb',{}).get('rank_ic',0)):.4f}, LGB RankIC: {self.meta.get('lgb_rank_ic', self.meta.get('models',{}).get('lgb',{}).get('rank_ic',0)):.4f})")
     
     def get_stock_list(self):
         """获取股票列表"""
@@ -68,49 +67,62 @@ class FastBatchPredictor:
         return stocks
     
     def calculate_basic_features(self, df):
-        """计算基础特征（用于模型预测）"""
+        """计算增强特征 v2.0（26特征，最少30日数据）"""
         df = df.copy().sort_values('date')
+        c = df['close']
         
-        # 收益率
-        df['return_1d'] = df['close'].pct_change()
-        df['return_5d'] = df['close'].pct_change(5)
-        df['return_10d'] = df['close'].pct_change(10)
+        # 收益
+        df['ret_1d'] = c.pct_change()
+        df['ret_5d'] = c.pct_change(5)
+        df['ret_10d'] = c.pct_change(10)
         
-        # 移动平均
-        for p in [5, 10, 20, 30]:
-            df[f'ma{p}'] = df['close'].rolling(p).mean()
-            df[f'ma_ratio_{p}'] = df['close'] / df[f'ma{p}']
+        # 均线偏离
+        for p in [5,10,20,30]:
+            df[f'ma_ratio_{p}'] = c / (c.rolling(p).mean() + 1e-10)
         
         # 波动率
-        df['volatility_5'] = df['return_1d'].rolling(5).std()
-        df['volatility_20'] = df['return_1d'].rolling(20).std()
+        df['vol_5d'] = df['ret_1d'].rolling(5).std()
+        df['vol_10d'] = df['ret_1d'].rolling(10).std()
+        df['vol_20d'] = df['ret_1d'].rolling(20).std()
         
         # RSI
-        for p in [6, 12]:
-            delta = df['close'].diff()
-            gain = delta.where(delta > 0, 0).rolling(p).mean()
-            loss = (-delta.where(delta < 0, 0)).rolling(p).mean()
-            df[f'rsi{p}'] = 100 - (100 / (1 + gain / (loss + 1e-10)))
+        for p in [6,14]:
+            d = c.diff()
+            gain = d.clip(lower=0).rolling(p).mean()
+            loss = (-d.clip(upper=0)).rolling(p).mean()
+            df[f'rsi_{p}'] = 100 - 100/(1 + gain/(loss+1e-10))
         
         # MACD
-        ema12 = df['close'].ewm(span=12, adjust=False).mean()
-        ema26 = df['close'].ewm(span=26, adjust=False).mean()
-        df['macd'] = ema12 - ema26
+        e12 = c.ewm(span=12, adjust=False).mean()
+        e26 = c.ewm(span=26, adjust=False).mean()
+        df['macd'] = e12 - e26
         df['macd_signal'] = df['macd'].ewm(span=9, adjust=False).mean()
-        
-        # 成交量特征
-        df['vol_ma5'] = df['volume'].rolling(5).mean()
-        df['vol_ma20'] = df['volume'].rolling(20).mean()
-        df['vol_ratio'] = df['volume'] / (df['vol_ma20'] + 1)
-        
-        # 动量
-        df['momentum_5'] = df['close'] / df['close'].shift(5) - 1
-        df['momentum_10'] = df['close'] / df['close'].shift(10) - 1
+        df['macd_hist'] = df['macd'] - df['macd_signal']
         
         # 布林带
-        df['bb_mid20'] = df['close'].rolling(20).mean()
-        df['bb_std20'] = df['close'].rolling(20).std()
-        df['bb_position'] = (df['close'] - df['bb_mid20']) / (2 * df['bb_std20'] + 1e-10)
+        bb_mid = c.rolling(20).mean()
+        bb_std = c.rolling(20).std()
+        df['bb_position'] = (c - bb_mid) / (2*bb_std + 1e-10)
+        df['bb_width'] = (2*bb_std) / (bb_mid + 1e-10)
+        
+        # 成交量
+        df['vol_ma_5'] = df['volume'] / (df['volume'].rolling(5).mean() + 1)
+        df['vol_ma_20'] = df['volume'] / (df['volume'].rolling(20).mean() + 1)
+        
+        # 动量
+        df['mom_5'] = c / c.shift(5) - 1
+        df['mom_10'] = c / c.shift(10) - 1
+        
+        # 价格形态
+        df['hl_ratio'] = (df['high'] - df['low']) / (c + 1e-10)
+        df['hl_ma5'] = df['hl_ratio'].rolling(5).mean()
+        df['accel_5'] = df['ret_5d'] - df['ret_5d'].shift(5)
+        
+        # 换手率
+        if 'turn' in df.columns:
+            df['turn_ratio'] = df['turn'] / (df['turn'].rolling(5).mean() + 1e-10)
+        else:
+            df['turn_ratio'] = df['vol_ma_20']
         
         return df
     
@@ -118,7 +130,7 @@ class FastBatchPredictor:
         """分析单只股票"""
         try:
             # 获取数据
-            df = self.loader.load_history(code, months=15, use_cache=True)
+            df = self.loader.load_history(code, months=6, use_cache=True)
             
             if df is None or len(df) < 60:
                 return None
@@ -140,16 +152,13 @@ class FastBatchPredictor:
             lgb_pred = self.lgb_model.predict(X_scaled)[0]
             ensemble_pred = (xgb_pred + lgb_pred) / 2
             
-            # 计算综合评分
-            ensemble_r2 = self.meta.get('ensemble_r2', 0.5)
-            score = ensemble_pred * ensemble_r2 * 100
+            # v2.0 评分: 预测收益 × RankIC 缩放
+            rank_ic = self.meta.get('ensemble_rank_ic', 0.04)
+            score = ensemble_pred * rank_ic * 100
             action = 'HOLD'
-            if score > 0.3:
-                action = 'STRONG_BUY'
-            elif score > 0.1:
-                action = 'BUY'
-            elif score < -0.1:
-                action = 'WATCH'
+            if score > 0.08: action = 'STRONG_BUY'
+            elif score > 0.03: action = 'BUY'
+            elif score < -0.03: action = 'WATCH'
             
             return {
                 'code': code,
@@ -160,9 +169,9 @@ class FastBatchPredictor:
                 'action': action,
                 'confidence': float(abs(ensemble_pred)),
                 'score': float(score),
-                'rsi': float(df['rsi6'].iloc[-1]) if pd.notna(df['rsi6'].iloc[-1]) else 50,
-                'trend': 'up' if df['return_5d'].iloc[-1] > 0 else 'down',
-                'volatility': float(df['volatility_20'].iloc[-1] * np.sqrt(252)) if pd.notna(df['volatility_20'].iloc[-1]) else 0,
+                'rsi': float(df['rsi_6'].iloc[-1]) if pd.notna(df['rsi_6'].iloc[-1]) else 50,
+                'trend': 'up' if df['ret_5d'].iloc[-1] > 0 else 'down',
+                'volatility': float(df['vol_20d'].iloc[-1] * np.sqrt(252)) if pd.notna(df['vol_20d'].iloc[-1]) else 0,
             }
         except Exception as e:
             return None
@@ -186,7 +195,7 @@ class FastBatchPredictor:
         
         # 并发获取所有数据
         with ThreadPoolExecutor(max_workers=self.max_workers) as executor:
-            futures = {executor.submit(self.loader.load_history, code, 15, True): code 
+            futures = {executor.submit(self.loader.load_history, code, 6, True): code 
                       for code in stocks}
             
             loaded = 0

@@ -1,0 +1,2126 @@
+✅ 配置文件加载成功（优化版 v11.0）
+login success!
+✅ baostock 登录成功
+======================================================================
+🚀 高效批量预测系统启动
+======================================================================
+📊 获取中证1000成分股列表...
+✅ 从本地文件加载 1000 只股票
+✅ 获取 1000 只股票
+📊 目标股票数: 1000
+
+📥 预加载数据 (并发数: 15)...
+   📦 从缓存加载 sz.000019
+   📦 从缓存加载 sz.000029   📦 从缓存加载 sz.000012
+
+   📦 从缓存加载 sz.000028
+   📦 从缓存加载 sz.000035   📦 从缓存加载 sz.000049   📦 从缓存加载 sz.000030
+
+
+   📦 从缓存加载 sz.000058
+   📦 从缓存加载 sz.000048
+   📦 从缓存加载 sz.000059   📦 从缓存加载 sz.000061   📦 从缓存加载 sz.000089
+
+
+   📦 从缓存加载 sz.000065
+   📦 从缓存加载 sz.000498
+   📦 从缓存加载 sz.000099   📦 从缓存加载 sz.000156
+
+   📦 从缓存加载 sz.000403
+   📦 从缓存加载 sz.000422
+   📦 从缓存加载 sz.000503   📦 从缓存加载 sz.000420
+
+   📦 从缓存加载 sz.000552
+   📦 从缓存加载 sz.000589   📦 从缓存加载 sz.000612   📦 从缓存加载 sz.000543
+   📦 从缓存加载 sz.000600
+
+   📦 从缓存加载 sz.000581   📦 从缓存加载 sz.000557
+
+   📦 从缓存加载 sz.000603   📦 从缓存加载 sz.000567
+
+
+   📦 从缓存加载 sz.000597   📦 从缓存加载 sz.000550
+
+   📦 从缓存加载 sz.000555
+   📦 从缓存加载 sz.000620   📦 从缓存加载 sz.000682
+   📦 从缓存加载 sz.000636   📦 从缓存加载 sz.000628
+
+   📦 从缓存加载 sz.000650   📦 从缓存加载 sz.000686   📦 从缓存加载 sz.000672
+   📦 从缓存加载 sz.000681
+
+
+
+   📦 从缓存加载 sz.000690
+   📦 从缓存加载 sz.000676
+   📦 从缓存加载 sz.000719   📦 从缓存加载 sz.000685
+   📦 从缓存加载 sz.000688
+
+   📦 从缓存加载 sz.000680
+   📦 从缓存加载 sz.000712
+   📦 从缓存加载 sz.000762   📦 从缓存加载 sz.000761   📦 从缓存加载 sz.000791
+
+
+   📦 从缓存加载 sz.000737   📦 从缓存加载 sz.000727
+
+   📦 从缓存加载 sz.000758
+   📦 从缓存加载 sz.000766   📦 从缓存加载 sz.000810
+   📦 从缓存加载 sz.000778   📦 从缓存加载 sz.000801   📦 从缓存加载 sz.000795
+   📦 从缓存加载 sz.000828
+
+
+   📦 从缓存加载 sz.000813
+
+   📦 从缓存加载 sz.000767
+   📦 从缓存加载 sz.000756   📦 从缓存加载 sz.000860   📦 从缓存加载 sz.000811   📦 从缓存加载 sz.000837
+   📦 从缓存加载 sz.000875   📦 从缓存加载 sz.000901   📦 从缓存加载 sz.000833
+
+   📦 从缓存加载 sz.000848
+
+
+
+
+   📦 从缓存加载 sz.000829
+   📦 从缓存加载 sz.000880   📦 从缓存加载 sz.000917   📦 从缓存加载 sz.000902   📦 从缓存加载 sz.000885
+
+
+   📦 从缓存加载 sz.000950
+   📦 从缓存加载 sz.000899   📦 从缓存加载 sz.000913
+   📦 从缓存加载 sz.000930
+   📦 从缓存加载 sz.000927
+   📦 从缓存加载 sz.000966
+
+
+   📦 从缓存加载 sz.001203   📦 从缓存加载 sz.000935
+   📦 从缓存加载 sz.000970   📦 从缓存加载 sz.001227
+   📦 从缓存加载 sz.000923
+
+   📦 从缓存加载 sz.000990   📦 从缓存加载 sz.001308   📦 从缓存加载 sz.000969
+
+
+   📦 从缓存加载 sz.001236
+
+   📦 从缓存加载 sz.000928
+   📦 从缓存加载 sz.001301
+   📦 从缓存加载 sz.001337   📦 从缓存加载 sz.001382   📦 从缓存加载 sz.001309
+   📦 从缓存加载 sz.002004
+
+
+   📦 从缓存加载 sz.001339   📦 从缓存加载 sz.001356   📦 从缓存加载 sz.001914
+
+   📦 从缓存加载 sz.002003
+
+   📦 从缓存加载 sz.002010   📦 从缓存加载 sz.001287   📦 从缓存加载 sz.002023
+
+
+  预加载进度: 100/1000 | 预计剩余: 1秒
+   📦 从缓存加载 sz.002019
+   📦 从缓存加载 sz.002017   📦 从缓存加载 sz.002020
+
+   📦 从缓存加载 sz.002036
+   📦 从缓存加载 sz.002006   📦 从缓存加载 sz.002041
+   📦 从缓存加载 sz.002038
+
+   📦 从缓存加载 sz.002043   📦 从缓存加载 sz.002011
+
+   📦 从缓存加载 sz.002053
+   📦 从缓存加载 sz.002045
+   📦 从缓存加载 sz.002015
+   📦 从缓存加载 sz.002061
+   📦 从缓存加载 sz.002051   📦 从缓存加载 sz.002077   📦 从缓存加载 sz.002079
+
+
+   📦 从缓存加载 sz.002046
+   📦 从缓存加载 sz.002060
+   📦 从缓存加载 sz.002081   📦 从缓存加载 sz.002063
+
+   📦 从缓存加载 sz.002048
+   📦 从缓存加载 sz.002068   📦 从缓存加载 sz.002075   📦 从缓存加载 sz.002097
+   📦 从缓存加载 sz.002093
+
+
+   📦 从缓存加载 sz.002099   📦 从缓存加载 sz.002121   📦 从缓存加载 sz.002091
+
+
+   📦 从缓存加载 sz.002101
+   📦 从缓存加载 sz.002096
+   📦 从缓存加载 sz.002100
+   📦 从缓存加载 sz.002104
+   📦 从缓存加载 sz.002073   📦 从缓存加载 sz.002125
+
+   📦 从缓存加载 sz.002149
+   📦 从缓存加载 sz.002127   📦 从缓存加载 sz.002151   📦 从缓存加载 sz.002145
+   📦 从缓存加载 sz.002110
+   📦 从缓存加载 sz.002158
+   📦 从缓存加载 sz.002174
+   📦 从缓存加载 sz.002183
+
+   📦 从缓存加载 sz.002182   📦 从缓存加载 sz.002139
+   📦 从缓存加载 sz.002192
+
+
+   📦 从缓存加载 sz.002163   📦 从缓存加载 sz.002123
+
+   📦 从缓存加载 sz.002176
+   📦 从缓存加载 sz.002216
+   📦 从缓存加载 sz.002170   📦 从缓存加载 sz.002212   📦 从缓存加载 sz.002215   📦 从缓存加载 sz.002204
+
+
+
+   📦 从缓存加载 sz.002171   📦 从缓存加载 sz.002239
+   📦 从缓存加载 sz.002237
+
+   📦 从缓存加载 sz.002226   📦 从缓存加载 sz.002194   📦 从缓存加载 sz.002222
+   📦 从缓存加载 sz.002243   📦 从缓存加载 sz.002221
+
+
+   📦 从缓存加载 sz.002233
+
+   📦 从缓存加载 sz.002270
+   📦 从缓存加载 sz.002242   📦 从缓存加载 sz.002249   📦 从缓存加载 sz.002268   📦 从缓存加载 sz.002245   📦 从缓存加载 sz.002219
+
+
+
+   📦 从缓存加载 sz.002258   📦 从缓存加载 sz.002267
+
+
+   📦 从缓存加载 sz.002254   📦 从缓存加载 sz.002287
+
+   📦 从缓存加载 sz.002276
+   📦 从缓存加载 sz.002292
+   📦 从缓存加载 sz.002275
+   📦 从缓存加载 sz.002251   📦 从缓存加载 sz.002315
+
+   📦 从缓存加载 sz.002326   📦 从缓存加载 sz.002324
+
+   📦 从缓存加载 sz.002320   📦 从缓存加载 sz.002332   📦 从缓存加载 sz.002317   📦 从缓存加载 sz.002302   📦 从缓存加载 sz.002345
+
+
+   📦 从缓存加载 sz.002368
+
+   📦 从缓存加载 sz.002354
+
+   📦 从缓存加载 sz.002399   📦 从缓存加载 sz.002378
+
+   📦 从缓存加载 sz.002351
+   📦 从缓存加载 sz.002338   📦 从缓存加载 sz.002396
+
+   📦 从缓存加载 sz.002400   📦 从缓存加载 sz.002389   📦 从缓存加载 sz.002405
+   📦 从缓存加载 sz.002390
+   📦 从缓存加载 sz.002373   📦 从缓存加载 sz.002364
+   📦 从缓存加载 sz.002408
+
+   📦 从缓存加载 sz.002428
+
+
+   📦 从缓存加载 sz.002484   📦 从缓存加载 sz.002458
+
+  预加载进度: 200/1000 | 预计剩余: 1秒   📦 从缓存加载 sz.002434
+   📦 从缓存加载 sz.002497
+
+   📦 从缓存加载 sz.002511   📦 从缓存加载 sz.002456   📦 从缓存加载 sz.002498
+
+   📦 从缓存加载 sz.002489   📦 从缓存加载 sz.002421
+   📦 从缓存加载 sz.002487   📦 从缓存加载 sz.002516
+   📦 从缓存加载 sz.002507   📦 从缓存加载 sz.002416   📦 从缓存加载 sz.002506
+
+
+   📦 从缓存加载 sz.002468
+   📦 从缓存加载 sz.002488
+
+
+
+   📦 从缓存加载 sz.002534   📦 从缓存加载 sz.002518
+   📦 从缓存加载 sz.002531
+
+   📦 从缓存加载 sz.002536
+   📦 从缓存加载 sz.002541   📦 从缓存加载 sz.002543   📦 从缓存加载 sz.002537
+
+   📦 从缓存加载 sz.002545
+   📦 从缓存加载 sz.002544
+   📦 从缓存加载 sz.002539   📦 从缓存加载 sz.002588
+
+
+   📦 从缓存加载 sz.002550   📦 从缓存加载 sz.002563   📦 从缓存加载 sz.002611
+   📦 从缓存加载 sz.002626
+
+   📦 从缓存加载 sz.002572
+   📦 从缓存加载 sz.002597
+
+   📦 从缓存加载 sz.002557   📦 从缓存加载 sz.002617
+   📦 从缓存加载 sz.002605
+
+   📦 从缓存加载 sz.002649   📦 从缓存加载 sz.002690
+
+   📦 从缓存加载 sz.002635   📦 从缓存加载 sz.002654   📦 从缓存加载 sz.002612   📦 从缓存加载 sz.002643
+
+
+   📦 从缓存加载 sz.002651
+
+   📦 从缓存加载 sz.002675
+   📦 从缓存加载 sz.002706   📦 从缓存加载 sz.002716
+
+   📦 从缓存加载 sz.002668   📦 从缓存加载 sz.002745
+   📦 从缓存加载 sz.002681
+   📦 从缓存加载 sz.002705   📦 从缓存加载 sz.002697
+   📦 从缓存加载 sz.002737
+   📦 从缓存加载 sz.002727
+
+
+   📦 从缓存加载 sz.002698   📦 从缓存加载 sz.002755
+
+   📦 从缓存加载 sz.002747   📦 从缓存加载 sz.002761
+   📦 从缓存加载 sz.002815
+   📦 从缓存加载 sz.002779
+
+   📦 从缓存加载 sz.002701   📦 从缓存加载 sz.002777
+   📦 从缓存加载 sz.002827   📦 从缓存加载 sz.002791
+
+
+   📦 从缓存加载 sz.002832   📦 从缓存加载 sz.002859
+   📦 从缓存加载 sz.002839
+
+   📦 从缓存加载 sz.002840
+   📦 从缓存加载 sz.002807
+   📦 从缓存加载 sz.002895
+   📦 从缓存加载 sz.002847
+   📦 从缓存加载 sz.002906
+   📦 从缓存加载 sz.002891   📦 从缓存加载 sz.002911
+
+   📦 从缓存加载 sz.002867   📦 从缓存加载 sz.002901
+   📦 从缓存加载 sz.002892   📦 从缓存加载 sz.002896   📦 从缓存加载 sz.002882
+   📦 从缓存加载 sz.002925
+
+   📦 从缓存加载 sz.002881
+
+
+   📦 从缓存加载 sz.002897
+   📦 从缓存加载 sz.002929   📦 从缓存加载 sz.002928   📦 从缓存加载 sz.002947   📦 从缓存加载 sz.002913
+
+   📦 从缓存加载 sz.002967
+
+
+   📦 从缓存加载 sz.002941   📦 从缓存加载 sz.002936   📦 从缓存加载 sz.002946
+
+   📦 从缓存加载 sz.002965
+
+   📦 从缓存加载 sz.002948   📦 从缓存加载 sz.002960
+   📦 从缓存加载 sz.002985
+
+   📦 从缓存加载 sz.003012   📦 从缓存加载 sz.002987   📦 从缓存加载 sz.003006
+
+   📦 从缓存加载 sz.002978
+
+   📦 从缓存加载 sz.002979   📦 从缓存加载 sz.002993
+
+   📦 从缓存加载 sz.300008   📦 从缓存加载 sz.300007  预加载进度: 300/1000 | 预计剩余: 1秒
+   📦 从缓存加载 sz.300031
+
+
+   📦 从缓存加载 sz.300047
+   📦 从缓存加载 sz.300034
+   📦 从缓存加载 sz.300026
+   📦 从缓存加载 sz.003039   📦 从缓存加载 sz.300009   📦 从缓存加载 sz.300045
+
+
+   📦 从缓存加载 sz.300036
+   📦 从缓存加载 sz.300077   📦 从缓存加载 sz.300075
+
+   📦 从缓存加载 sz.300085   📦 从缓存加载 sz.300065
+   📦 从缓存加载 sz.300035
+
+   📦 从缓存加载 sz.300080
+   📦 从缓存加载 sz.300079
+   📦 从缓存加载 sz.300098
+   📦 从缓存加载 sz.300049   📦 从缓存加载 sz.300083
+   📦 从缓存加载 sz.300088   📦 从缓存加载 sz.300131
+
+   📦 从缓存加载 sz.300102
+   📦 从缓存加载 sz.300087   📦 从缓存加载 sz.300101
+   📦 从缓存加载 sz.300127
+
+
+   📦 从缓存加载 sz.300119
+   📦 从缓存加载 sz.300133
+   📦 从缓存加载 sz.300181   📦 从缓存加载 sz.300113   📦 从缓存加载 sz.300185   📦 从缓存加载 sz.300134   📦 从缓存加载 sz.300166
+
+   📦 从缓存加载 sz.300151   📦 从缓存加载 sz.300180
+   📦 从缓存加载 sz.300171
+
+
+
+   📦 从缓存加载 sz.300130
+
+   📦 从缓存加载 sz.300199   📦 从缓存加载 sz.300188
+   📦 从缓存加载 sz.300182
+
+   📦 从缓存加载 sz.300184   📦 从缓存加载 sz.300224
+   📦 从缓存加载 sz.300170
+
+   📦 从缓存加载 sz.300226   📦 从缓存加载 sz.300244   📦 从缓存加载 sz.300232
+   📦 从缓存加载 sz.300183   📦 从缓存加载 sz.300257
+   📦 从缓存加载 sz.300260   📦 从缓存加载 sz.300236
+
+
+
+   📦 从缓存加载 sz.300253
+
+   📦 从缓存加载 sz.300229   📦 从缓存加载 sz.300276   📦 从缓存加载 sz.300294
+
+
+   📦 从缓存加载 sz.300284
+   📦 从缓存加载 sz.300303
+   📦 从缓存加载 sz.300296   📦 从缓存加载 sz.300327
+   📦 从缓存加载 sz.300323   📦 从缓存加载 sz.300315
+
+   📦 从缓存加载 sz.300337
+   📦 从缓存加载 sz.300378
+
+   📦 从缓存加载 sz.300341   📦 从缓存加载 sz.300319   📦 从缓存加载 sz.300357
+
+
+   📦 从缓存加载 sz.300363
+   📦 从缓存加载 sz.300409   📦 从缓存加载 sz.300398   📦 从缓存加载 sz.300348
+   📦 从缓存加载 sz.300360
+
+
+   📦 从缓存加载 sz.300428   📦 从缓存加载 sz.300298
+
+   📦 从缓存加载 sz.300416   📦 从缓存加载 sz.300443
+   📦 从缓存加载 sz.300406
+   📦 从缓存加载 sz.300415   📦 从缓存加载 sz.300401
+   📦 从缓存加载 sz.300446
+
+
+   📦 从缓存加载 sz.300451
+   📦 从缓存加载 sz.300457   📦 从缓存加载 sz.300456
+   📦 从缓存加载 sz.300459   📦 从缓存加载 sz.300438   📦 从缓存加载 sz.300455
+
+   📦 从缓存加载 sz.300525
+
+   📦 从缓存加载 sz.300475   📦 从缓存加载 sz.300548
+
+   📦 从缓存加载 sz.300470   📦 从缓存加载 sz.300568
+   📦 从缓存加载 sz.300492   📦 从缓存加载 sz.300468   📦 从缓存加载 sz.300482
+
+
+
+
+   📦 从缓存加载 sz.300579   📦 从缓存加载 sz.300463
+
+   📦 从缓存加载 sz.300576
+   📦 从缓存加载 sz.300493
+   📦 从缓存加载 sz.300580
+   📦 从缓存加载 sz.300573
+   📦 从缓存加载 sz.300595
+   📦 从缓存加载 sz.300598   📦 从缓存加载 sz.300607  预加载进度: 400/1000 | 预计剩余: 1秒   📦 从缓存加载 sz.300602
+
+
+
+   📦 从缓存加载 sz.300620   📦 从缓存加载 sz.300638
+
+   📦 从缓存加载 sz.300641   📦 从缓存加载 sz.300634   📦 从缓存加载 sz.300657
+
+   📦 从缓存加载 sz.300613   📦 从缓存加载 sz.300633
+   📦 从缓存加载 sz.300660   📦 从缓存加载 sz.300593
+
+
+   📦 从缓存加载 sz.300618
+
+   📦 从缓存加载 sz.300666   📦 从缓存加载 sz.300624
+   📦 从缓存加载 sz.300682
+   📦 从缓存加载 sz.300655   📦 从缓存加载 sz.300687
+   📦 从缓存加载 sz.300674
+
+   📦 从缓存加载 sz.300702
+
+   📦 从缓存加载 sz.300685
+   📦 从缓存加载 sz.300693
+   📦 从缓存加载 sz.300705
+   📦 从缓存加载 sz.300725
+   📦 从缓存加载 sz.300663
+   📦 从缓存加载 sz.300672
+   📦 从缓存加载 sz.300678   📦 从缓存加载 sz.300723
+
+   📦 从缓存加载 sz.300768
+   📦 从缓存加载 sz.300726
+   📦 从缓存加载 sz.300762
+   📦 从缓存加载 sz.300776   📦 从缓存加载 sz.300738
+   📦 从缓存加载 sz.300747   📦 从缓存加载 sz.300772
+
+
+   📦 从缓存加载 sz.300783   📦 从缓存加载 sz.300773
+   📦 从缓存加载 sz.300761
+   📦 从缓存加载 sz.300770
+   📦 从缓存加载 sz.300820
+
+   📦 从缓存加载 sz.300779
+   📦 从缓存加载 sz.300775   📦 从缓存加载 sz.300777   📦 从缓存加载 sz.300809
+   📦 从缓存加载 sz.300841   📦 从缓存加载 sz.300811
+
+   📦 从缓存加载 sz.300850
+   📦 从缓存加载 sz.300755   📦 从缓存加载 sz.300827
+
+
+
+   📦 从缓存加载 sz.300855   📦 从缓存加载 sz.300821
+
+   📦 从缓存加载 sz.300856   📦 从缓存加载 sz.300870
+   📦 从缓存加载 sz.300917
+
+   📦 从缓存加载 sz.300913   📦 从缓存加载 sz.300925
+   📦 从缓存加载 sz.300861   📦 从缓存加载 sz.301004
+   📦 从缓存加载 sz.301000
+
+   📦 从缓存加载 sz.300910
+   📦 从缓存加载 sz.300926
+   📦 从缓存加载 sz.301029   📦 从缓存加载 sz.300872
+
+
+   📦 从缓存加载 sz.301015   📦 从缓存加载 sz.301018   📦 从缓存加载 sz.301031
+   📦 从缓存加载 sz.301061   📦 从缓存加载 sz.300953   📦 从缓存加载 sz.301050   📦 从缓存加载 sz.301047
+
+
+
+
+
+   📦 从缓存加载 sz.301091
+   📦 从缓存加载 sz.301035
+   📦 从缓存加载 sz.301071
+   📦 从缓存加载 sz.301101
+   📦 从缓存加载 sz.301095   📦 从缓存加载 sz.301155   📦 从缓存加载 sz.301078
+   📦 从缓存加载 sz.301171   📦 从缓存加载 sz.301109   📦 从缓存加载 sz.301039
+
+
+   📦 从缓存加载 sz.301175
+   📦 从缓存加载 sz.301177
+
+
+   📦 从缓存加载 sz.301205
+   📦 从缓存加载 sz.301207
+   📦 从缓存加载 sz.301217
+   📦 从缓存加载 sz.301127   📦 从缓存加载 sz.301153
+
+   📦 从缓存加载 sz.301087
+   📦 从缓存加载 sz.301291
+   📦 从缓存加载 sz.301263
+   📦 从缓存加载 sz.301215
+   📦 从缓存加载 sz.301267   📦 从缓存加载 sz.301219   📦 从缓存加载 sz.301238   📦 从缓存加载 sz.301316
+
+
+
+   📦 从缓存加载 sz.301297   📦 从缓存加载 sz.301275   📦 从缓存加载 sz.301339
+
+
+   📦 从缓存加载 sz.301262   📦 从缓存加载 sz.301327
+   📦 从缓存加载 sz.301268
+
+  预加载进度: 500/1000 | 预计剩余: 1秒   📦 从缓存加载 sz.301293
+
+   📦 从缓存加载 sz.301325   📦 从缓存加载 sz.301363
+   📦 从缓存加载 sz.301381   📦 从缓存加载 sz.301487   📦 从缓存加载 sz.301345
+
+
+   📦 从缓存加载 sz.301376   📦 从缓存加载 sz.301371
+
+
+   📦 从缓存加载 sz.301458   📦 从缓存加载 sz.301511
+   📦 从缓存加载 sz.301392   📦 从缓存加载 sz.301500
+
+
+   📦 从缓存加载 sz.301510   📦 从缓存加载 sz.301377
+
+   📦 从缓存加载 sz.301508
+   📦 从缓存加载 sz.301551   📦 从缓存加载 sz.301550
+   📦 从缓存加载 sz.301556
+
+   📦 从缓存加载 sz.301522   📦 从缓存加载 sz.301592
+   📦 从缓存加载 sz.301565
+   📦 从缓存加载 sz.301571
+
+   📦 从缓存加载 sz.301600   📦 从缓存加载 sz.301526
+
+   📦 从缓存加载 sz.301602
+   📦 从缓存加载 sz.301678
+   📦 从缓存加载 sz.301665
+   📦 从缓存加载 sz.301626
+   📦 从缓存加载 sz.301606   📦 从缓存加载 sz.301622
+   📦 从缓存加载 sz.301631   📦 从缓存加载 sz.301589   📦 从缓存加载 sh.600012   📦 从缓存加载 sh.600033
+   📦 从缓存加载 sz.301658
+
+
+   📦 从缓存加载 sh.600020
+   📦 从缓存加载 sh.600017
+   📦 从缓存加载 sh.600006
+
+
+   📦 从缓存加载 sh.600055
+   📦 从缓存加载 sh.600057   📦 从缓存加载 sh.600056
+
+   📦 从缓存加载 sh.600022
+   📦 从缓存加载 sh.600094   📦 从缓存加载 sh.600037
+   📦 从缓存加载 sh.600063   📦 从缓存加载 sh.600114   📦 从缓存加载 sh.600064
+
+
+   📦 从缓存加载 sh.600058
+   📦 从缓存加载 sh.600075   📦 从缓存加载 sh.600072   📦 从缓存加载 sh.600059   📦 从缓存加载 sh.600113
+
+
+
+
+   📦 从缓存加载 sh.600100
+   📦 从缓存加载 sh.600105
+   📦 从缓存加载 sh.600116
+   📦 从缓存加载 sh.600123   📦 从缓存加载 sh.600129
+
+   📦 从缓存加载 sh.600133
+   📦 从缓存加载 sh.600167   📦 从缓存加载 sh.600151
+   📦 从缓存加载 sh.600179   📦 从缓存加载 sh.600158
+   📦 从缓存加载 sh.600125
+
+
+   📦 从缓存加载 sh.600186
+   📦 从缓存加载 sh.600120   📦 从缓存加载 sh.600185
+
+   📦 从缓存加载 sh.600197   📦 从缓存加载 sh.600163
+
+   📦 从缓存加载 sh.600206
+   📦 从缓存加载 sh.600210
+   📦 从缓存加载 sh.600223   📦 从缓存加载 sh.600155   📦 从缓存加载 sh.600211
+
+
+   📦 从缓存加载 sh.600226
+   📦 从缓存加载 sh.600201   📦 从缓存加载 sh.600216   📦 从缓存加载 sh.600258
+   📦 从缓存加载 sh.600217
+
+
+   📦 从缓存加载 sh.600248   📦 从缓存加载 sh.600259   📦 从缓存加载 sh.600246
+
+   📦 从缓存加载 sh.600267   📦 从缓存加载 sh.600266
+
+
+   📦 从缓存加载 sh.600301   📦 从缓存加载 sh.600269
+
+   📦 从缓存加载 sh.600252
+   📦 从缓存加载 sh.600292
+   📦 从缓存加载 sh.600273
+   📦 从缓存加载 sh.600323   📦 从缓存加载 sh.600315
+
+   📦 从缓存加载 sh.600285   📦 从缓存加载 sh.600328   📦 从缓存加载 sh.600305   📦 从缓存加载 sh.600338
+
+
+   📦 从缓存加载 sh.600320
+   📦 从缓存加载 sh.600335   📦 从缓存加载 sh.600353
+
+   📦 从缓存加载 sh.600330   📦 从缓存加载 sh.600331   📦 从缓存加载 sh.600361
+
+
+   📦 从缓存加载 sh.600388   📦 从缓存加载 sh.600389
+
+
+   📦 从缓存加载 sh.600373
+   📦 从缓存加载 sh.600325   📦 从缓存加载 sh.600366
+   📦 从缓存加载 sh.600403
+
+  预加载进度: 600/1000 | 预计剩余: 0秒
+   📦 从缓存加载 sh.600458   📦 从缓存加载 sh.600452
+
+   📦 从缓存加载 sh.600399   📦 从缓存加载 sh.600395
+   📦 从缓存加载 sh.600422
+
+   📦 从缓存加载 sh.600416
+   📦 从缓存加载 sh.600456
+   📦 从缓存加载 sh.600420   📦 从缓存加载 sh.600461   📦 从缓存加载 sh.600409
+
+
+   📦 从缓存加载 sh.600446
+   📦 从缓存加载 sh.600459
+   📦 从缓存加载 sh.600509   📦 从缓存加载 sh.600550
+   📦 从缓存加载 sh.600502   📦 从缓存加载 sh.600529
+   📦 从缓存加载 sh.600480
+
+
+   📦 从缓存加载 sh.600490   📦 从缓存加载 sh.600507
+   📦 从缓存加载 sh.600475   📦 从缓存加载 sh.600428
+
+   📦 从缓存加载 sh.600478   📦 从缓存加载 sh.600531   📦 从缓存加载 sh.600556
+
+
+   📦 从缓存加载 sh.600508   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.      从baostock获取 sh.600572...
+
+   📦 从缓存加载 sh.600557   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.600559...   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.600586...   📦 从缓存加载 sh.600552   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.600575...
+
+      从baostock获取 sh.600595...   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+
+      从baostock获取 sh.600577...      从baostock获取 sh.600621...      从baostock获取 sh.600596...
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.      从baostock获取 sh.600587...   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+
+      从baostock获取 sh.600629...   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.600597...
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+
+      从baostock获取 sh.600618...      从baostock获取 sh.600619...      从baostock获取 sh.600623...      从baostock获取 sh.600612...'utf-8' codec can't decode byte 0xa8 in position 0: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.600633...'utf-8' codec can't decode byte 0xbc in position 0: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.600635...'utf-8' codec can't decode byte 0xc3 in position 2: invalid continuation byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.600639...'utf-8' codec can't decode byte 0xa7 in position 0: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.600640...'utf-8' codec can't decode byte 0x93 in position 0: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.600641...'utf-8' codec can't decode bytes in position 0-1: invalid continuation byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.600643...'utf-8' codec can't decode byte 0x96 in position 0: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.600645...'utf-8' codec can't decode byte 0xf1 in position 0: invalid continuation byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.600649...'utf-8' codec can't decode byte 0xf2 in position 3: invalid continuation byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.600651...'utf-8' codec can't decode byte 0xde in position 0: invalid continuation byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.600654...'utf-8' codec can't decode byte 0xba in position 1: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.600657...'utf-8' codec can't decode byte 0xeb in position 5: invalid continuation byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.600662...'utf-8' codec can't decode bytes in position 0-1: invalid continuation byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.600664...'utf-8' codec can't decode byte 0x84 in position 0: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.600667...'utf-8' codec can't decode byte 0xa7 in position 0: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.600675...'utf-8' codec can't decode byte 0x91 in position 6: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.600682...'utf-8' codec can't decode byte 0xa2 in position 2: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.600686...'utf-8' codec can't decode byte 0xf4 in position 0: invalid continuation byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.600710...'utf-8' codec can't decode byte 0xfc in position 0: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.600717...Error -5 while decompressing data: incomplete or truncated stream
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.600718...Error -3 while decompressing data: invalid distance too far back
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.600726...'utf-8' codec can't decode byte 0x86 in position 2: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.600728...'utf-8' codec can't decode byte 0xb2 in position 1: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.600729...Error -3 while decompressing data: invalid distance too far back
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.600740...'utf-8' codec can't decode byte 0x98 in position 0: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.600744...'utf-8' codec can't decode byte 0xd2 in position 1: invalid continuation byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.600746...'utf-8' codec can't decode byte 0xe2 in position 1: invalid continuation byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.600750...'utf-8' codec can't decode byte 0xa4 in position 6: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.600751...'utf-8' codec can't decode byte 0xb1 in position 4: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.600757...Error -3 while decompressing data: invalid distance too far back
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.600761...'utf-8' codec can't decode byte 0x8e in position 0: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.600771...'utf-8' codec can't decode byte 0x9a in position 0: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.600773...Error -3 while decompressing data: invalid distance too far back
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.600776...'utf-8' codec can't decode byte 0xa0 in position 0: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.600782...'utf-8' codec can't decode byte 0xd7 in position 0: invalid continuation byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.600783...'utf-8' codec can't decode byte 0x89 in position 2: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.600787...'utf-8' codec can't decode byte 0xcf in position 1: invalid continuation byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.600789...'utf-8' codec can't decode byte 0xa4 in position 3: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.600810...'utf-8' codec can't decode byte 0xa3 in position 0: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.600812...'utf-8' codec can't decode byte 0xf8 in position 0: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.600821...'utf-8' codec can't decode byte 0xa0 in position 0: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.600827...'utf-8' codec can't decode byte 0xec in position 0: invalid continuation byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.600835...Error -3 while decompressing data: invalid distance too far back
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.600850...'utf-8' codec can't decode byte 0xa0 in position 3: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.600859...'utf-8' codec can't decode byte 0xd5 in position 1: invalid continuation byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.600861...Error -3 while decompressing data: invalid distance too far back
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.600864...'utf-8' codec can't decode byte 0xd6 in position 0: invalid continuation byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.600866...Error -3 while decompressing data: invalid distance too far back
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.600867...'utf-8' codec can't decode byte 0x82 in position 0: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.600869...'utf-8' codec can't decode byte 0xc6 in position 0: invalid continuation byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.600872...Error -3 while decompressing data: invalid distance too far back
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.600877...'utf-8' codec can't decode byte 0xfc in position 1: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.600882...Error -3 while decompressing data: invalid distance too far back
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.600888...'utf-8' codec can't decode byte 0xee in position 1: invalid continuation byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.600894...Error -3 while decompressing data: invalid distance too far back
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 290. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.600903...'utf-8' codec can't decode byte 0xf9 in position 0: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.600908...'utf-8' codec can't decode byte 0xbc in position 1: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.600916...'utf-8' codec can't decode byte 0xf1 in position 1: invalid continuation byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.600928...'utf-8' codec can't decode byte 0xdf in position 0: invalid continuation byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.600929...'utf-8' codec can't decode byte 0x86 in position 0: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.600933...'utf-8' codec can't decode byte 0x9c in position 1: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.600961...Error -3 while decompressing data: invalid distance too far back
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.600963...'utf-8' codec can't decode bytes in position 0-1: invalid continuation byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.600971...'utf-8' codec can't decode byte 0xc2 in position 0: invalid continuation byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.600975...'utf-8' codec can't decode bytes in position 2-3: invalid continuation byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.600986...Error -3 while decompressing data: invalid distance too far back
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.600993...'utf-8' codec can't decode byte 0xad in position 0: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.600996...Error -3 while decompressing data: invalid distance too far back
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.600997...Error -3 while decompressing data: invalid distance too far back
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 291. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.601003...'utf-8' codec can't decode byte 0xc9 in position 0: invalid continuation byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 291. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.601020...'utf-8' codec can't decode byte 0xe2 in position 0: invalid continuation byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.601022...'utf-8' codec can't decode byte 0xb4 in position 0: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.601033...Error -3 while decompressing data: invalid distance too far back
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.601038...'utf-8' codec can't decode byte 0xa2 in position 1: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.601068...'utf-8' codec can't decode byte 0xa7 in position 1: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.601069...'utf-8' codec can't decode byte 0x87 in position 4: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.601083...'utf-8' codec can't decode byte 0x87 in position 4: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.601089...'utf-8' codec can't decode byte 0xa8 in position 2: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.601096...'utf-8' codec can't decode byte 0x96 in position 7: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.601101...'utf-8' codec can't decode byte 0x9f in position 4: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.601107...'utf-8' codec can't decode byte 0xe7 in position 0: invalid continuation byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.601126...'utf-8' codec can't decode byte 0xd9 in position 0: invalid continuation byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.601137...Error -3 while decompressing data: invalid distance too far back
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.601163...Error -3 while decompressing data: invalid distance too far back
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.601187...'utf-8' codec can't decode byte 0x80 in position 0: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.601200...'utf-8' codec can't decode byte 0xa4 in position 1: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.601208...'utf-8' codec can't decode byte 0xea in position 0: invalid continuation byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.601222...'utf-8' codec can't decode byte 0xa9 in position 0: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.601311...Error -3 while decompressing data: invalid distance too far back
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.601326...'utf-8' codec can't decode byte 0xb4 in position 1: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.601369...Error -3 while decompressing data: invalid distance too far back
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.601375...'utf-8' codec can't decode byte 0x80 in position 1: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 292. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.601500...'utf-8' codec can't decode byte 0xce in position 0: invalid continuation byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 286. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.601519...Error -3 while decompressing data: invalid distance too far back
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.601528...'utf-8' codec can't decode byte 0xf9 in position 0: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.601595...'utf-8' codec can't decode byte 0xc1 in position 0: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.601606...'utf-8' codec can't decode byte 0x88 in position 2: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.601609...'utf-8' codec can't decode byte 0xff in position 1: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.601619...'utf-8' codec can't decode byte 0xfc in position 0: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.601636...'utf-8' codec can't decode byte 0x9a in position 2: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.601677...Error -3 while decompressing data: invalid distance too far back
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.601678...'utf-8' codec can't decode byte 0xd2 in position 2: invalid continuation byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.601702...Error -3 while decompressing data: invalid distance too far back
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.601777...'utf-8' codec can't decode byte 0xfd in position 3: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.601778...Error -3 while decompressing data: invalid distance too far back
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.601801...'utf-8' codec can't decode bytes in position 2-3: invalid continuation byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.601811...'utf-8' codec can't decode byte 0x93 in position 0: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.601858...'utf-8' codec can't decode byte 0xb5 in position 0: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.601860...'utf-8' codec can't decode byte 0xa3 in position 2: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.601869...'utf-8' codec can't decode byte 0x90 in position 0: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.601882...'utf-8' codec can't decode byte 0x9a in position 0: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.601890...'utf-8' codec can't decode bytes in position 0-1: invalid continuation byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.601900...Error -3 while decompressing data: invalid distance too far back
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.601908...'utf-8' codec can't decode byte 0xc2 in position 0: invalid continuation byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.601949...'utf-8' codec can't decode byte 0xae in position 0: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.601952...'utf-8' codec can't decode byte 0xb3 in position 3: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.601963...'utf-8' codec can't decode byte 0xb1 in position 2: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 288. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.601969...Error -3 while decompressing data: invalid distance too far back
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.601975...'utf-8' codec can't decode byte 0xef in position 1: invalid continuation byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.603005...'utf-8' codec can't decode byte 0x90 in position 3: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.603009...'utf-8' codec can't decode byte 0xe2 in position 0: invalid continuation byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.603013...'utf-8' codec can't decode byte 0x9b in position 4: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 225. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.603014...'utf-8' codec can't decode byte 0xa5 in position 0: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.603025...'utf-8' codec can't decode byte 0xa4 in position 1: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.603026...'utf-8' codec can't decode byte 0xfb in position 0: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.603027...Error -3 while decompressing data: invalid distance too far back
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.603033...'utf-8' codec can't decode bytes in position 0-1: invalid continuation byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.603039...'utf-8' codec can't decode byte 0xe9 in position 3: invalid continuation byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.603043...Error -3 while decompressing data: invalid distance too far back
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.603055...'utf-8' codec can't decode byte 0x9d in position 3: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.603057...Error -3 while decompressing data: invalid distance too far back
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.603063...Error -3 while decompressing data: invalid distance too far back
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.603072...'utf-8' codec can't decode byte 0xe1 in position 1: invalid continuation byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.603083...'utf-8' codec can't decode byte 0xb0 in position 0: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.603093...Error -3 while decompressing data: invalid distance too far back
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.603099...'utf-8' codec can't decode byte 0x8e in position 1: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.603100...Error -3 while decompressing data: invalid distance too far back
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.603103...'utf-8' codec can't decode byte 0xea in position 1: invalid continuation byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.603108...'utf-8' codec can't decode byte 0xbc in position 0: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 291. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.603118...'utf-8' codec can't decode byte 0xf4 in position 1: invalid continuation byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.603119...'utf-8' codec can't decode byte 0xf3 in position 3: invalid continuation byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.603127...'utf-8' codec can't decode byte 0xdd in position 0: invalid continuation byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.603128...Error -3 while decompressing data: invalid distance too far back
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.603162...'utf-8' codec can't decode byte 0xb8 in position 1: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.603169...'utf-8' codec can't decode byte 0x87 in position 1: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.603171...Error -3 while decompressing data: invalid distance too far back
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.603193...'utf-8' codec can't decode byte 0xfd in position 0: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.603194...Error -3 while decompressing data: invalid distance too far back
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.603197...'utf-8' codec can't decode byte 0xae in position 0: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 249. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.603202...'utf-8' codec can't decode byte 0xe0 in position 3: invalid continuation byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.603218...'utf-8' codec can't decode byte 0xc9 in position 0: invalid continuation byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.603219...'utf-8' codec can't decode byte 0x94 in position 2: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.603220...'utf-8' codec can't decode byte 0x9f in position 0: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.603227...Error -3 while decompressing data: invalid distance too far back
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.603229...Error -3 while decompressing data: invalid distance too far back
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.603236...'utf-8' codec can't decode byte 0xe9 in position 0: invalid continuation byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.603256...'utf-8' codec can't decode byte 0xe0 in position 3: invalid continuation byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 189. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.603262...'utf-8' codec can't decode byte 0xc1 in position 3: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.603267...'utf-8' codec can't decode byte 0xe4 in position 2: invalid continuation byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.603279...'utf-8' codec can't decode byte 0x91 in position 0: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.603283...'utf-8' codec can't decode byte 0xac in position 0: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.603297...'utf-8' codec can't decode byte 0xc0 in position 1: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.603299...'utf-8' codec can't decode byte 0xf8 in position 2: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.603300...'utf-8' codec can't decode byte 0x8f in position 2: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 294. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.603305...'utf-8' codec can't decode byte 0x93 in position 3: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 286. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.603306...'utf-8' codec can't decode byte 0xe5 in position 3: invalid continuation byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.603308...'utf-8' codec can't decode byte 0xe1 in position 4: invalid continuation byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.603317...Error -3 while decompressing data: invalid distance too far back
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.603323...'utf-8' codec can't decode byte 0x89 in position 2: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.603327...'utf-8' codec can't decode byte 0xfa in position 0: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.603328...'utf-8' codec can't decode byte 0xcf in position 0: invalid continuation byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.603337...'utf-8' codec can't decode byte 0xa8 in position 0: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.603355...'utf-8' codec can't decode byte 0x9e in position 6: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.603358...'utf-8' codec can't decode byte 0xa6 in position 4: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.603360...Error -3 while decompressing data: invalid distance too far back
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.603383...'utf-8' codec can't decode byte 0xbf in position 0: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.603393...'utf-8' codec can't decode byte 0xa6 in position 0: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.603395...'utf-8' codec can't decode byte 0xab in position 3: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.603456...'utf-8' codec can't decode byte 0x9d in position 0: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.603477...Error -3 while decompressing data: invalid distance too far back
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 287. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.603496...Error -5 while decompressing data: incomplete or truncated stream
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.603505...'utf-8' codec can't decode byte 0xc1 in position 0: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 291. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.603508...'utf-8' codec can't decode byte 0xe9 in position 0: invalid continuation byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.603516...'utf-8' codec can't decode byte 0xaf in position 3: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.603530...Error -3 while decompressing data: invalid distance too far back
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.603533...Error -5 while decompressing data: incomplete or truncated stream
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.603556...'utf-8' codec can't decode byte 0xed in position 0: invalid continuation byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.603567...'utf-8' codec can't decode byte 0xd8 in position 1: invalid continuation byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.603583...'utf-8' codec can't decode byte 0xe4 in position 5: invalid continuation byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.603588...Error -3 while decompressing data: invalid distance too far back
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.603599...'utf-8' codec can't decode byte 0x8c in position 1: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.603612...Error -3 while decompressing data: invalid distance too far back
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.603613...'utf-8' codec can't decode byte 0xc4 in position 0: invalid continuation byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.603619...'utf-8' codec can't decode byte 0xb1 in position 0: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.603638...'utf-8' codec can't decode bytes in position 6-7: invalid continuation byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.603662...Error -3 while decompressing data: invalid distance too far back
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.603663...'utf-8' codec can't decode bytes in position 0-1: invalid continuation byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.603667...'utf-8' codec can't decode byte 0xdc in position 0: invalid continuation byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.603678...'utf-8' codec can't decode byte 0xc5 in position 0: invalid continuation byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 287. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.603690...'utf-8' codec can't decode byte 0x9b in position 0: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.603693...Error -3 while decompressing data: invalid distance too far back
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.603698...'utf-8' codec can't decode byte 0xe2 in position 2: invalid continuation byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+   ⚠️  缓存加载失败: time data "2026-05-08" doesn't match format "%Y-%m-%d %H:%M:%S", at position 296. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+      从baostock获取 sh.603713...

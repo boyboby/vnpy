@@ -1,0 +1,12 @@
+🚀 开始更新 2026-05-12 08:51
+📊 需要更新: 2455 只
+  进度: 100/2455 | ✅4 📭0 ❌96
+  进度: 200/2455 | ✅12 📭0 ❌188
+Traceback (most recent call last):
+  File "/Users/felix/Dev/vnpy/update_cache_quick.py", line 13, in <module>
+    import akshare as ak
+ModuleNotFoundError: No module named 'akshare'
+Traceback (most recent call last):
+  File "/Users/felix/Dev/vnpy/update_cache_quick.py", line 13, in <module>
+    import akshare as ak
+ModuleNotFoundError: No module named 'akshare'

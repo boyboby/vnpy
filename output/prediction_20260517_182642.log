@@ -1,0 +1,725 @@
+✅ 配置文件加载成功（优化版 v11.0）
+login success!
+✅ baostock 登录成功
+   ✅ 模型加载完成 (XGB R²: 0.0117, LGB R²: 0.0150)
+======================================================================
+🚀 高效批量预测系统启动
+======================================================================
+📊 获取中证1000成分股列表...
+✅ 从本地文件加载 1000 只股票
+✅ 获取 1000 只股票
+📊 目标股票数: 1000
+
+📥 预加载数据 (并发数: 15)...
+      从baostock获取 sz.000012...      从baostock获取 sz.000019...      从baostock获取 sz.000029...      从baostock获取 sz.000028...      从baostock获取 sz.000030...      从baostock获取 sz.000035...      从baostock获取 sz.000048...      从baostock获取 sz.000049...      从baostock获取 sz.000058...      从baostock获取 sz.000059...      从baostock获取 sz.000061...      从baostock获取 sz.000065...      从baostock获取 sz.000089...      从baostock获取 sz.000099...      从baostock获取 sz.000156...'utf-8' codec can't decode byte 0xed in position 4: invalid continuation byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.000403...'utf-8' codec can't decode byte 0xaf in position 1: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.000420...'utf-8' codec can't decode byte 0xf9 in position 2: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.000422...'utf-8' codec can't decode byte 0xbf in position 7: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.000498...'utf-8' codec can't decode byte 0xf1 in position 2: invalid continuation byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.000503...'utf-8' codec can't decode byte 0xc7 in position 2: invalid continuation byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.000543...'utf-8' codec can't decode byte 0xec in position 1: invalid continuation byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.000550...'utf-8' codec can't decode byte 0xc1 in position 1: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.000552...'utf-8' codec can't decode bytes in position 0-1: invalid continuation byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.000555...'utf-8' codec can't decode byte 0xec in position 0: invalid continuation byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.000557...'utf-8' codec can't decode byte 0xf4 in position 0: invalid continuation byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.000567...'utf-8' codec can't decode byte 0xb7 in position 9: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.000581...'utf-8' codec can't decode byte 0xb1 in position 0: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.000589...'utf-8' codec can't decode byte 0xb5 in position 0: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.000597...Error -3 while decompressing data: invalid distance too far back
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.000600...'utf-8' codec can't decode byte 0x9b in position 1: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.000603...'utf-8' codec can't decode byte 0xca in position 1: invalid continuation byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.000612...'utf-8' codec can't decode byte 0xac in position 0: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.000620...'utf-8' codec can't decode byte 0xc0 in position 0: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.000628...Error -5 while decompressing data: incomplete or truncated stream
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.000636...'utf-8' codec can't decode byte 0x80 in position 3: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.000650...'utf-8' codec can't decode byte 0xb9 in position 2: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.000672...'utf-8' codec can't decode byte 0xcf in position 6: invalid continuation byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.000676...'utf-8' codec can't decode byte 0x85 in position 1: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.000680...'utf-8' codec can't decode byte 0x88 in position 3: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.000681...'utf-8' codec can't decode byte 0xff in position 0: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.000682...'utf-8' codec can't decode byte 0x96 in position 0: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.000685...'utf-8' codec can't decode bytes in position 0-1: invalid continuation byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.000686...'utf-8' codec can't decode byte 0xfe in position 7: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.000688...'utf-8' codec can't decode byte 0xad in position 0: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.000690...'utf-8' codec can't decode byte 0xde in position 3: invalid continuation byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.000712...'utf-8' codec can't decode byte 0xb4 in position 0: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.000719...'utf-8' codec can't decode byte 0x9f in position 1: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.000727...'utf-8' codec can't decode byte 0xe1 in position 0: invalid continuation byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.000737...'utf-8' codec can't decode byte 0xee in position 0: invalid continuation byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.000756...'utf-8' codec can't decode byte 0xd9 in position 2: invalid continuation byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.000758...'utf-8' codec can't decode byte 0xdf in position 3: invalid continuation byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.000761...'utf-8' codec can't decode byte 0xa1 in position 0: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.000762...Error -3 while decompressing data: invalid distance too far back
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.000766...Error -3 while decompressing data: invalid distance too far back
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.000767...'utf-8' codec can't decode byte 0xd5 in position 1: invalid continuation byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.000778...'utf-8' codec can't decode byte 0xb1 in position 6: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.000791...'utf-8' codec can't decode byte 0x94 in position 0: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.000795...'utf-8' codec can't decode bytes in position 0-1: invalid continuation byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.000801...'utf-8' codec can't decode byte 0xba in position 0: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.000810...'utf-8' codec can't decode byte 0xa3 in position 3: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.000811...'utf-8' codec can't decode byte 0x98 in position 4: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.000813...'utf-8' codec can't decode byte 0xad in position 0: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.000828...'utf-8' codec can't decode byte 0xc6 in position 0: invalid continuation byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.000829...Error -3 while decompressing data: invalid distance too far back
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.000833...'utf-8' codec can't decode byte 0xda in position 1: invalid continuation byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.000837...'utf-8' codec can't decode byte 0xd7 in position 0: invalid continuation byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.000848...Error -3 while decompressing data: invalid distance too far back
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.000860...'utf-8' codec can't decode byte 0xc8 in position 0: invalid continuation byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.000875...'utf-8' codec can't decode byte 0xba in position 0: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.000880...Error -3 while decompressing data: invalid distance too far back
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.000885...Error -3 while decompressing data: invalid distance too far back
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.000899...'utf-8' codec can't decode byte 0xce in position 0: invalid continuation byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.000901...Error -3 while decompressing data: invalid distance too far back
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.000902...'utf-8' codec can't decode byte 0xf0 in position 0: invalid continuation byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.000913...'utf-8' codec can't decode byte 0x80 in position 1: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.000917...'utf-8' codec can't decode byte 0xbd in position 0: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.000923...'utf-8' codec can't decode byte 0x93 in position 0: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.000927...'utf-8' codec can't decode byte 0x80 in position 1: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.000928...'utf-8' codec can't decode byte 0x9f in position 4: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.000930...'utf-8' codec can't decode byte 0xca in position 2: invalid continuation byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.000935...Error -3 while decompressing data: invalid distance too far back
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.000950...Error -3 while decompressing data: invalid distance too far back
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.000966...'utf-8' codec can't decode byte 0xd6 in position 0: invalid continuation byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.000969...'utf-8' codec can't decode byte 0xc6 in position 0: invalid continuation byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.000970...'utf-8' codec can't decode byte 0xe6 in position 3: invalid continuation byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.000990...'utf-8' codec can't decode byte 0xad in position 2: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.001203...'utf-8' codec can't decode byte 0xb4 in position 0: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.001227...'utf-8' codec can't decode byte 0xe6 in position 0: invalid continuation byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.001236...Error -3 while decompressing data: invalid distance too far back
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.001287...'utf-8' codec can't decode byte 0x90 in position 0: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.001301...'utf-8' codec can't decode byte 0xfa in position 0: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.001308...'utf-8' codec can't decode byte 0xf4 in position 1: invalid continuation byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.001309...'utf-8' codec can't decode byte 0xd6 in position 4: invalid continuation byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.001337...Error -3 while decompressing data: invalid distance too far back
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.001339...'utf-8' codec can't decode byte 0xf2 in position 1: invalid continuation byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.001356...'utf-8' codec can't decode byte 0xf7 in position 2: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.001382...Error -3 while decompressing data: invalid distance too far back
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.001914...'utf-8' codec can't decode byte 0x9a in position 0: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.002003...'utf-8' codec can't decode byte 0xa6 in position 0: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.002004...'utf-8' codec can't decode byte 0xa0 in position 2: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.002006...'utf-8' codec can't decode byte 0xc7 in position 0: invalid continuation byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.002010...'utf-8' codec can't decode byte 0x9f in position 0: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.002011...'utf-8' codec can't decode byte 0xa7 in position 0: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.002015...Error -3 while decompressing data: invalid distance too far back
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.002017...'utf-8' codec can't decode byte 0xb4 in position 1: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.002019...Error -3 while decompressing data: invalid distance too far back
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.002020...Error -3 while decompressing data: invalid distance too far back
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.002023...'utf-8' codec can't decode byte 0x8d in position 3: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.002036...'utf-8' codec can't decode byte 0xa0 in position 0: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.002038...'utf-8' codec can't decode byte 0xb7 in position 3: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.002041...'utf-8' codec can't decode byte 0x86 in position 1: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.002043...'utf-8' codec can't decode byte 0x82 in position 0: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.002045...Error -3 while decompressing data: invalid distance too far back
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.002046...Error -3 while decompressing data: invalid distance too far back
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.002048...'utf-8' codec can't decode byte 0xa4 in position 3: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.002051...Error -3 while decompressing data: invalid distance too far back
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.002053...Error -3 while decompressing data: invalid distance too far back
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.002060...Error -3 while decompressing data: invalid distance too far back
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.002061...Error -3 while decompressing data: invalid distance too far back
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.002063...'utf-8' codec can't decode byte 0x9a in position 0: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.002068...'utf-8' codec can't decode byte 0xf0 in position 0: invalid continuation byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.002073...'utf-8' codec can't decode byte 0x89 in position 0: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.002075...Error -3 while decompressing data: invalid distance too far back
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.002077...'utf-8' codec can't decode byte 0xdb in position 2: invalid continuation byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.002079...'utf-8' codec can't decode byte 0xbf in position 1: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.002081...'utf-8' codec can't decode byte 0xfe in position 0: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.002091...Error -3 while decompressing data: invalid distance too far back
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.002093...'utf-8' codec can't decode byte 0xae in position 3: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.002096...'utf-8' codec can't decode byte 0x9d in position 1: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.002097...'utf-8' codec can't decode byte 0x86 in position 1: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.002099...'utf-8' codec can't decode byte 0xd0 in position 2: invalid continuation byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.002100...Error -3 while decompressing data: invalid distance too far back
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.002101...'utf-8' codec can't decode byte 0x9a in position 2: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.002104...'utf-8' codec can't decode byte 0xf1 in position 0: invalid continuation byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.002110...'utf-8' codec can't decode byte 0xf0 in position 1: invalid continuation byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.002121...Error -3 while decompressing data: invalid distance too far back
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.002123...'utf-8' codec can't decode byte 0xa1 in position 1: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.002125...'utf-8' codec can't decode byte 0x94 in position 1: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.002127...'utf-8' codec can't decode byte 0xc0 in position 1: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.002139...'utf-8' codec can't decode byte 0xbd in position 1: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.002145...'utf-8' codec can't decode byte 0xc4 in position 0: invalid continuation byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.002149...Error -3 while decompressing data: invalid distance too far back
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.002151...'utf-8' codec can't decode byte 0xed in position 1: invalid continuation byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.002158...Error -3 while decompressing data: incorrect data check
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.002163...'utf-8' codec can't decode byte 0x93 in position 1: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.002170...'utf-8' codec can't decode byte 0x9d in position 7: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.002171...'utf-8' codec can't decode byte 0xe7 in position 0: invalid continuation byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.002174...Error -3 while decompressing data: invalid distance too far back
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.002176...'utf-8' codec can't decode byte 0xc1 in position 3: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.002182...Error -3 while decompressing data: invalid distance too far back
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.002183...Error -3 while decompressing data: invalid distance too far back
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.002192...Error -3 while decompressing data: invalid distance too far back
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.002194...Error -3 while decompressing data: invalid distance too far back
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.002204...'utf-8' codec can't decode byte 0xb4 in position 1: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.002212...Error -3 while decompressing data: invalid distance too far back
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.002215...'utf-8' codec can't decode byte 0xb4 in position 0: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.002216...'utf-8' codec can't decode byte 0xdf in position 0: invalid continuation byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.002219...'utf-8' codec can't decode byte 0x94 in position 0: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.002221...'utf-8' codec can't decode byte 0xc5 in position 2: invalid continuation byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.002222...'utf-8' codec can't decode byte 0xa4 in position 0: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.002226...'utf-8' codec can't decode byte 0x8b in position 0: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.002233...'utf-8' codec can't decode byte 0x8a in position 0: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.002237...'utf-8' codec can't decode byte 0xfe in position 0: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.002239...Error -3 while decompressing data: invalid distance too far back
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.002242...Error -3 while decompressing data: invalid distance too far back
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.002243...'utf-8' codec can't decode byte 0xa9 in position 0: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.002245...'utf-8' codec can't decode byte 0x8d in position 0: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.002249...'utf-8' codec can't decode byte 0xd0 in position 0: invalid continuation byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.002251...'utf-8' codec can't decode byte 0xc3 in position 1: invalid continuation byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.002254...'utf-8' codec can't decode byte 0xcf in position 5: invalid continuation byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.002258...'utf-8' codec can't decode byte 0xcf in position 0: invalid continuation byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.002267...'utf-8' codec can't decode byte 0xf5 in position 3: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.002268...'utf-8' codec can't decode byte 0x9d in position 0: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.002270...'utf-8' codec can't decode byte 0xed in position 0: invalid continuation byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.002275...Error -3 while decompressing data: invalid distance too far back
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.002276...'utf-8' codec can't decode byte 0xc6 in position 7: invalid continuation byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.002287...Error -3 while decompressing data: invalid distance too far back
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.002292...'utf-8' codec can't decode byte 0xe4 in position 0: invalid continuation byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.002302...Error -3 while decompressing data: invalid distance too far back
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.002315...'utf-8' codec can't decode byte 0xf7 in position 2: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.002317...Error -3 while decompressing data: invalid distance too far back
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.002320...'utf-8' codec can't decode byte 0xf8 in position 0: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.002324...'utf-8' codec can't decode byte 0xcd in position 0: invalid continuation byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.002326...'utf-8' codec can't decode byte 0xfa in position 0: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.002332...'utf-8' codec can't decode byte 0xc3 in position 2: invalid continuation byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.002338...'utf-8' codec can't decode byte 0xfa in position 0: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.002345...'utf-8' codec can't decode byte 0x81 in position 1: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.002351...'utf-8' codec can't decode byte 0xf3 in position 1: invalid continuation byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.002354...'utf-8' codec can't decode byte 0xea in position 1: invalid continuation byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.002364...'utf-8' codec can't decode byte 0xe1 in position 5: invalid continuation byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.002368...'utf-8' codec can't decode byte 0xd7 in position 4: invalid continuation byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.002373...'utf-8' codec can't decode byte 0xae in position 0: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.002378...'utf-8' codec can't decode bytes in position 0-1: invalid continuation byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.002389...Error -3 while decompressing data: invalid distance too far back
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.002390...'utf-8' codec can't decode byte 0x96 in position 0: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.002396...'utf-8' codec can't decode byte 0xc5 in position 5: invalid continuation byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.002399...'utf-8' codec can't decode byte 0xbb in position 1: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.002400...'utf-8' codec can't decode byte 0x87 in position 0: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.002405...'utf-8' codec can't decode byte 0xab in position 4: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.002408...'utf-8' codec can't decode byte 0xa7 in position 1: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.002416...'utf-8' codec can't decode byte 0xc3 in position 0: invalid continuation byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.002421...'utf-8' codec can't decode byte 0xd0 in position 0: invalid continuation byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.002428...'utf-8' codec can't decode byte 0x88 in position 1: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.002434...'utf-8' codec can't decode byte 0xfa in position 0: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.002456...'utf-8' codec can't decode byte 0x8f in position 0: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.002458...Error -3 while decompressing data: invalid distance too far back
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.002468...'utf-8' codec can't decode byte 0xda in position 0: invalid continuation byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.002484...'utf-8' codec can't decode byte 0xf2 in position 0: invalid continuation byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.002487...'utf-8' codec can't decode byte 0x8c in position 0: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.002488...'utf-8' codec can't decode byte 0x83 in position 1: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.002489...Error -3 while decompressing data: invalid distance too far back
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.002497...'utf-8' codec can't decode byte 0x88 in position 0: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.002498...'utf-8' codec can't decode byte 0x87 in position 7: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.002506...'utf-8' codec can't decode byte 0xe2 in position 0: invalid continuation byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.002507...'utf-8' codec can't decode byte 0x9c in position 1: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.002511...'utf-8' codec can't decode bytes in position 2-3: invalid continuation byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.002516...'utf-8' codec can't decode byte 0xab in position 3: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.002518...'utf-8' codec can't decode byte 0xe1 in position 3: invalid continuation byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.002531...'utf-8' codec can't decode byte 0x86 in position 0: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.002534...'utf-8' codec can't decode byte 0xcd in position 0: invalid continuation byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.002536...'utf-8' codec can't decode byte 0xab in position 2: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.002537...'utf-8' codec can't decode byte 0x8e in position 0: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.002539...'utf-8' codec can't decode byte 0xa0 in position 1: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.002541...'utf-8' codec can't decode byte 0x99 in position 2: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.002543...'utf-8' codec can't decode byte 0xa7 in position 1: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.002544...Error -3 while decompressing data: invalid distance too far back
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.002545...'utf-8' codec can't decode byte 0xf8 in position 0: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.002550...Error -3 while decompressing data: invalid distance too far back
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.002557...'utf-8' codec can't decode byte 0xa2 in position 2: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.002563...'utf-8' codec can't decode byte 0xe9 in position 5: invalid continuation byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.002572...'utf-8' codec can't decode byte 0xdc in position 0: invalid continuation byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.002588...Error -3 while decompressing data: invalid distance too far back
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.002597...'utf-8' codec can't decode byte 0x8f in position 0: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.002605...'utf-8' codec can't decode byte 0xc5 in position 3: invalid continuation byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.002611...'utf-8' codec can't decode byte 0xb4 in position 0: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.002612...Error -3 while decompressing data: invalid distance too far back
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.002617...'utf-8' codec can't decode byte 0x8d in position 0: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.002626...Error -3 while decompressing data: invalid distance too far back
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.002635...'utf-8' codec can't decode bytes in position 4-5: invalid continuation byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.002643...'utf-8' codec can't decode byte 0xd1 in position 2: invalid continuation byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.002649...'utf-8' codec can't decode byte 0xb7 in position 0: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.002651...'utf-8' codec can't decode byte 0xf1 in position 0: invalid continuation byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.002654...'utf-8' codec can't decode byte 0xd5 in position 0: invalid continuation byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.002668...'utf-8' codec can't decode byte 0x9a in position 0: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.002675...Error -3 while decompressing data: invalid distance too far back
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.002681...'utf-8' codec can't decode byte 0xdb in position 0: invalid continuation byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.002690...'utf-8' codec can't decode byte 0xb1 in position 0: invalid start byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.002697...'utf-8' codec can't decode byte 0xe4 in position 3: invalid continuation byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.002698...Error -3 while decompressing data: invalid distance too far back
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.002701...'utf-8' codec can't decode byte 0xef in position 0: invalid continuation byte
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.002705...Error -3 while decompressing data: invalid distance too far back
+接收数据异常，请稍后再试。
+ ❌ 无数据
+      从baostock获取 sz.002706...

@@ -1,0 +1,21 @@
+============================================================
+📊 中证1000量化模型 v14.0 训练系统
+============================================================
+
+📥 获取中证1000成分股...
+   获取到 300 只股票
+
+📥 获取市场数据...
+   获取到 20714 条记录
+
+🔧 特征工程...
+
+📊 准备训练数据...
+   样本数: 20650, 特征数: 51
+============================================================
+🚀 开始训练增强模型 v14.0
+============================================================
+
+📊 训练 Random Forest...
+/opt/anaconda3/lib/python3.12/multiprocessing/resource_tracker.py:254: UserWarning: resource_tracker: There appear to be 2 leaked semaphore objects to clean up at shutdown
+  warnings.warn('resource_tracker: There appear to be %d '

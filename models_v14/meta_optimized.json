@@ -1,0 +1,48 @@
+{
+  "timestamp": "2026-05-28T15:54:01.929575",
+  "description": "v2.0 未来10日最强收益预测",
+  "target": "未来10日绝对收益",
+  "sample_count": 169555,
+  "stock_count": 1539,
+  "feature_count": 25,
+  "features": [
+    "ret_1d",
+    "ret_5d",
+    "ret_10d",
+    "ma_ratio_5",
+    "ma_ratio_10",
+    "ma_ratio_20",
+    "ma_ratio_30",
+    "vol_5d",
+    "vol_10d",
+    "vol_20d",
+    "rsi_6",
+    "rsi_14",
+    "macd",
+    "macd_signal",
+    "macd_hist",
+    "bb_position",
+    "bb_width",
+    "vol_ma_5",
+    "vol_ma_20",
+    "mom_5",
+    "mom_10",
+    "hl_ratio",
+    "hl_ma5",
+    "accel_5",
+    "turn_ratio"
+  ],
+  "xgb_rank_ic": 0.3236094047709679,
+  "lgb_rank_ic": 0.28559453301955345,
+  "ensemble_rank_ic": 0.3085326760216337,
+  "models": {
+    "xgb": {
+      "r2": 0.015449462992398577,
+      "rank_ic": 0.3236094047709679
+    },
+    "lgb": {
+      "r2": 0.015449462992398577,
+      "rank_ic": 0.28559453301955345
+    }
+  }
+}

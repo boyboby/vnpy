@@ -69,7 +69,7 @@ class BaostockDataLoader:
         filename = hashlib.md5(cache_key.encode()).hexdigest() + ".json"
         return Path(self.cache_dir) / filename
     
-    def _load_from_cache(self, cache_key, max_age_days=1):
+    def _load_from_cache(self, cache_key, max_age_days=7):
         """从缓存加载数据"""
         cache_path = self._get_cache_path(cache_key)
         
