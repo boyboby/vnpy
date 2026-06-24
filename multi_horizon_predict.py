@@ -19,7 +19,7 @@ from sentiment_overlay import apply_sentiment, load_sentiment_context, sentiment
 warnings.filterwarnings("ignore")
 
 HORIZONS = (5, 10, 20)
-HOLDINGS = ("300302", "688262", "300975")
+HOLDINGS = ("688110", "688549")
 MODEL_DIR = Path("models_v14")
 MOMENTUM_MODEL_DIR = Path("models_momentum")
 CACHE_DIR = Path("cache")
