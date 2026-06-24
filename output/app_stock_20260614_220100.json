@@ -1,0 +1,81 @@
+{
+  "type": "stock",
+  "code": "002594",
+  "name": "比亚迪",
+  "result": {
+    "code": "002594",
+    "name": "比亚迪",
+    "market": "北交所",
+    "date": "2026-06-12",
+    "close": 91.6,
+    "predictions": {
+      "5d": {
+        "xgb": 0.009691675193607807,
+        "lgb": 0.011879497098533696,
+        "xgb_weight": 1.0,
+        "target_mode": "cross_sectional_excess",
+        "raw_ensemble": 0.009691675193607807,
+        "sentiment_adjustment": 0.00035091688529172643,
+        "ensemble": 0.010042592078899534
+      },
+      "10d": {
+        "xgb": 0.02797340601682663,
+        "lgb": 0.024503192218441123,
+        "xgb_weight": 0.75,
+        "target_mode": "cross_sectional_excess",
+        "raw_ensemble": 0.027105852567230252,
+        "sentiment_adjustment": 0.000252660157410043,
+        "ensemble": 0.027358512724640294
+      },
+      "20d": {
+        "xgb": 0.07700180262327194,
+        "lgb": 0.09105330491008434,
+        "xgb_weight": 1.0,
+        "target_mode": "cross_sectional_excess",
+        "raw_ensemble": 0.07700180262327194,
+        "sentiment_adjustment": 0.00014036675411669057,
+        "ensemble": 0.07714216937738863
+      }
+    },
+    "sentiment": {
+      "score": 0.11317821881944014,
+      "confidence": 0.12402276301999936,
+      "freshness": 0.6201138150999967,
+      "sector": null,
+      "components": {
+        "stock": {
+          "score": 0.0,
+          "confidence": 0.0
+        },
+        "sector": {
+          "score": 0.0,
+          "confidence": 0.0
+        },
+        "market": {
+          "score": 0.11317821881944014,
+          "confidence": 1.0
+        }
+      }
+    },
+    "composite_return": 0.03744200072313428,
+    "rsi_14": 38.329764451088785,
+    "direction": {
+      "5d": {
+        "prob_beat_median": 0.6441204206702522,
+        "confidence": 0.28824084134050443
+      },
+      "10d": {
+        "prob_beat_median": 0.7677554219581999,
+        "confidence": 0.5355108439163998
+      },
+      "20d": {
+        "prob_beat_median": 0.8163419836468301,
+        "confidence": 0.6326839672936602
+      }
+    },
+    "prob_beat_median": 0.7395710851731869,
+    "conviction": 0.47914217034637385,
+    "direction_call": "UP",
+    "horizon_agreement": true
+  }
+}

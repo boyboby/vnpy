@@ -1,0 +1,43 @@
+  scanned 250/2253 stocks, loaded 250
+  scanned 500/2253 stocks, loaded 500
+  scanned 750/2253 stocks, loaded 750
+  scanned 1000/2253 stocks, loaded 1000
+  scanned 1250/2253 stocks, loaded 1250
+  scanned 1500/2253 stocks, loaded 1492
+  scanned 1750/2253 stocks, loaded 1742
+  scanned 2000/2253 stocks, loaded 1977
+  scanned 2250/2253 stocks, loaded 2212
+Loaded 2215 stocks and 545,416 rows
+Building features...
+
+=== 5d  beat-median classifier (n=377,312) ===
+  overall directional accuracy: 0.526
+  accuracy on most-confident X% each day:
+     top_100pct_conf: 0.526  (n=377,312)
+      top_50pct_conf: 0.543  (n=188,703)
+      top_30pct_conf: 0.553  (n=113,241)
+      top_19pct_conf: 0.562  (n=75,534)
+       top_9pct_conf: 0.575  (n=37,817)
+       top_5pct_conf: 0.583  (n=18,943)
+
+=== 10d  beat-median classifier (n=368,403) ===
+  overall directional accuracy: 0.524
+  accuracy on most-confident X% each day:
+     top_100pct_conf: 0.524  (n=368,403)
+      top_50pct_conf: 0.540  (n=184,247)
+      top_30pct_conf: 0.554  (n=110,566)
+      top_19pct_conf: 0.564  (n=73,749)
+       top_9pct_conf: 0.576  (n=36,920)
+       top_5pct_conf: 0.587  (n=18,497)
+
+=== 20d  beat-median classifier (n=350,583) ===
+  overall directional accuracy: 0.517
+  accuracy on most-confident X% each day:
+     top_100pct_conf: 0.517  (n=350,583)
+      top_50pct_conf: 0.530  (n=175,335)
+      top_30pct_conf: 0.541  (n=105,217)
+      top_19pct_conf: 0.551  (n=70,179)
+       top_9pct_conf: 0.572  (n=35,131)
+       top_5pct_conf: 0.592  (n=17,605)
+
+Saved: output/accuracy_classifier.json

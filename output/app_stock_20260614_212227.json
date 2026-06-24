@@ -1,0 +1,81 @@
+{
+  "type": "stock",
+  "code": "688110",
+  "name": "\\u4e1c\\u82af\\u80a1\\u4efd",
+  "result": {
+    "code": "688110",
+    "name": "\\u4e1c\\u82af\\u80a1\\u4efd",
+    "market": "科创板",
+    "date": "2026-06-12",
+    "close": 125.7,
+    "predictions": {
+      "5d": {
+        "xgb": -0.023384014144539833,
+        "lgb": -0.022540934530563946,
+        "xgb_weight": 1.0,
+        "target_mode": "cross_sectional_excess",
+        "raw_ensemble": -0.023384014144539833,
+        "sentiment_adjustment": 0.0003530935185716045,
+        "ensemble": -0.02303092062596823
+      },
+      "10d": {
+        "xgb": -0.02794637717306614,
+        "lgb": -0.01792573382601423,
+        "xgb_weight": 0.75,
+        "target_mode": "cross_sectional_excess",
+        "raw_ensemble": -0.02544121633630316,
+        "sentiment_adjustment": 0.00025422733337155523,
+        "ensemble": -0.025186989002931606
+      },
+      "20d": {
+        "xgb": -0.014477004297077656,
+        "lgb": -0.012300359616805683,
+        "xgb_weight": 1.0,
+        "target_mode": "cross_sectional_excess",
+        "raw_ensemble": -0.014477004297077656,
+        "sentiment_adjustment": 0.0001412374074286418,
+        "ensemble": -0.014335766889649014
+      }
+    },
+    "sentiment": {
+      "score": 0.11317821881944014,
+      "confidence": 0.12479203940642158,
+      "freshness": 0.6239601970321079,
+      "sector": null,
+      "components": {
+        "stock": {
+          "score": 0.0,
+          "confidence": 0.0
+        },
+        "sector": {
+          "score": 0.0,
+          "confidence": 0.0
+        },
+        "market": {
+          "score": 0.11317821881944014,
+          "confidence": 1.0
+        }
+      }
+    },
+    "composite_return": -0.020876371543571887,
+    "rsi_14": 21.66805209157195,
+    "direction": {
+      "5d": {
+        "prob_beat_median": 0.2898232126825291,
+        "confidence": 0.42035357463494183
+      },
+      "10d": {
+        "prob_beat_median": 0.32870102808203044,
+        "confidence": 0.3425979438359391
+      },
+      "20d": {
+        "prob_beat_median": 0.3793986616881745,
+        "confidence": 0.24120267662365102
+      }
+    },
+    "prob_beat_median": 0.3314012970412858,
+    "conviction": 0.3371974059174284,
+    "direction_call": "DOWN",
+    "horizon_agreement": true
+  }
+}

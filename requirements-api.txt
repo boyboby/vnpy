@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+xgboost
+lightgbm
+scikit-learn
+scipy
+pandas
+numpy
+joblib
+requests
+akshare

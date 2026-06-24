@@ -1,14 +1,590 @@
 {
-  "generated_at": null,
+  "generated_at": "2026-06-15T19:46:32",
+  "method": "multi-source news polarity + price/volume sentiment proxies",
   "market": {
-    "score": 0.0,
-    "confidence": 0.0
+    "score": 0.5523444224835865,
+    "confidence": 1.0,
+    "evidence": {
+      "news": {
+        "score": 0.6,
+        "total_news": 50,
+        "top_sentiment_movers": [
+          {
+            "title": "纽约期银突破71美元/盎司",
+            "sentiment": 1.0,
+            "source": "东方财富"
+          },
+          {
+            "title": "盛达资源：公司和实控人因涉嫌信息披露违法违规被证监会立案",
+            "sentiment": -1.0,
+            "source": "东方财富"
+          },
+          {
+            "title": "117万元急拉创业板ETF富国尾盘涨停 明日紧急停牌",
+            "sentiment": 1.0,
+            "source": "东方财富"
+          }
+        ]
+      },
+      "market_data": {
+        "score": 64.82296149890577,
+        "indices": {
+          "000300": {
+            "name": "沪深300",
+            "change_pct": 2.39
+          },
+          "399006": {
+            "name": "创业板指",
+            "change_pct": 5.3
+          }
+        }
+      }
+    }
   },
   "sectors": {
     "高带宽内存(HBM)": {
-      "score": 0.0,
-      "confidence": 0.0
+      "score": 0.4501601110424095,
+      "confidence": 0.65,
+      "evidence": {
+        "price_score": 0.6925540169883223,
+        "news_score": 0.0,
+        "price_coverage": 28,
+        "constituent_count": 28
+      }
     }
   },
-  "stocks": {}
+  "stocks": {
+    "002049": {
+      "score": 0.6427664683391523,
+      "confidence": 0.45,
+      "evidence": {
+        "news": {
+          "score": 0.0,
+          "count": 0,
+          "directional_count": 0,
+          "headlines": []
+        },
+        "price": {
+          "score": 0.6427664683391523,
+          "ret_1d": 0.04544818906446646,
+          "ret_5d": 0.06830523006573297,
+          "volume_ratio_20": 0.6859239046160285,
+          "date": "2026-06-15"
+        }
+      }
+    },
+    "002371": {
+      "score": 0.6590002792448049,
+      "confidence": 0.45,
+      "evidence": {
+        "news": {
+          "score": 0.0,
+          "count": 0,
+          "directional_count": 0,
+          "headlines": []
+        },
+        "price": {
+          "score": 0.6590002792448049,
+          "ret_1d": 0.022527316056895286,
+          "ret_5d": 0.16471471984156794,
+          "volume_ratio_20": 0.8933664787181639,
+          "date": "2026-06-15"
+        }
+      }
+    },
+    "002409": {
+      "score": 0.8345230553022588,
+      "confidence": 0.45,
+      "evidence": {
+        "news": {
+          "score": 0.0,
+          "count": 0,
+          "directional_count": 0,
+          "headlines": []
+        },
+        "price": {
+          "score": 0.8345230553022588,
+          "ret_1d": 0.04391307617114082,
+          "ret_5d": 0.3144290854004923,
+          "volume_ratio_20": 1.1763248447202688,
+          "date": "2026-06-15"
+        }
+      }
+    },
+    "002436": {
+      "score": 0.7315486407440105,
+      "confidence": 0.45,
+      "evidence": {
+        "news": {
+          "score": 0.0,
+          "count": 0,
+          "directional_count": 0,
+          "headlines": []
+        },
+        "price": {
+          "score": 0.7315486407440105,
+          "ret_1d": 0.06058201058201074,
+          "ret_5d": 0.08351351351351366,
+          "volume_ratio_20": 0.8935091677534095,
+          "date": "2026-06-15"
+        }
+      }
+    },
+    "002559": {
+      "score": 0.6395824689814463,
+      "confidence": 0.45,
+      "evidence": {
+        "news": {
+          "score": 0.0,
+          "count": 0,
+          "directional_count": 0,
+          "headlines": []
+        },
+        "price": {
+          "score": 0.6395824689814463,
+          "ret_1d": 0.06455026455026469,
+          "ret_5d": 0.03285420944558526,
+          "volume_ratio_20": 1.5197828776132478,
+          "date": "2026-06-15"
+        }
+      }
+    },
+    "300398": {
+      "score": 0.7802217708025598,
+      "confidence": 0.45,
+      "evidence": {
+        "news": {
+          "score": 0.0,
+          "count": 0,
+          "directional_count": 0,
+          "headlines": []
+        },
+        "price": {
+          "score": 0.7802217708025598,
+          "ret_1d": 0.08138377302140376,
+          "ret_5d": 0.09308176100628929,
+          "volume_ratio_20": 1.033782159347526,
+          "date": "2026-06-15"
+        }
+      }
+    },
+    "300475": {
+      "score": 0.8978607542444041,
+      "confidence": 0.45,
+      "evidence": {
+        "news": {
+          "score": 0.0,
+          "count": 0,
+          "directional_count": 0,
+          "headlines": []
+        },
+        "price": {
+          "score": 0.8978607542444041,
+          "ret_1d": 0.08954666666666666,
+          "ret_5d": 0.2837931251178283,
+          "volume_ratio_20": 1.3329842402924819,
+          "date": "2026-06-15"
+        }
+      }
+    },
+    "300567": {
+      "score": 0.7975208085732903,
+      "confidence": 0.45,
+      "evidence": {
+        "news": {
+          "score": 0.0,
+          "count": 0,
+          "directional_count": 0,
+          "headlines": []
+        },
+        "price": {
+          "score": 0.7975208085732903,
+          "ret_1d": 0.06194600101884862,
+          "ret_5d": 0.17244094488188977,
+          "volume_ratio_20": 0.9001873286325964,
+          "date": "2026-06-15"
+        }
+      }
+    },
+    "603005": {
+      "score": 0.2371941272530917,
+      "confidence": 0.45,
+      "evidence": {
+        "news": {
+          "score": 0.0,
+          "count": 0,
+          "directional_count": 0,
+          "headlines": []
+        },
+        "price": {
+          "score": 0.2371941272530917,
+          "ret_1d": 0.07020965382740108,
+          "ret_5d": -0.027685492801771905,
+          "volume_ratio_20": 0.005931435809860688,
+          "date": "2026-06-15"
+        }
+      }
+    },
+    "603283": {
+      "score": 0.7071948781856667,
+      "confidence": 0.45,
+      "evidence": {
+        "news": {
+          "score": 0.0,
+          "count": 0,
+          "directional_count": 0,
+          "headlines": []
+        },
+        "price": {
+          "score": 0.7071948781856667,
+          "ret_1d": 0.08546168958742628,
+          "ret_5d": 0.19536996971008214,
+          "volume_ratio_20": 0.018330956827633017,
+          "date": "2026-06-15"
+        }
+      }
+    },
+    "603690": {
+      "score": 0.49517302217327425,
+      "confidence": 0.45,
+      "evidence": {
+        "news": {
+          "score": 0.0,
+          "count": 0,
+          "directional_count": 0,
+          "headlines": []
+        },
+        "price": {
+          "score": 0.49517302217327425,
+          "ret_1d": 0.03110944527736148,
+          "ret_5d": 0.0597072419106317,
+          "volume_ratio_20": 0.008253297242664426,
+          "date": "2026-06-15"
+        }
+      }
+    },
+    "605589": {
+      "score": 0.7150916063070171,
+      "confidence": 0.45,
+      "evidence": {
+        "news": {
+          "score": 0.0,
+          "count": 0,
+          "directional_count": 0,
+          "headlines": []
+        },
+        "price": {
+          "score": 0.7150916063070171,
+          "ret_1d": 0.09996570644718794,
+          "ret_5d": 0.3054538054538056,
+          "volume_ratio_20": 0.010904002667578891,
+          "date": "2026-06-15"
+        }
+      }
+    },
+    "688012": {
+      "score": 0.8007018931002099,
+      "confidence": 0.45,
+      "evidence": {
+        "news": {
+          "score": 0.0,
+          "count": 0,
+          "directional_count": 0,
+          "headlines": []
+        },
+        "price": {
+          "score": 0.8007018931002099,
+          "ret_1d": 0.05284285338246897,
+          "ret_5d": 0.20533393603797023,
+          "volume_ratio_20": 0.9177355226095214,
+          "date": "2026-06-15"
+        }
+      }
+    },
+    "688035": {
+      "score": 0.8237288257393796,
+      "confidence": 0.45,
+      "evidence": {
+        "news": {
+          "score": 0.0,
+          "count": 0,
+          "directional_count": 0,
+          "headlines": []
+        },
+        "price": {
+          "score": 0.8237288257393796,
+          "ret_1d": 0.08997520368402423,
+          "ret_5d": 0.25115207373271886,
+          "volume_ratio_20": 0.9138537519463585,
+          "date": "2026-06-15"
+        }
+      }
+    },
+    "688072": {
+      "score": 0.7372286876518345,
+      "confidence": 0.45,
+      "evidence": {
+        "news": {
+          "score": 0.0,
+          "count": 0,
+          "directional_count": 0,
+          "headlines": []
+        },
+        "price": {
+          "score": 0.7372286876518345,
+          "ret_1d": 0.037989398307449296,
+          "ret_5d": 0.1780568895456225,
+          "volume_ratio_20": 0.8126050051763807,
+          "date": "2026-06-15"
+        }
+      }
+    },
+    "688082": {
+      "score": 0.7156149599428485,
+      "confidence": 0.45,
+      "evidence": {
+        "news": {
+          "score": 0.0,
+          "count": 0,
+          "directional_count": 0,
+          "headlines": []
+        },
+        "price": {
+          "score": 0.7156149599428485,
+          "ret_1d": 0.03393947351145532,
+          "ret_5d": 0.28257328990228014,
+          "volume_ratio_20": 0.7691898135757311,
+          "date": "2026-06-15"
+        }
+      }
+    },
+    "688120": {
+      "score": 0.8956300037284218,
+      "confidence": 0.45,
+      "evidence": {
+        "news": {
+          "score": 0.0,
+          "count": 0,
+          "directional_count": 0,
+          "headlines": []
+        },
+        "price": {
+          "score": 0.8956300037284218,
+          "ret_1d": 0.08331521739130432,
+          "ret_5d": 0.16220628534779324,
+          "volume_ratio_20": 1.4173205033344694,
+          "date": "2026-06-15"
+        }
+      }
+    },
+    "688167": {
+      "score": 0.9536580017195672,
+      "confidence": 0.45,
+      "evidence": {
+        "news": {
+          "score": 0.0,
+          "count": 0,
+          "directional_count": 0,
+          "headlines": []
+        },
+        "price": {
+          "score": 0.9536580017195672,
+          "ret_1d": 0.20001205254911403,
+          "ret_5d": 0.3912527073290015,
+          "volume_ratio_20": 1.7555467248759908,
+          "date": "2026-06-15"
+        }
+      }
+    },
+    "688262": {
+      "score": 0.7498084302028799,
+      "confidence": 0.45,
+      "evidence": {
+        "news": {
+          "score": 0.0,
+          "count": 0,
+          "directional_count": 0,
+          "headlines": []
+        },
+        "price": {
+          "score": 0.7498084302028799,
+          "ret_1d": 0.07350735073507364,
+          "ret_5d": 0.08952496954933009,
+          "volume_ratio_20": 0.9043302353299097,
+          "date": "2026-06-15"
+        }
+      }
+    },
+    "688268": {
+      "score": -0.14870281212536993,
+      "confidence": 0.45,
+      "evidence": {
+        "news": {
+          "score": 0.0,
+          "count": 0,
+          "directional_count": 0,
+          "headlines": []
+        },
+        "price": {
+          "score": -0.1487028121253699,
+          "ret_1d": -0.02424403183023871,
+          "ret_5d": 0.004972134192984257,
+          "volume_ratio_20": 1.0881308309199256,
+          "date": "2026-06-15"
+        }
+      }
+    },
+    "688300": {
+      "score": 0.8053002129818152,
+      "confidence": 0.45,
+      "evidence": {
+        "news": {
+          "score": 0.0,
+          "count": 0,
+          "directional_count": 0,
+          "headlines": []
+        },
+        "price": {
+          "score": 0.8053002129818152,
+          "ret_1d": 0.133202169520366,
+          "ret_5d": 0.34454258675078875,
+          "volume_ratio_20": 0.8314669581887056,
+          "date": "2026-06-15"
+        }
+      }
+    },
+    "688361": {
+      "score": 0.7504276148872694,
+      "confidence": 0.45,
+      "evidence": {
+        "news": {
+          "score": 0.0,
+          "count": 0,
+          "directional_count": 0,
+          "headlines": []
+        },
+        "price": {
+          "score": 0.7504276148872694,
+          "ret_1d": 0.03775667917862657,
+          "ret_5d": 0.22395833333333326,
+          "volume_ratio_20": 0.8523664097034789,
+          "date": "2026-06-15"
+        }
+      }
+    },
+    "688535": {
+      "score": 0.7738185532693168,
+      "confidence": 0.45,
+      "evidence": {
+        "news": {
+          "score": 0.0,
+          "count": 0,
+          "directional_count": 0,
+          "headlines": []
+        },
+        "price": {
+          "score": 0.7738185532693168,
+          "ret_1d": 0.043094758064516014,
+          "ret_5d": 0.15164162493043976,
+          "volume_ratio_20": 0.9486604218826888,
+          "date": "2026-06-15"
+        }
+      }
+    },
+    "688549": {
+      "score": 0.8309777080768314,
+      "confidence": 0.45,
+      "evidence": {
+        "news": {
+          "score": 0.0,
+          "count": 0,
+          "directional_count": 0,
+          "headlines": []
+        },
+        "price": {
+          "score": 0.8309777080768314,
+          "ret_1d": 0.08732394366197171,
+          "ret_5d": 0.4080250130276184,
+          "volume_ratio_20": 1.040958289607899,
+          "date": "2026-06-15"
+        }
+      }
+    },
+    "688627": {
+      "score": 0.8724680647046432,
+      "confidence": 0.45,
+      "evidence": {
+        "news": {
+          "score": 0.0,
+          "count": 0,
+          "directional_count": 0,
+          "headlines": []
+        },
+        "price": {
+          "score": 0.8724680647046432,
+          "ret_1d": 0.12912565141864496,
+          "ret_5d": 0.24766728872300714,
+          "volume_ratio_20": 1.1872782666981485,
+          "date": "2026-06-15"
+        }
+      }
+    },
+    "688733": {
+      "score": 0.9126824781321964,
+      "confidence": 0.45,
+      "evidence": {
+        "news": {
+          "score": 0.0,
+          "count": 0,
+          "directional_count": 0,
+          "headlines": []
+        },
+        "price": {
+          "score": 0.9126824781321964,
+          "ret_1d": 0.07346938775510181,
+          "ret_5d": 0.19954389965792485,
+          "volume_ratio_20": 1.4775879727328067,
+          "date": "2026-06-15"
+        }
+      }
+    },
+    "688783": {
+      "score": 0.6309645728472403,
+      "confidence": 0.45,
+      "evidence": {
+        "news": {
+          "score": 0.0,
+          "count": 0,
+          "directional_count": 0,
+          "headlines": []
+        },
+        "price": {
+          "score": 0.6309645728472403,
+          "ret_1d": 0.014105263157894843,
+          "ret_5d": 0.3986643437862951,
+          "volume_ratio_20": 1.233651097404859,
+          "date": "2026-06-15"
+        }
+      }
+    },
+    "920971": {
+      "score": 0.14952740066296027,
+      "confidence": 0.45,
+      "evidence": {
+        "news": {
+          "score": 0.0,
+          "count": 0,
+          "directional_count": 0,
+          "headlines": []
+        },
+        "price": {
+          "score": 0.14952740066296027,
+          "ret_1d": 0.06851742468989963,
+          "ret_5d": -0.1340354236476784,
+          "volume_ratio_20": 0.9800278549520518,
+          "date": "2026-06-15"
+        }
+      }
+    }
+  }
 }

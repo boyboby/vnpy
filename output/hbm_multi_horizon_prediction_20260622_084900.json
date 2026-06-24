@@ -1,0 +1,1641 @@
+{
+  "generated_at": "2026-06-22T08:49:00",
+  "concept": "高带宽内存(HBM)",
+  "board": "Eastmoney BK1152",
+  "source": "live Eastmoney BK1152",
+  "constituent_count": 28,
+  "target_market_count": 19,
+  "predicted_count": 19,
+  "horizon_weights": {
+    "5": 0.28422814373527905,
+    "10": 0.36204724694993007,
+    "20": 0.3537246093147909
+  },
+  "target_modes": {
+    "5d": "cross_sectional_excess",
+    "10d": "cross_sectional_excess",
+    "20d": "cross_sectional_excess"
+  },
+  "sentiment_parameters": {
+    "source": "sentiment_scores.json",
+    "generated_at": "2026-06-15T19:46:32",
+    "sector": "高带宽内存(HBM)"
+  },
+  "ranked_results": [
+    {
+      "code": "300475",
+      "name": "香农芯创",
+      "market": "创业板",
+      "date": "2026-06-18",
+      "close": 254.87,
+      "predictions": {
+        "5d": {
+          "xgb": 0.01999833434820175,
+          "lgb": 0.018003185099634562,
+          "xgb_weight": 0.25,
+          "target_mode": "cross_sectional_excess",
+          "raw_ensemble": 0.01850197241177636,
+          "sentiment_adjustment": 0.0022372289488799056,
+          "ensemble": 0.020739201360656268
+        },
+        "10d": {
+          "xgb": 0.05516552925109863,
+          "lgb": 0.055293582488389864,
+          "xgb_weight": 0.75,
+          "target_mode": "cross_sectional_excess",
+          "raw_ensemble": 0.05519754256042144,
+          "sentiment_adjustment": 0.0016108048431935321,
+          "ensemble": 0.05680834740361497
+        },
+        "20d": {
+          "xgb": 0.08484450727701187,
+          "lgb": 0.09166927918605704,
+          "xgb_weight": 0.5,
+          "target_mode": "cross_sectional_excess",
+          "raw_ensemble": 0.08825689323153446,
+          "sentiment_adjustment": 0.0008948915795519623,
+          "ensemble": 0.08915178481108642
+        }
+      },
+      "sentiment": {
+        "score": 0.6653121954370472,
+        "confidence": 0.13450701575733226,
+        "freshness": 0.22050330452021677,
+        "sector": "高带宽内存(HBM)",
+        "components": {
+          "stock": {
+            "score": 0.8978607542444041,
+            "confidence": 0.45
+          },
+          "sector": {
+            "score": 0.4501601110424095,
+            "confidence": 0.65
+          },
+          "market": {
+            "score": 0.5523444224835865,
+            "confidence": 1.0
+          }
+        }
+      },
+      "composite_return": 0.05799715073856337,
+      "rsi_14": 74.52768302214419,
+      "direction": {
+        "5d": {
+          "prob_beat_median": 0.5456647373809955,
+          "confidence": 0.09132947476199105
+        },
+        "10d": {
+          "prob_beat_median": 0.6648055624850768,
+          "confidence": 0.32961112497015366
+        },
+        "20d": {
+          "prob_beat_median": 0.7028073699236537,
+          "confidence": 0.40561473984730734
+        }
+      },
+      "prob_beat_median": 0.6443845614121207,
+      "conviction": 0.2887691228242415,
+      "direction_call": "UP",
+      "horizon_agreement": true,
+      "regime_risk": [
+        "parabolic_momentum",
+        "high_volatility"
+      ],
+      "low_confidence": true,
+      "momentum_model": {
+        "horizons": {
+          "5d": {
+            "expected_return": 0.021101249859257074,
+            "prob_up": 0.5256266076122368,
+            "confidence": 0.05125321522447357
+          },
+          "10d": {
+            "expected_return": 0.07134976630429166,
+            "prob_up": 0.6209132949965189,
+            "confidence": 0.24182658999303785
+          },
+          "20d": {
+            "expected_return": 0.06685119248981027,
+            "prob_up": 0.5409361687072718,
+            "confidence": 0.08187233741454358
+          }
+        },
+        "prob_up": 0.5655402589678169,
+        "call": "续涨",
+        "conviction": 0.1310805179356338,
+        "note": "动量专属模型预测绝对涨跌，非超额收益"
+      }
+    },
+    {
+      "code": "688361",
+      "name": "中科飞测",
+      "market": "科创板",
+      "date": "2026-06-18",
+      "close": 252.21,
+      "predictions": {
+        "5d": {
+          "xgb": 0.009939344599843025,
+          "lgb": 0.009428535507524519,
+          "xgb_weight": 0.25,
+          "target_mode": "cross_sectional_excess",
+          "raw_ensemble": 0.009556237780604146,
+          "sentiment_adjustment": 0.0020360772164987185,
+          "ensemble": 0.011592314997102865
+        },
+        "10d": {
+          "xgb": 0.03278578072786331,
+          "lgb": 0.03327117159030969,
+          "xgb_weight": 0.75,
+          "target_mode": "cross_sectional_excess",
+          "raw_ensemble": 0.0329071284434749,
+          "sentiment_adjustment": 0.001465975595879077,
+          "ensemble": 0.03437310403935398
+        },
+        "20d": {
+          "xgb": 0.10201557725667953,
+          "lgb": 0.12014359076266451,
+          "xgb_weight": 0.5,
+          "target_mode": "cross_sectional_excess",
+          "raw_ensemble": 0.11107958400967202,
+          "sentiment_adjustment": 0.0008144308865994873,
+          "ensemble": 0.11189401489627152
+        }
+      },
+      "sentiment": {
+        "score": 0.6054930118454229,
+        "confidence": 0.13450706625288095,
+        "freshness": 0.2205033872998048,
+        "sector": "高带宽内存(HBM)",
+        "components": {
+          "stock": {
+            "score": 0.7504276148872694,
+            "confidence": 0.45
+          },
+          "sector": {
+            "score": 0.4501601110424095,
+            "confidence": 0.65
+          },
+          "market": {
+            "score": 0.5523444224835865,
+            "confidence": 1.0
+          }
+        }
+      },
+      "composite_return": 0.05531921656363985,
+      "rsi_14": 66.65049485645923,
+      "direction": {
+        "5d": {
+          "prob_beat_median": 0.5623267564704004,
+          "confidence": 0.12465351294080085
+        },
+        "10d": {
+          "prob_beat_median": 0.5729956280918134,
+          "confidence": 0.14599125618362674
+        },
+        "20d": {
+          "prob_beat_median": 0.6749537814171285,
+          "confidence": 0.34990756283425695
+        }
+      },
+      "prob_beat_median": 0.6060283424665638,
+      "conviction": 0.21205668493312757,
+      "direction_call": "UP",
+      "horizon_agreement": true
+    },
+    {
+      "code": "300398",
+      "name": "飞凯材料",
+      "market": "创业板",
+      "date": "2026-06-18",
+      "close": 46.1,
+      "predictions": {
+        "5d": {
+          "xgb": 0.015075844712555408,
+          "lgb": 0.016636415271628482,
+          "xgb_weight": 0.25,
+          "target_mode": "cross_sectional_excess",
+          "raw_ensemble": 0.016246272631860213,
+          "sentiment_adjustment": 0.0020767264514070763,
+          "ensemble": 0.01832299908326729
+        },
+        "10d": {
+          "xgb": 0.02547396719455719,
+          "lgb": 0.026334732664385973,
+          "xgb_weight": 0.75,
+          "target_mode": "cross_sectional_excess",
+          "raw_ensemble": 0.025689158562014387,
+          "sentiment_adjustment": 0.0014952430450130949,
+          "ensemble": 0.02718440160702748
+        },
+        "20d": {
+          "xgb": 0.09210341423749924,
+          "lgb": 0.10960032069427247,
+          "xgb_weight": 0.5,
+          "target_mode": "cross_sectional_excess",
+          "raw_ensemble": 0.10085186746588586,
+          "sentiment_adjustment": 0.0008306905805628306,
+          "ensemble": 0.10168255804644868
+        }
+      },
+      "sentiment": {
+        "score": 0.617581624286463,
+        "confidence": 0.1345070105546919,
+        "freshness": 0.22050329599129817,
+        "sector": "高带宽内存(HBM)",
+        "components": {
+          "stock": {
+            "score": 0.7802217708025598,
+            "confidence": 0.45
+          },
+          "sector": {
+            "score": 0.4501601110424095,
+            "confidence": 0.65
+          },
+          "market": {
+            "score": 0.5523444224835865,
+            "confidence": 1.0
+          }
+        }
+      },
+      "composite_return": 0.051017572898014445,
+      "rsi_14": 68.36308393104034,
+      "direction": {
+        "5d": {
+          "prob_beat_median": 0.5369498446808607,
+          "confidence": 0.07389968936172142
+        },
+        "10d": {
+          "prob_beat_median": 0.530009415328491,
+          "confidence": 0.06001883065698199
+        },
+        "20d": {
+          "prob_beat_median": 0.5968927804308508,
+          "confidence": 0.19378556086170162
+        }
+      },
+      "prob_beat_median": 0.5556403728705317,
+      "conviction": 0.11128074574106339,
+      "direction_call": "UP",
+      "horizon_agreement": true
+    },
+    {
+      "code": "688012",
+      "name": "中微公司",
+      "market": "科创板",
+      "date": "2026-06-18",
+      "close": 360.0,
+      "predictions": {
+        "5d": {
+          "xgb": 0.01466628909111023,
+          "lgb": 0.013737698794761652,
+          "xgb_weight": 0.25,
+          "target_mode": "cross_sectional_excess",
+          "raw_ensemble": 0.013969846368848796,
+          "sentiment_adjustment": 0.0021046690141300547,
+          "ensemble": 0.01607451538297885
+        },
+        "10d": {
+          "xgb": 0.031372833997011185,
+          "lgb": 0.03289640028842203,
+          "xgb_weight": 0.75,
+          "target_mode": "cross_sectional_excess",
+          "raw_ensemble": 0.031753725569863896,
+          "sentiment_adjustment": 0.0015153616901736392,
+          "ensemble": 0.033269087260037536
+        },
+        "20d": {
+          "xgb": 0.0738593190908432,
+          "lgb": 0.07879901079697414,
+          "xgb_weight": 0.5,
+          "target_mode": "cross_sectional_excess",
+          "raw_ensemble": 0.07632916494390868,
+          "sentiment_adjustment": 0.0008418676056520219,
+          "ensemble": 0.0771710325495607
+        }
+      },
+      "sentiment": {
+        "score": 0.6258911821039521,
+        "confidence": 0.13450702449937998,
+        "freshness": 0.22050331885144256,
+        "sector": "高带宽内存(HBM)",
+        "components": {
+          "stock": {
+            "score": 0.8007018931002099,
+            "confidence": 0.45
+          },
+          "sector": {
+            "score": 0.4501601110424095,
+            "confidence": 0.65
+          },
+          "market": {
+            "score": 0.5523444224835865,
+            "confidence": 1.0
+          }
+        }
+      },
+      "composite_return": 0.04391110445879422,
+      "rsi_14": 69.2965073068057,
+      "direction": {
+        "5d": {
+          "prob_beat_median": 0.5698688365639922,
+          "confidence": 0.13973767312798446
+        },
+        "10d": {
+          "prob_beat_median": 0.5673593937143033,
+          "confidence": 0.13471878742860666
+        },
+        "20d": {
+          "prob_beat_median": 0.6254576689706842,
+          "confidence": 0.25091533794136844
+        }
+      },
+      "prob_beat_median": 0.5886234377142067,
+      "conviction": 0.17724687542841333,
+      "direction_call": "UP",
+      "horizon_agreement": true
+    },
+    {
+      "code": "688120",
+      "name": "华海清科",
+      "market": "科创板",
+      "date": "2026-06-18",
+      "close": 226.86,
+      "predictions": {
+        "5d": {
+          "xgb": 0.014803597703576088,
+          "lgb": 0.014874325920054892,
+          "xgb_weight": 0.25,
+          "target_mode": "cross_sectional_excess",
+          "raw_ensemble": 0.01485664386593519,
+          "sentiment_adjustment": 0.0022341858513612893,
+          "ensemble": 0.01709082971729648
+        },
+        "10d": {
+          "xgb": 0.031781766563653946,
+          "lgb": 0.030230260361129448,
+          "xgb_weight": 0.75,
+          "target_mode": "cross_sectional_excess",
+          "raw_ensemble": 0.03139389001302282,
+          "sentiment_adjustment": 0.0016086138129801282,
+          "ensemble": 0.03300250382600295
+        },
+        "20d": {
+          "xgb": 0.04933997243642807,
+          "lgb": 0.057652761557143,
+          "xgb_weight": 0.5,
+          "target_mode": "cross_sectional_excess",
+          "raw_ensemble": 0.05349636699678553,
+          "sentiment_adjustment": 0.0008936743405445158,
+          "ensemble": 0.054390041337330046
+        }
+      },
+      "sentiment": {
+        "score": 0.664407095842448,
+        "confidence": 0.13450704336794655,
+        "freshness": 0.2205033497835189,
+        "sector": "高带宽内存(HBM)",
+        "components": {
+          "stock": {
+            "score": 0.8956300037284218,
+            "confidence": 0.45
+          },
+          "sector": {
+            "score": 0.4501601110424095,
+            "confidence": 0.65
+          },
+          "market": {
+            "score": 0.5523444224835865,
+            "confidence": 1.0
+          }
+        }
+      },
+      "composite_return": 0.03604525658076422,
+      "rsi_14": 72.27187465407502,
+      "direction": {
+        "5d": {
+          "prob_beat_median": 0.5708603551687643,
+          "confidence": 0.14172071033752864
+        },
+        "10d": {
+          "prob_beat_median": 0.5591137126173701,
+          "confidence": 0.11822742523474017
+        },
+        "20d": {
+          "prob_beat_median": 0.5511133924057825,
+          "confidence": 0.102226784811565
+        }
+      },
+      "prob_beat_median": 0.5596225288836376,
+      "conviction": 0.11924505776727523,
+      "direction_call": "UP",
+      "horizon_agreement": true
+    },
+    {
+      "code": "688035",
+      "name": "德邦科技",
+      "market": "科创板",
+      "date": "2026-06-18",
+      "close": 103.36,
+      "predictions": {
+        "5d": {
+          "xgb": 0.008950881659984589,
+          "lgb": 0.005571449067898208,
+          "xgb_weight": 0.25,
+          "target_mode": "cross_sectional_excess",
+          "raw_ensemble": 0.006416307215919803,
+          "sentiment_adjustment": 0.0021360862156608574,
+          "ensemble": 0.00855239343158066
+        },
+        "10d": {
+          "xgb": 0.01980338990688324,
+          "lgb": 0.020496444956751448,
+          "xgb_weight": 0.75,
+          "target_mode": "cross_sectional_excess",
+          "raw_ensemble": 0.01997665366935029,
+          "sentiment_adjustment": 0.0015379820752758173,
+          "ensemble": 0.021514635744626108
+        },
+        "20d": {
+          "xgb": 0.056667353957891464,
+          "lgb": 0.06507901163178982,
+          "xgb_weight": 0.5,
+          "target_mode": "cross_sectional_excess",
+          "raw_ensemble": 0.06087318279484064,
+          "sentiment_adjustment": 0.000854434486264343,
+          "ensemble": 0.061727617281104985
+        }
+      },
+      "sentiment": {
+        "score": 0.6352340769042709,
+        "confidence": 0.13450702935023828,
+        "freshness": 0.22050332680366927,
+        "sector": "高带宽内存(HBM)",
+        "components": {
+          "stock": {
+            "score": 0.8237288257393796,
+            "confidence": 0.45
+          },
+          "sector": {
+            "score": 0.4501601110424095,
+            "confidence": 0.65
+          },
+          "market": {
+            "score": 0.5523444224835865,
+            "confidence": 1.0
+          }
+        }
+      },
+      "composite_return": 0.0320547228567162,
+      "rsi_14": 79.27164937304723,
+      "direction": {
+        "5d": {
+          "prob_beat_median": 0.5136900019061303,
+          "confidence": 0.02738000381226069
+        },
+        "10d": {
+          "prob_beat_median": 0.5305639924536908,
+          "confidence": 0.06112798490738158
+        },
+        "20d": {
+          "prob_beat_median": 0.584916106585472,
+          "confidence": 0.169832213170944
+        }
+      },
+      "prob_beat_median": 0.5449936097796483,
+      "conviction": 0.08998721955929656,
+      "direction_call": "UP",
+      "horizon_agreement": true,
+      "regime_risk": [
+        "rsi_extreme"
+      ],
+      "low_confidence": true
+    },
+    {
+      "code": "688300",
+      "name": "联瑞新材",
+      "market": "科创板",
+      "date": "2026-06-18",
+      "close": 270.47,
+      "predictions": {
+        "5d": {
+          "xgb": 0.01685897819697857,
+          "lgb": 0.020508773622430403,
+          "xgb_weight": 0.25,
+          "target_mode": "cross_sectional_excess",
+          "raw_ensemble": 0.019596324766067444,
+          "sentiment_adjustment": 0.002110943386789849,
+          "ensemble": 0.02170726815285729
+        },
+        "10d": {
+          "xgb": 0.002706822007894516,
+          "lgb": 0.007745586911686932,
+          "xgb_weight": 0.75,
+          "target_mode": "cross_sectional_excess",
+          "raw_ensemble": 0.00396651323384262,
+          "sentiment_adjustment": 0.001519879238488691,
+          "ensemble": 0.005486392472331311
+        },
+        "20d": {
+          "xgb": 0.06672599166631699,
+          "lgb": 0.06398551913121353,
+          "xgb_weight": 0.5,
+          "target_mode": "cross_sectional_excess",
+          "raw_ensemble": 0.06535575539876526,
+          "sentiment_adjustment": 0.0008443773547159396,
+          "ensemble": 0.0662001327534812
+        }
+      },
+      "sentiment": {
+        "score": 0.6277568938591935,
+        "confidence": 0.13450706204515758,
+        "freshness": 0.22050338040189765,
+        "sector": "高带宽内存(HBM)",
+        "components": {
+          "stock": {
+            "score": 0.8053002129818152,
+            "confidence": 0.45
+          },
+          "sector": {
+            "score": 0.4501601110424095,
+            "confidence": 0.65
+          },
+          "market": {
+            "score": 0.5523444224835865,
+            "confidence": 1.0
+          }
+        }
+      },
+      "composite_return": 0.031572765917757366,
+      "rsi_14": 81.32354725152341,
+      "direction": {
+        "5d": {
+          "prob_beat_median": 0.5543415003305233,
+          "confidence": 0.10868300066104664
+        },
+        "10d": {
+          "prob_beat_median": 0.46548287218283213,
+          "confidence": 0.06903425563433574
+        },
+        "20d": {
+          "prob_beat_median": 0.5382671599070508,
+          "confidence": 0.07653431981410153
+        }
+      },
+      "prob_beat_median": 0.5164845888556183,
+      "conviction": 0.03296917771123664,
+      "direction_call": "UP",
+      "horizon_agreement": false,
+      "regime_risk": [
+        "rsi_extreme",
+        "parabolic_momentum",
+        "high_volatility"
+      ],
+      "low_confidence": true,
+      "momentum_model": {
+        "horizons": {
+          "5d": {
+            "expected_return": 0.056223238087932254,
+            "prob_up": 0.48835947714653494,
+            "confidence": 0.023281045706930126
+          },
+          "10d": {
+            "expected_return": 0.01668045954330402,
+            "prob_up": 0.4214928453794167,
+            "confidence": 0.15701430924116655
+          },
+          "20d": {
+            "expected_return": 0.22426763603688352,
+            "prob_up": 0.4659847111813303,
+            "confidence": 0.06803057763733944
+          }
+        },
+        "prob_up": 0.45623609185288316,
+        "call": "回落",
+        "conviction": 0.08752781629423367,
+        "note": "动量专属模型预测绝对涨跌，非超额收益"
+      }
+    },
+    {
+      "code": "688262",
+      "name": "国芯科技",
+      "market": "科创板",
+      "date": "2026-06-18",
+      "close": 39.63,
+      "predictions": {
+        "5d": {
+          "xgb": 0.0024544126354157925,
+          "lgb": 0.00247621758067113,
+          "xgb_weight": 0.25,
+          "target_mode": "cross_sectional_excess",
+          "raw_ensemble": 0.0024707663443572954,
+          "sentiment_adjustment": 0.002035232209771847,
+          "ensemble": 0.0045059985541291425
+        },
+        "10d": {
+          "xgb": 0.018509207293391228,
+          "lgb": 0.01247101858428344,
+          "xgb_weight": 0.75,
+          "target_mode": "cross_sectional_excess",
+          "raw_ensemble": 0.01699966011611428,
+          "sentiment_adjustment": 0.0014653671910357297,
+          "ensemble": 0.018465027307150012
+        },
+        "20d": {
+          "xgb": 0.06080295890569687,
+          "lgb": 0.06027587132503135,
+          "xgb_weight": 0.5,
+          "target_mode": "cross_sectional_excess",
+          "raw_ensemble": 0.060539415115364106,
+          "sentiment_adjustment": 0.0008140928839087388,
+          "ensemble": 0.06135350799927285
+        }
+      },
+      "sentiment": {
+        "score": 0.6052417852726584,
+        "confidence": 0.13450705217618014,
+        "freshness": 0.2205033642232461,
+        "sector": "高带宽内存(HBM)",
+        "components": {
+          "stock": {
+            "score": 0.7498084302028799,
+            "confidence": 0.45
+          },
+          "sector": {
+            "score": 0.4501601110424095,
+            "confidence": 0.65
+          },
+          "market": {
+            "score": 0.5523444224835865,
+            "confidence": 1.0
+          }
+        }
+      },
+      "composite_return": 0.029668189553257604,
+      "rsi_14": 58.42618383831501,
+      "direction": {
+        "5d": {
+          "prob_beat_median": 0.523094565824805,
+          "confidence": 0.046189131649609916
+        },
+        "10d": {
+          "prob_beat_median": 0.5712674649699858,
+          "confidence": 0.14253492993997163
+        },
+        "20d": {
+          "prob_beat_median": 0.6373538243059985,
+          "confidence": 0.27470764861199704
+        }
+      },
+      "prob_beat_median": 0.5809517429047723,
+      "conviction": 0.1619034858095445,
+      "direction_call": "UP",
+      "horizon_agreement": true
+    },
+    {
+      "code": "688627",
+      "name": "精智达",
+      "market": "科创板",
+      "date": "2026-06-18",
+      "close": 566.0,
+      "predictions": {
+        "5d": {
+          "xgb": 0.004036362282931805,
+          "lgb": 0.0041460285326734595,
+          "xgb_weight": 0.25,
+          "target_mode": "cross_sectional_excess",
+          "raw_ensemble": 0.004118611970238046,
+          "sentiment_adjustment": 0.002202585138363496,
+          "ensemble": 0.006321197108601542
+        },
+        "10d": {
+          "xgb": 0.025840260088443756,
+          "lgb": 0.03132817996652818,
+          "xgb_weight": 0.75,
+          "target_mode": "cross_sectional_excess",
+          "raw_ensemble": 0.02721224005796486,
+          "sentiment_adjustment": 0.0015858612996217168,
+          "ensemble": 0.028798101357586578
+        },
+        "20d": {
+          "xgb": 0.03307187557220459,
+          "lgb": 0.043799515879866774,
+          "xgb_weight": 0.5,
+          "target_mode": "cross_sectional_excess",
+          "raw_ensemble": 0.03843569572603568,
+          "sentiment_adjustment": 0.0008810340553453982,
+          "ensemble": 0.03931672978138108
+        }
+      },
+      "sentiment": {
+        "score": 0.6550094238614885,
+        "confidence": 0.13450708085258115,
+        "freshness": 0.22050341123373957,
+        "sector": "高带宽内存(HBM)",
+        "components": {
+          "stock": {
+            "score": 0.8724680647046432,
+            "confidence": 0.45
+          },
+          "sector": {
+            "score": 0.4501601110424095,
+            "confidence": 0.65
+          },
+          "market": {
+            "score": 0.5523444224835865,
+            "confidence": 1.0
+          }
+        }
+      },
+      "composite_return": 0.02613023031571612,
+      "rsi_14": 86.3483720246719,
+      "direction": {
+        "5d": {
+          "prob_beat_median": 0.5031629717569759,
+          "confidence": 0.006325943513951771
+        },
+        "10d": {
+          "prob_beat_median": 0.5777183306592804,
+          "confidence": 0.1554366613185607
+        },
+        "20d": {
+          "prob_beat_median": 0.5349072563199969,
+          "confidence": 0.06981451263999383
+        }
+      },
+      "prob_beat_median": 0.5413842688479513,
+      "conviction": 0.08276853769590264,
+      "direction_call": "UP",
+      "horizon_agreement": true,
+      "regime_risk": [
+        "rsi_extreme"
+      ],
+      "low_confidence": true
+    },
+    {
+      "code": "688082",
+      "name": "盛美上海",
+      "market": "科创板",
+      "date": "2026-06-18",
+      "close": 378.75,
+      "predictions": {
+        "5d": {
+          "xgb": 0.019774870947003365,
+          "lgb": 0.02003169050190055,
+          "xgb_weight": 0.25,
+          "target_mode": "cross_sectional_excess",
+          "raw_ensemble": 0.019967485613176253,
+          "sentiment_adjustment": 0.0019885796580509786,
+          "ensemble": 0.021956065271227232
+        },
+        "10d": {
+          "xgb": 0.03519130125641823,
+          "lgb": 0.03238446551632866,
+          "xgb_weight": 0.75,
+          "target_mode": "cross_sectional_excess",
+          "raw_ensemble": 0.03448959232139584,
+          "sentiment_adjustment": 0.0014317773537967046,
+          "ensemble": 0.03592136967519254
+        },
+        "20d": {
+          "xgb": 0.006175018381327391,
+          "lgb": 0.026036389924749635,
+          "xgb_weight": 0.5,
+          "target_mode": "cross_sectional_excess",
+          "raw_ensemble": 0.01610570415303851,
+          "sentiment_adjustment": 0.0007954318632203914,
+          "ensemble": 0.0169011360162589
+        }
+      },
+      "sentiment": {
+        "score": 0.5913682051261702,
+        "confidence": 0.13450703915518822,
+        "freshness": 0.2205033428773577,
+        "sector": "高带宽内存(HBM)",
+        "components": {
+          "stock": {
+            "score": 0.7156149599428485,
+            "confidence": 0.45
+          },
+          "sector": {
+            "score": 0.4501601110424095,
+            "confidence": 0.65
+          },
+          "market": {
+            "score": 0.5523444224835865,
+            "confidence": 1.0
+          }
+        }
+      },
+      "composite_return": 0.025224112407673027,
+      "rsi_14": 79.32155587719437,
+      "direction": {
+        "5d": {
+          "prob_beat_median": 0.49419849191358384,
+          "confidence": 0.011603016172832326
+        },
+        "10d": {
+          "prob_beat_median": 0.5558080193863688,
+          "confidence": 0.11161603877273762
+        },
+        "20d": {
+          "prob_beat_median": 0.42610965787616867,
+          "confidence": 0.14778068424766266
+        }
+      },
+      "prob_beat_median": 0.4924193555024074,
+      "conviction": 0.015161288995185207,
+      "direction_call": "DOWN",
+      "horizon_agreement": false,
+      "regime_risk": [
+        "rsi_extreme",
+        "parabolic_momentum",
+        "high_volatility"
+      ],
+      "low_confidence": true,
+      "momentum_model": {
+        "horizons": {
+          "5d": {
+            "expected_return": 0.03492526158363897,
+            "prob_up": 0.46100693925137065,
+            "confidence": 0.0779861214972587
+          },
+          "10d": {
+            "expected_return": 0.06702370017836955,
+            "prob_up": 0.49264070312740516,
+            "confidence": 0.01471859374518969
+          },
+          "20d": {
+            "expected_return": 0.08843649112911003,
+            "prob_up": 0.4110013120361694,
+            "confidence": 0.17799737592766118
+          }
+        },
+        "prob_up": 0.45477163542311494,
+        "call": "回落",
+        "conviction": 0.09045672915377012,
+        "note": "动量专属模型预测绝对涨跌，非超额收益"
+      }
+    },
+    {
+      "code": "688072",
+      "name": "拓荆科技",
+      "market": "科创板",
+      "date": "2026-06-18",
+      "close": 734.0,
+      "predictions": {
+        "5d": {
+          "xgb": 0.00966302677989006,
+          "lgb": 0.013456138890906171,
+          "xgb_weight": 0.25,
+          "target_mode": "cross_sectional_excess",
+          "raw_ensemble": 0.012507860863152143,
+          "sentiment_adjustment": 0.0020180685774435258,
+          "ensemble": 0.014525929440595668
+        },
+        "10d": {
+          "xgb": 0.014264737255871296,
+          "lgb": 0.018606994524342634,
+          "xgb_weight": 0.75,
+          "target_mode": "cross_sectional_excess",
+          "raw_ensemble": 0.01535030157298913,
+          "sentiment_adjustment": 0.0014530093757593385,
+          "ensemble": 0.01680331094874847
+        },
+        "20d": {
+          "xgb": 0.03361039236187935,
+          "lgb": 0.029155016772632568,
+          "xgb_weight": 0.5,
+          "target_mode": "cross_sectional_excess",
+          "raw_ensemble": 0.03138270456725596,
+          "sentiment_adjustment": 0.0008072274309774103,
+          "ensemble": 0.03218993199823337
+        }
+      },
+      "sentiment": {
+        "score": 0.6001377094015374,
+        "confidence": 0.1345070336910481,
+        "freshness": 0.22050333391975094,
+        "sector": "高带宽内存(HBM)",
+        "components": {
+          "stock": {
+            "score": 0.7372286876518345,
+            "confidence": 0.45
+          },
+          "sector": {
+            "score": 0.4501601110424095,
+            "confidence": 0.65
+          },
+          "market": {
+            "score": 0.5523444224835865,
+            "confidence": 1.0
+          }
+        }
+      },
+      "composite_return": 0.021598641549512933,
+      "rsi_14": 64.58327619754157,
+      "direction": {
+        "5d": {
+          "prob_beat_median": 0.5086472869480452,
+          "confidence": 0.01729457389609035
+        },
+        "10d": {
+          "prob_beat_median": 0.5147718491382911,
+          "confidence": 0.02954369827658221
+        },
+        "20d": {
+          "prob_beat_median": 0.5134470115448184,
+          "confidence": 0.026894023089636843
+        }
+      },
+      "prob_beat_median": 0.5125624485356095,
+      "conviction": 0.02512489707121901,
+      "direction_call": "UP",
+      "horizon_agreement": true,
+      "regime_risk": [
+        "high_volatility"
+      ],
+      "low_confidence": true
+    },
+    {
+      "code": "300567",
+      "name": "精测电子",
+      "market": "创业板",
+      "date": "2026-06-18",
+      "close": 213.86,
+      "predictions": {
+        "5d": {
+          "xgb": 0.007360469549894333,
+          "lgb": 0.008023085431046502,
+          "xgb_weight": 0.25,
+          "target_mode": "cross_sectional_excess",
+          "raw_ensemble": 0.007857431460758459,
+          "sentiment_adjustment": 0.0021003287907078593,
+          "ensemble": 0.009957760251466318
+        },
+        "10d": {
+          "xgb": 0.01239052228629589,
+          "lgb": 0.014705382562588194,
+          "xgb_weight": 0.75,
+          "target_mode": "cross_sectional_excess",
+          "raw_ensemble": 0.012969237355368967,
+          "sentiment_adjustment": 0.0015122367293096586,
+          "ensemble": 0.014481474084678625
+        },
+        "20d": {
+          "xgb": 0.03179245442152023,
+          "lgb": 0.033519960812903905,
+          "xgb_weight": 0.5,
+          "target_mode": "cross_sectional_excess",
+          "raw_ensemble": 0.032656207617212066,
+          "sentiment_adjustment": 0.0008401315162831437,
+          "ensemble": 0.03349633913349521
+        }
+      },
+      "sentiment": {
+        "score": 0.6246004961688495,
+        "confidence": 0.13450702031719636,
+        "freshness": 0.22050331199540385,
+        "sector": "高带宽内存(HBM)",
+        "components": {
+          "stock": {
+            "score": 0.7975208085732903,
+            "confidence": 0.45
+          },
+          "sector": {
+            "score": 0.4501601110424095,
+            "confidence": 0.65
+          },
+          "market": {
+            "score": 0.5523444224835865,
+            "confidence": 1.0
+          }
+        }
+      },
+      "composite_return": 0.019921733009641205,
+      "rsi_14": 59.558537533222676,
+      "direction": {
+        "5d": {
+          "prob_beat_median": 0.49344037062781276,
+          "confidence": 0.013119258744374473
+        },
+        "10d": {
+          "prob_beat_median": 0.49517119875288007,
+          "confidence": 0.009657602494239859
+        },
+        "20d": {
+          "prob_beat_median": 0.5154990234576714,
+          "confidence": 0.030998046915342803
+        }
+      },
+      "prob_beat_median": 0.5018697005396893,
+      "conviction": 0.003739401079378535,
+      "direction_call": "UP",
+      "horizon_agreement": false
+    },
+    {
+      "code": "688535",
+      "name": "华海诚科",
+      "market": "科创板",
+      "date": "2026-06-18",
+      "close": 152.9,
+      "predictions": {
+        "5d": {
+          "xgb": 0.009149099700152874,
+          "lgb": 0.006507385112327962,
+          "xgb_weight": 0.25,
+          "target_mode": "cross_sectional_excess",
+          "raw_ensemble": 0.00716781375928419,
+          "sentiment_adjustment": 0.00206799106287788,
+          "ensemble": 0.00923580482216207
+        },
+        "10d": {
+          "xgb": 0.012572328560054302,
+          "lgb": 0.00937596718993574,
+          "xgb_weight": 0.75,
+          "target_mode": "cross_sectional_excess",
+          "raw_ensemble": 0.011773238217524662,
+          "sentiment_adjustment": 0.0014889535652720734,
+          "ensemble": 0.013262191782796735
+        },
+        "20d": {
+          "xgb": 0.0059607187286019325,
+          "lgb": 0.013411863589774234,
+          "xgb_weight": 0.5,
+          "target_mode": "cross_sectional_excess",
+          "raw_ensemble": 0.009686291159188083,
+          "sentiment_adjustment": 0.0008271964251511519,
+          "ensemble": 0.010513487584339235
+        }
+      },
+      "sentiment": {
+        "score": 0.614983597500434,
+        "confidence": 0.13450707116632785,
+        "freshness": 0.22050339535463576,
+        "sector": "高带宽内存(HBM)",
+        "components": {
+          "stock": {
+            "score": 0.7738185532693168,
+            "confidence": 0.45
+          },
+          "sector": {
+            "score": 0.4501601110424095,
+            "confidence": 0.65
+          },
+          "market": {
+            "score": 0.5523444224835865,
+            "confidence": 1.0
+          }
+        }
+      },
+      "composite_return": 0.011145494972294308,
+      "rsi_14": 67.45277985172945,
+      "direction": {
+        "5d": {
+          "prob_beat_median": 0.4613731374165905,
+          "confidence": 0.07725372516681905
+        },
+        "10d": {
+          "prob_beat_median": 0.47487917147121533,
+          "confidence": 0.05024165705756933
+        },
+        "20d": {
+          "prob_beat_median": 0.4411827896715636,
+          "confidence": 0.1176344206568728
+        }
+      },
+      "prob_beat_median": 0.45912113699524,
+      "conviction": 0.08175772600952003,
+      "direction_call": "DOWN",
+      "horizon_agreement": true,
+      "regime_risk": [
+        "high_volatility"
+      ],
+      "low_confidence": true
+    },
+    {
+      "code": "688167",
+      "name": "炬光科技",
+      "market": "科创板",
+      "date": "2026-06-18",
+      "close": 393.0,
+      "predictions": {
+        "5d": {
+          "xgb": -0.0006024991744197905,
+          "lgb": 0.0023243270751872177,
+          "xgb_weight": 0.25,
+          "target_mode": "cross_sectional_excess",
+          "raw_ensemble": 0.0015926205127854657,
+          "sentiment_adjustment": 0.002313357266651686,
+          "ensemble": 0.0039059777794371517
+        },
+        "10d": {
+          "xgb": -0.0031997791957110167,
+          "lgb": 0.00015964106293404862,
+          "xgb_weight": 0.75,
+          "target_mode": "cross_sectional_excess",
+          "raw_ensemble": -0.0023599241310497503,
+          "sentiment_adjustment": 0.0016656172319892135,
+          "ensemble": -0.0006943068990605367
+        },
+        "20d": {
+          "xgb": 0.008300033397972584,
+          "lgb": 0.016191402285230604,
+          "xgb_weight": 0.5,
+          "target_mode": "cross_sectional_excess",
+          "raw_ensemble": 0.012245717841601594,
+          "sentiment_adjustment": 0.0009253429066606743,
+          "ensemble": 0.013171060748262268
+        }
+      },
+      "sentiment": {
+        "score": 0.6879512425683634,
+        "confidence": 0.1345070477968823,
+        "freshness": 0.22050335704406931,
+        "sector": "高带宽内存(HBM)",
+        "components": {
+          "stock": {
+            "score": 0.9536580017195672,
+            "confidence": 0.45
+          },
+          "sector": {
+            "score": 0.4501601110424095,
+            "confidence": 0.65
+          },
+          "market": {
+            "score": 0.5523444224835865,
+            "confidence": 1.0
+          }
+        }
+      },
+      "composite_return": 0.005517745229817906,
+      "rsi_14": 63.669358793809835,
+      "direction": {
+        "5d": {
+          "prob_beat_median": 0.46525342412157333,
+          "confidence": 0.06949315175685333
+        },
+        "10d": {
+          "prob_beat_median": 0.4575716966666611,
+          "confidence": 0.08485660666667783
+        },
+        "20d": {
+          "prob_beat_median": 0.4914084811622869,
+          "confidence": 0.01718303767542617
+        }
+      },
+      "prob_beat_median": 0.4717239631780351,
+      "conviction": 0.05655207364392978,
+      "direction_call": "DOWN",
+      "horizon_agreement": true,
+      "regime_risk": [
+        "high_volatility"
+      ],
+      "low_confidence": true
+    },
+    {
+      "code": "688733",
+      "name": "壹石通",
+      "market": "科创板",
+      "date": "2026-06-18",
+      "close": 44.9,
+      "predictions": {
+        "5d": {
+          "xgb": -0.004810215439647436,
+          "lgb": -0.0037798839111361877,
+          "xgb_weight": 0.25,
+          "target_mode": "cross_sectional_excess",
+          "raw_ensemble": -0.004037466793264,
+          "sentiment_adjustment": 0.0022574523496242532,
+          "ensemble": -0.0017800144436397464
+        },
+        "10d": {
+          "xgb": -0.002348440233618021,
+          "lgb": -0.004803810067156774,
+          "xgb_weight": 0.75,
+          "target_mode": "cross_sectional_excess",
+          "raw_ensemble": -0.002962282692002709,
+          "sentiment_adjustment": 0.001625365691729462,
+          "ensemble": -0.001336917000273247
+        },
+        "20d": {
+          "xgb": -0.0070075588300824165,
+          "lgb": -0.0011546168656428153,
+          "xgb_weight": 0.5,
+          "target_mode": "cross_sectional_excess",
+          "raw_ensemble": -0.004081087847862616,
+          "sentiment_adjustment": 0.0009029809398497012,
+          "ensemble": -0.003178106908012915
+        }
+      },
+      "sentiment": {
+        "score": 0.6713259276702089,
+        "confidence": 0.13450708554985136,
+        "freshness": 0.22050341893418252,
+        "sector": "高带宽内存(HBM)",
+        "components": {
+          "stock": {
+            "score": 0.9126824781321964,
+            "confidence": 0.45
+          },
+          "sector": {
+            "score": 0.4501601110424095,
+            "confidence": 0.65
+          },
+          "market": {
+            "score": 0.5523444224835865,
+            "confidence": 1.0
+          }
+        }
+      },
+      "composite_return": -0.0021141319448847048,
+      "rsi_14": 68.34345186055157,
+      "direction": {
+        "5d": {
+          "prob_beat_median": 0.4491342012396602,
+          "confidence": 0.10173159752067962
+        },
+        "10d": {
+          "prob_beat_median": 0.4461521939759193,
+          "confidence": 0.10769561204816136
+        },
+        "20d": {
+          "prob_beat_median": 0.41528427873980356,
+          "confidence": 0.16943144252039288
+        }
+      },
+      "prob_beat_median": 0.43608102310784036,
+      "conviction": 0.12783795378431928,
+      "direction_call": "DOWN",
+      "horizon_agreement": true
+    },
+    {
+      "code": "688549",
+      "name": "中巨芯-U",
+      "market": "科创板",
+      "date": "2026-06-18",
+      "close": 34.77,
+      "predictions": {
+        "5d": {
+          "xgb": 0.008470000699162483,
+          "lgb": 0.013925115913169056,
+          "xgb_weight": 0.25,
+          "target_mode": "cross_sectional_excess",
+          "raw_ensemble": 0.012561337109667413,
+          "sentiment_adjustment": 0.0021459770835132196,
+          "ensemble": 0.014707314193180632
+        },
+        "10d": {
+          "xgb": 0.0032060653902590275,
+          "lgb": 0.003251516768609388,
+          "xgb_weight": 0.75,
+          "target_mode": "cross_sectional_excess",
+          "raw_ensemble": 0.0032174282348466175,
+          "sentiment_adjustment": 0.001545103500129518,
+          "ensemble": 0.004762531734976136
+        },
+        "20d": {
+          "xgb": -0.049630917608737946,
+          "lgb": -0.046148283246506626,
+          "xgb_weight": 0.5,
+          "target_mode": "cross_sectional_excess",
+          "raw_ensemble": -0.04788960042762229,
+          "sentiment_adjustment": 0.0008583908334052879,
+          "ensemble": -0.047031209594217
+        }
+      },
+      "sentiment": {
+        "score": 0.6381752217870895,
+        "confidence": 0.13450707644234855,
+        "freshness": 0.22050340400385005,
+        "sector": "高带宽内存(HBM)",
+        "components": {
+          "stock": {
+            "score": 0.8309777080768314,
+            "confidence": 0.45
+          },
+          "sector": {
+            "score": 0.4501601110424095,
+            "confidence": 0.65
+          },
+          "market": {
+            "score": 0.5523444224835865,
+            "confidence": 1.0
+          }
+        }
+      },
+      "composite_return": -0.010731602123697413,
+      "rsi_14": 82.57817485272466,
+      "direction": {
+        "5d": {
+          "prob_beat_median": 0.46566578338998565,
+          "confidence": 0.06866843322002869
+        },
+        "10d": {
+          "prob_beat_median": 0.5158249888432163,
+          "confidence": 0.03164997768643252
+        },
+        "20d": {
+          "prob_beat_median": 0.34289534600573857,
+          "confidence": 0.31420930798852287
+        }
+      },
+      "prob_beat_median": 0.44039886063437494,
+      "conviction": 0.11920227873125011,
+      "direction_call": "DOWN",
+      "horizon_agreement": false,
+      "regime_risk": [
+        "rsi_extreme",
+        "parabolic_momentum",
+        "high_volatility"
+      ],
+      "low_confidence": true,
+      "momentum_model": {
+        "horizons": {
+          "5d": {
+            "expected_return": -0.03741014530909342,
+            "prob_up": 0.42486855404603,
+            "confidence": 0.15026289190793995
+          },
+          "10d": {
+            "expected_return": 0.001426624807650809,
+            "prob_up": 0.4474604347474713,
+            "confidence": 0.10507913050505735
+          },
+          "20d": {
+            "expected_return": -0.12833951545161743,
+            "prob_up": 0.3418853976341424,
+            "confidence": 0.31622920473171523
+          }
+        },
+        "prob_up": 0.40369469767590493,
+        "call": "回落",
+        "conviction": 0.19261060464819013,
+        "note": "动量专属模型预测绝对涨跌，非超额收益"
+      }
+    },
+    {
+      "code": "688783",
+      "name": "西安奕材-U",
+      "market": "科创板",
+      "date": "2026-06-18",
+      "close": 50.39,
+      "predictions": {
+        "5d": {
+          "xgb": -0.003360385075211525,
+          "lgb": 0.002049926488881477,
+          "xgb_weight": 0.25,
+          "target_mode": "cross_sectional_excess",
+          "raw_ensemble": 0.0006973485978582264,
+          "sentiment_adjustment": 0.0018730864032626506,
+          "ensemble": 0.002570435001120877
+        },
+        "10d": {
+          "xgb": -0.011098056100308895,
+          "lgb": -0.0115886637790474,
+          "xgb_weight": 0.75,
+          "target_mode": "cross_sectional_excess",
+          "raw_ensemble": -0.011220708019993522,
+          "sentiment_adjustment": 0.0013486222103491082,
+          "ensemble": -0.009872085809644413
+        },
+        "20d": {
+          "xgb": -0.057041674852371216,
+          "lgb": -0.040943886331436544,
+          "xgb_weight": 0.5,
+          "target_mode": "cross_sectional_excess",
+          "raw_ensemble": -0.04899278059190388,
+          "sentiment_adjustment": 0.0007492345613050601,
+          "ensemble": -0.04824354603059882
+        }
+      },
+      "sentiment": {
+        "score": 0.5570223513455751,
+        "confidence": 0.13450709105212139,
+        "freshness": 0.2205034279542973,
+        "sector": "高带宽内存(HBM)",
+        "components": {
+          "stock": {
+            "score": 0.6309645728472403,
+            "confidence": 0.45
+          },
+          "sector": {
+            "score": 0.4501601110424095,
+            "confidence": 0.65
+          },
+          "market": {
+            "score": 0.5523444224835865,
+            "confidence": 1.0
+          }
+        }
+      },
+      "composite_return": -0.019908500991708152,
+      "rsi_14": 64.28079834618049,
+      "direction": {
+        "5d": {
+          "prob_beat_median": 0.4290967992768719,
+          "confidence": 0.14180640144625623
+        },
+        "10d": {
+          "prob_beat_median": 0.40546065287518757,
+          "confidence": 0.18907869424962487
+        },
+        "20d": {
+          "prob_beat_median": 0.3750413014140006,
+          "confidence": 0.2499173971719988
+        }
+      },
+      "prob_beat_median": 0.4014186376807759,
+      "conviction": 0.1971627246384482,
+      "direction_call": "DOWN",
+      "horizon_agreement": true,
+      "regime_risk": [
+        "parabolic_momentum",
+        "high_volatility"
+      ],
+      "low_confidence": true,
+      "momentum_model": {
+        "horizons": {
+          "5d": {
+            "expected_return": -0.019801522526996487,
+            "prob_up": 0.3767762332702874,
+            "confidence": 0.24644753345942516
+          },
+          "10d": {
+            "expected_return": -0.020250743878582285,
+            "prob_up": 0.346966354279717,
+            "confidence": 0.306067291440566
+          },
+          "20d": {
+            "expected_return": -0.011087639175080162,
+            "prob_up": 0.3224141680521088,
+            "confidence": 0.35517166389578236
+          }
+        },
+        "prob_up": 0.34675444836899544,
+        "call": "回落",
+        "conviction": 0.3064911032620091,
+        "note": "动量专属模型预测绝对涨跌，非超额收益"
+      }
+    },
+    {
+      "code": "688268",
+      "name": "华特气体",
+      "market": "科创板",
+      "date": "2026-06-18",
+      "close": 188.36,
+      "predictions": {
+        "5d": {
+          "xgb": -0.011365330778062344,
+          "lgb": -0.007515003818914601,
+          "xgb_weight": 0.25,
+          "target_mode": "cross_sectional_excess",
+          "raw_ensemble": -0.008477585558701536,
+          "sentiment_adjustment": 0.0008093353352063915,
+          "ensemble": -0.007668250223495144
+        },
+        "10d": {
+          "xgb": -0.025283396244049072,
+          "lgb": -0.029333522968427832,
+          "xgb_weight": 0.75,
+          "target_mode": "cross_sectional_excess",
+          "raw_ensemble": -0.026295927925143764,
+          "sentiment_adjustment": 0.0005827214413486019,
+          "ensemble": -0.025713206483795163
+        },
+        "20d": {
+          "xgb": -0.06987340748310089,
+          "lgb": -0.06817510930319766,
+          "xgb_weight": 0.5,
+          "target_mode": "cross_sectional_excess",
+          "raw_ensemble": -0.06902425839314927,
+          "sentiment_adjustment": 0.00032373413408255664,
+          "ensemble": -0.06870052425906671
+        }
+      },
+      "sentiment": {
+        "score": 0.24068189596734388,
+        "confidence": 0.13450705661986367,
+        "freshness": 0.22050337150797322,
+        "sector": "高带宽内存(HBM)",
+        "components": {
+          "stock": {
+            "score": -0.14870281212536993,
+            "confidence": 0.45
+          },
+          "sector": {
+            "score": 0.4501601110424095,
+            "confidence": 0.65
+          },
+          "market": {
+            "score": 0.5523444224835865,
+            "confidence": 1.0
+          }
+        }
+      },
+      "composite_return": -0.03578999424769448,
+      "rsi_14": 62.73351339135817,
+      "direction": {
+        "5d": {
+          "prob_beat_median": 0.41935493813398883,
+          "confidence": 0.16129012373202234
+        },
+        "10d": {
+          "prob_beat_median": 0.3581859043355149,
+          "confidence": 0.2836281913289702
+        },
+        "20d": {
+          "prob_beat_median": 0.23001637281987347,
+          "confidence": 0.5399672543602531
+        }
+      },
+      "prob_beat_median": 0.33023514780470564,
+      "conviction": 0.3395297043905887,
+      "direction_call": "DOWN",
+      "horizon_agreement": true,
+      "regime_risk": [
+        "high_volatility"
+      ],
+      "low_confidence": true
+    },
+    {
+      "code": "920971",
+      "name": "天马新材",
+      "market": "北交所",
+      "date": "2026-06-18",
+      "close": 42.55,
+      "predictions": {
+        "5d": {
+          "xgb": -0.01801249198615551,
+          "lgb": -0.01885872357771526,
+          "xgb_weight": 0.25,
+          "target_mode": "cross_sectional_excess",
+          "raw_ensemble": -0.01864716567982532,
+          "sentiment_adjustment": 0.0012162304470237696,
+          "ensemble": -0.01743093523280155
+        },
+        "10d": {
+          "xgb": -0.03619462996721268,
+          "lgb": -0.03972864519695704,
+          "xgb_weight": 0.75,
+          "target_mode": "cross_sectional_excess",
+          "raw_ensemble": -0.03707813377464877,
+          "sentiment_adjustment": 0.000875685921857114,
+          "ensemble": -0.036202447852791655
+        },
+        "20d": {
+          "xgb": -0.09861316531896591,
+          "lgb": -0.09605091923636815,
+          "xgb_weight": 0.5,
+          "target_mode": "cross_sectional_excess",
+          "raw_ensemble": -0.09733204227766704,
+          "sentiment_adjustment": 0.0004864921788095078,
+          "ensemble": -0.09684555009885752
+        }
+      },
+      "sentiment": {
+        "score": 0.36168513804129754,
+        "confidence": 0.13450709682020712,
+        "freshness": 0.22050343741017556,
+        "sector": "高带宽内存(HBM)",
+        "components": {
+          "stock": {
+            "score": 0.14952740066296027,
+            "confidence": 0.45
+          },
+          "sector": {
+            "score": 0.4501601110424095,
+            "confidence": 0.65
+          },
+          "market": {
+            "score": 0.5523444224835865,
+            "confidence": 1.0
+          }
+        }
+      },
+      "composite_return": -0.05231801331533507,
+      "rsi_14": 55.575773327844914,
+      "direction": {
+        "5d": {
+          "prob_beat_median": 0.3680231784234403,
+          "confidence": 0.2639536431531194
+        },
+        "10d": {
+          "prob_beat_median": 0.3666525524280172,
+          "confidence": 0.2666948951439656
+        },
+        "20d": {
+          "prob_beat_median": 0.2504725183500601,
+          "confidence": 0.49905496329987975
+        }
+      },
+      "prob_beat_median": 0.3259463857460472,
+      "conviction": 0.34810722850790565,
+      "direction_call": "DOWN",
+      "horizon_agreement": true,
+      "regime_risk": [
+        "high_volatility"
+      ],
+      "low_confidence": true
+    }
+  ]
+}

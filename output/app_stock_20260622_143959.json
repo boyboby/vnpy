@@ -1,0 +1,85 @@
+{
+  "type": "stock",
+  "code": "300302",
+  "name": "同有科技",
+  "result": {
+    "code": "300302",
+    "name": "同有科技",
+    "market": "创业板",
+    "date": "2026-06-22",
+    "close": 51.841649999999994,
+    "predictions": {
+      "5d": {
+        "xgb": 0.0035433329176157713,
+        "lgb": -0.0002559554520718214,
+        "xgb_weight": 0.25,
+        "target_mode": "cross_sectional_excess",
+        "raw_ensemble": 0.0006938666403500768,
+        "sentiment_adjustment": 0.0005756212172222415,
+        "ensemble": 0.0012694878575723184
+      },
+      "10d": {
+        "xgb": 0.00311135477386415,
+        "lgb": 0.00605787698786128,
+        "xgb_weight": 0.75,
+        "target_mode": "cross_sectional_excess",
+        "raw_ensemble": 0.0038479853273634323,
+        "sentiment_adjustment": 0.0004144472764000138,
+        "ensemble": 0.004262432603763446
+      },
+      "20d": {
+        "xgb": 0.029502226039767265,
+        "lgb": 0.027559446898249452,
+        "xgb_weight": 0.5,
+        "target_mode": "cross_sectional_excess",
+        "raw_ensemble": 0.028530836469008357,
+        "sentiment_adjustment": 0.00023024848688889659,
+        "ensemble": 0.028761084955897253
+      }
+    },
+    "sentiment": {
+      "score": 0.5523444224835865,
+      "confidence": 0.04168567247472091,
+      "freshness": 0.20842836237360454,
+      "sector": null,
+      "components": {
+        "stock": {
+          "score": 0.0,
+          "confidence": 0.0
+        },
+        "sector": {
+          "score": 0.0,
+          "confidence": 0.0
+        },
+        "market": {
+          "score": 0.5523444224835865,
+          "confidence": 1.0
+        }
+      }
+    },
+    "composite_return": 0.0120775297062487,
+    "rsi_14": 54.002962466367805,
+    "direction": {
+      "5d": {
+        "prob_beat_median": 0.46231295349379625,
+        "confidence": 0.0753740930124075
+      },
+      "10d": {
+        "prob_beat_median": 0.4836389713519803,
+        "confidence": 0.032722057296039386
+      },
+      "20d": {
+        "prob_beat_median": 0.5208487148686387,
+        "confidence": 0.041697429737277414
+      }
+    },
+    "prob_beat_median": 0.49073951887101686,
+    "conviction": 0.01852096225796629,
+    "direction_call": "DOWN",
+    "horizon_agreement": false,
+    "regime_risk": [
+      "high_volatility"
+    ],
+    "low_confidence": true
+  }
+}

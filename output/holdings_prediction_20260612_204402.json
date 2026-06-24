@@ -1,0 +1,194 @@
+{
+  "generated_at": "2026-06-12T20:44:02",
+  "objective": "future 5/10/20 trading-day model-selected absolute/excess return scores",
+  "target_modes": {
+    "5d": "absolute_return",
+    "10d": "absolute_return",
+    "20d": "absolute_return"
+  },
+  "horizon_weights": {
+    "5": 0.4634506978607851,
+    "10": 0.3836660113710272,
+    "20": 0.15288329076818782
+  },
+  "sentiment_parameters": {
+    "source": "sentiment_scores.json",
+    "generated_at": "2026-06-12T20:22:49"
+  },
+  "holdings": [
+    {
+      "code": "300475",
+      "name": "香农芯创",
+      "market": "创业板",
+      "date": "2026-06-12",
+      "close": 187.5,
+      "predictions": {
+        "5d": {
+          "xgb": 0.002189331455156207,
+          "lgb": 0.0006954515732827159,
+          "xgb_weight": 1.0,
+          "target_mode": "absolute_return",
+          "raw_ensemble": 0.002189331455156207,
+          "sentiment_adjustment": 0.004598802603018104,
+          "ensemble": 0.006788134058174311
+        },
+        "10d": {
+          "xgb": 0.024564312770962715,
+          "lgb": 0.015647054429923684,
+          "xgb_weight": 0.5,
+          "target_mode": "absolute_return",
+          "raw_ensemble": 0.0201056836004432,
+          "sentiment_adjustment": 0.0033111378741730343,
+          "ensemble": 0.023416821474616236
+        },
+        "20d": {
+          "xgb": 0.07680732011795044,
+          "lgb": 0.08466471130057482,
+          "xgb_weight": 1.0,
+          "target_mode": "absolute_return",
+          "raw_ensemble": 0.07680732011795044,
+          "sentiment_adjustment": 0.0018395210412072416,
+          "ensemble": 0.07864684115915768
+        }
+      },
+      "sentiment": {
+        "score": 0.412468571437468,
+        "confidence": 0.445978474140816,
+        "freshness": 0.996599942214114,
+        "sector": null,
+        "components": {
+          "stock": {
+            "score": 0.654319361431834,
+            "confidence": 0.45
+          },
+          "sector": {
+            "score": 0.0,
+            "confidence": 0.0
+          },
+          "market": {
+            "score": 0.11317821881944014,
+            "confidence": 1.0
+          }
+        }
+      },
+      "composite_return": 0.02415399184552186,
+      "rsi_14": 42.21289026785559
+    },
+    {
+      "code": "688262",
+      "name": "国芯科技",
+      "market": "科创板",
+      "date": "2026-06-12",
+      "close": 33.33,
+      "predictions": {
+        "5d": {
+          "xgb": 0.0026485102716833353,
+          "lgb": 0.0010284790543788733,
+          "xgb_weight": 1.0,
+          "target_mode": "absolute_return",
+          "raw_ensemble": 0.0026485102716833353,
+          "sentiment_adjustment": -0.0005797423737586115,
+          "ensemble": 0.0020687678979247237
+        },
+        "10d": {
+          "xgb": 0.017432725057005882,
+          "lgb": 0.02149636574911792,
+          "xgb_weight": 0.5,
+          "target_mode": "absolute_return",
+          "raw_ensemble": 0.019464545403061903,
+          "sentiment_adjustment": -0.0004174145091062002,
+          "ensemble": 0.019047130893955704
+        },
+        "20d": {
+          "xgb": 0.05045770853757858,
+          "lgb": 0.05831081968536836,
+          "xgb_weight": 1.0,
+          "target_mode": "absolute_return",
+          "raw_ensemble": 0.05045770853757858,
+          "sentiment_adjustment": -0.00023189694950344458,
+          "ensemble": 0.05022581158807514
+        }
+      },
+      "sentiment": {
+        "score": -0.051997345633933115,
+        "confidence": 0.4459784373149044,
+        "freshness": 0.9965998599215741,
+        "sector": null,
+        "components": {
+          "stock": {
+            "score": -0.18547254923261855,
+            "confidence": 0.45
+          },
+          "sector": {
+            "score": 0.0,
+            "confidence": 0.0
+          },
+          "market": {
+            "score": 0.11317821881944014,
+            "confidence": 1.0
+          }
+        }
+      },
+      "composite_return": 0.015945196021238964,
+      "rsi_14": 21.585903082036296
+    },
+    {
+      "code": "688110",
+      "name": "东芯股份",
+      "market": "科创板",
+      "date": "2026-06-12",
+      "close": 125.7,
+      "predictions": {
+        "5d": {
+          "xgb": -0.016608694568276405,
+          "lgb": -0.017794087084517556,
+          "xgb_weight": 1.0,
+          "target_mode": "absolute_return",
+          "raw_ensemble": -0.016608694568276405,
+          "sentiment_adjustment": 0.0005639670038619652,
+          "ensemble": -0.01604472756441444
+        },
+        "10d": {
+          "xgb": -0.006171512883156538,
+          "lgb": -0.013339709587603938,
+          "xgb_weight": 0.5,
+          "target_mode": "absolute_return",
+          "raw_ensemble": -0.009755611235380237,
+          "sentiment_adjustment": 0.0004060562427806149,
+          "ensemble": -0.009349554992599622
+        },
+        "20d": {
+          "xgb": 0.004842875525355339,
+          "lgb": 0.013762832571763717,
+          "xgb_weight": 1.0,
+          "target_mode": "absolute_return",
+          "raw_ensemble": 0.004842875525355339,
+          "sentiment_adjustment": 0.00022558680154478606,
+          "ensemble": 0.005068462326900125
+        }
+      },
+      "sentiment": {
+        "score": 0.11317821881944014,
+        "confidence": 0.1993199786123847,
+        "freshness": 0.9965998930619234,
+        "sector": null,
+        "components": {
+          "stock": {
+            "score": 0.0,
+            "confidence": 0.0
+          },
+          "sector": {
+            "score": 0.0,
+            "confidence": 0.0
+          },
+          "market": {
+            "score": 0.11317821881944014,
+            "confidence": 1.0
+          }
+        }
+      },
+      "composite_return": -0.01024816345914774,
+      "rsi_14": 21.66805209157195
+    }
+  ]
+}

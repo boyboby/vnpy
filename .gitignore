@@ -41,3 +41,10 @@ _templates
 # Alpha
 lab/
 /.mypy_cache
+
+# Local archive of obsolete experiments
+_archive/
+
+# API key secret
+.api_key
+api.env

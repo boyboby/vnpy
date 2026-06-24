@@ -8,9 +8,12 @@ from urllib.parse import urlencode
 from urllib.request import urlopen
 
 from multi_horizon_predict import (
+    load_direction_models,
     load_horizon_weights,
     load_models,
+    load_momentum_models,
     market_name,
+    pct,
     predict_one,
 )
 from sentiment_overlay import load_sentiment_context
@@ -61,12 +64,15 @@ def main():
         if code.startswith(("30", "688", "8", "92"))
     }
     models = load_models()
+    direction_models = load_direction_models()
+    momentum_models = load_momentum_models()
     weights = load_horizon_weights()
     sentiment_context = load_sentiment_context()
     results = []
     for code, name in target_members.items():
         result = predict_one(
-            code, models, target_members, weights, sentiment_context, sector="高带宽内存(HBM)"
+            code, models, target_members, weights, sentiment_context, sector="高带宽内存(HBM)",
+            direction_models=direction_models, momentum_models=momentum_models,
         )
         if result:
             results.append(result)
@@ -97,20 +103,44 @@ def main():
     output_path = OUTPUT_DIR / f"hbm_multi_horizon_prediction_{timestamp}.json"
     output_path.write_text(json.dumps(output, ensure_ascii=False, indent=2), encoding="utf-8")
 
-    print(f"HBM members: {len(members)}, target markets: {len(target_members)}, predicted: {len(results)}")
+    mainboard = {
+        code: name for code, name in members.items()
+        if code not in target_members
+    }
+    print(f"HBM members: {len(members)}  (可预测: {len(target_members)}  主板/无数据: {len(mainboard)})")
     print(f"Source: {source}")
     print(f"Validation RankIC weights: {weights}")
+    print()
     for rank, item in enumerate(results, 1):
         pred = item["predictions"]
+        direction = ""
+        if "prob_beat_median" in item:
+            agree = "✓3H" if item.get("horizon_agreement") else "   "
+            direction = f" | {item['direction_call']:<4} {agree} P={item['prob_beat_median']:.3f}"
+        flags = f" ⚠{','.join(item['regime_risk'])}" if item.get("regime_risk") else ""
         print(
             f"{rank:2d}. [{market_name(item['code'])}] {item['code']} {item['name']:<8} "
-            f"5d {pred['5d']['ensemble'] * 100:+.2f}% "
-            f"10d {pred['10d']['ensemble'] * 100:+.2f}% "
-            f"20d {pred['20d']['ensemble'] * 100:+.2f}% "
-            f"composite {item['composite_return'] * 100:+.2f}% "
-            f"date {item['date']}"
+            f"收={item['close']:.2f}  "
+            f"5d {pct(pred['5d']['ensemble'])} "
+            f"10d {pct(pred['10d']['ensemble'])} "
+            f"20d {pct(pred['20d']['ensemble'])} "
+            f"composite {pct(item['composite_return'])}{direction}{flags}"
         )
-    print(f"Saved: {output_path}")
+        if "momentum_model" in item:
+            mm = item["momentum_model"]
+            h = mm["horizons"]
+            print(
+                f"      └─动量模型: "
+                f"5d P(续涨)={h['5d']['prob_up']:.2f} {pct(h['5d']['expected_return'])}  "
+                f"10d P={h['10d']['prob_up']:.2f} {pct(h['10d']['expected_return'])}  "
+                f"20d P={h['20d']['prob_up']:.2f} {pct(h['20d']['expected_return'])}  "
+                f"→ [{mm['call']}] 综合P={mm['prob_up']:.2f}"
+            )
+    if mainboard:
+        print(f"\n── 主板成员（不在模型覆盖范围，仅供参考）──")
+        for code, name in sorted(mainboard.items()):
+            print(f"    {code} {name}")
+    print(f"\nSaved: {output_path}")
 
 
 if __name__ == "__main__":

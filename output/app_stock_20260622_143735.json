@@ -1,0 +1,81 @@
+{
+  "type": "stock",
+  "code": "688416",
+  "name": "恒烁股份",
+  "result": {
+    "code": "688416",
+    "name": "恒烁股份",
+    "market": "科创板",
+    "date": "2026-06-22",
+    "close": 150.14538000000002,
+    "predictions": {
+      "5d": {
+        "xgb": 0.0039334045723080635,
+        "lgb": 0.003118270056409181,
+        "xgb_weight": 0.25,
+        "target_mode": "cross_sectional_excess",
+        "raw_ensemble": 0.0033220536853839017,
+        "sentiment_adjustment": 0.0005758443410304173,
+        "ensemble": 0.003897898026414319
+      },
+      "10d": {
+        "xgb": 0.01616404578089714,
+        "lgb": 0.016530543914864512,
+        "xgb_weight": 0.75,
+        "target_mode": "cross_sectional_excess",
+        "raw_ensemble": 0.016255670314388983,
+        "sentiment_adjustment": 0.0004146079255419004,
+        "ensemble": 0.016670278239930884
+      },
+      "20d": {
+        "xgb": 0.04685777798295021,
+        "lgb": 0.054147457432825924,
+        "xgb_weight": 0.5,
+        "target_mode": "cross_sectional_excess",
+        "raw_ensemble": 0.05050261770788807,
+        "sentiment_adjustment": 0.0002303377364121669,
+        "ensemble": 0.05073295544430023
+      }
+    },
+    "sentiment": {
+      "score": 0.5523444224835865,
+      "confidence": 0.04170183078457928,
+      "freshness": 0.20850915392289637,
+      "sector": null,
+      "components": {
+        "stock": {
+          "score": 0.0,
+          "confidence": 0.0
+        },
+        "sector": {
+          "score": 0.0,
+          "confidence": 0.0
+        },
+        "market": {
+          "score": 0.5523444224835865,
+          "confidence": 1.0
+        }
+      }
+    },
+    "composite_return": 0.025088815507093243,
+    "rsi_14": 73.927769448132,
+    "direction": {
+      "5d": {
+        "prob_beat_median": 0.5068232159241726,
+        "confidence": 0.01364643184834513
+      },
+      "10d": {
+        "prob_beat_median": 0.5213554604599022,
+        "confidence": 0.04271092091980444
+      },
+      "20d": {
+        "prob_beat_median": 0.5799018805493836,
+        "confidence": 0.15980376109876726
+      }
+    },
+    "prob_beat_median": 0.5379342971441361,
+    "conviction": 0.0758685942882722,
+    "direction_call": "UP",
+    "horizon_agreement": true
+  }
+}

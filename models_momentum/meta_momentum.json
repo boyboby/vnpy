@@ -1,0 +1,155 @@
+{
+  "trained_at": "2026-06-17T09:46:59",
+  "momentum_threshold": 0.2,
+  "task": "Predict absolute forward return (and P(>0)) for stocks already in a high-momentum regime. NOT cross-sectional ranking — answers 'does this stock keep going up?' rather than 'does it beat the market?'",
+  "features": [
+    "ret_1d",
+    "ret_5d",
+    "ret_10d",
+    "ret_20d",
+    "ma_ratio_5",
+    "ma_ratio_10",
+    "ma_ratio_20",
+    "ma_ratio_30",
+    "vol_5d",
+    "vol_10d",
+    "vol_20d",
+    "rsi_6",
+    "rsi_14",
+    "macd",
+    "macd_signal",
+    "macd_hist",
+    "bb_position",
+    "bb_width",
+    "vol_ma_5",
+    "vol_ma_20",
+    "mom_5",
+    "mom_10",
+    "mom_20",
+    "hl_ratio",
+    "hl_ma5",
+    "accel_5",
+    "turn_ratio",
+    "turn_ma20",
+    "gap",
+    "close_position",
+    "atr_14",
+    "volume_cv_20",
+    "return_skew_20",
+    "return_kurt_20",
+    "amount_ratio_20",
+    "mom_20_sharpe",
+    "dist_high_20",
+    "dist_low_20",
+    "ma10_slope",
+    "downside_vol_20",
+    "illiq_20",
+    "up_day_ratio_20",
+    "limit_up_count_20",
+    "consec_up_streak",
+    "mom_accel_10",
+    "turn_surge_60",
+    "range_expansion_20"
+  ],
+  "training_rows": 49644,
+  "training_stocks": 1882,
+  "models": {
+    "5d": {
+      "samples": 38384,
+      "positive_rate": 0.44505523134639435,
+      "mean_cv_rank_ic": 0.05091582838870623,
+      "cv_rank_ic_by_fold": [
+        0.07303117063933065,
+        0.02230057114459721,
+        0.05741574338219081
+      ],
+      "directional_accuracy": {
+        "overall": {
+          "accuracy": 0.5351354897972574,
+          "n": 30482
+        },
+        "top_50pct_conf": {
+          "accuracy": 0.5554753625090217,
+          "n": 15241
+        },
+        "top_30pct_conf": {
+          "accuracy": 0.5683980317113176,
+          "n": 9145
+        },
+        "top_19pct_conf": {
+          "accuracy": 0.5750369033951124,
+          "n": 6097
+        },
+        "top_9pct_conf": {
+          "accuracy": 0.591341423417514,
+          "n": 3049
+        }
+      }
+    },
+    "10d": {
+      "samples": 37525,
+      "positive_rate": 0.4488207861425716,
+      "mean_cv_rank_ic": 0.07540132077361784,
+      "cv_rank_ic_by_fold": [
+        0.10818634979433053,
+        0.11320103227288023,
+        0.00481658025364277
+      ],
+      "directional_accuracy": {
+        "overall": {
+          "accuracy": 0.5395905237409108,
+          "n": 29843
+        },
+        "top_50pct_conf": {
+          "accuracy": 0.5612518429164991,
+          "n": 14922
+        },
+        "top_30pct_conf": {
+          "accuracy": 0.5717636546409025,
+          "n": 8953
+        },
+        "top_19pct_conf": {
+          "accuracy": 0.5818395041045401,
+          "n": 5969
+        },
+        "top_9pct_conf": {
+          "accuracy": 0.5946398659966499,
+          "n": 2985
+        }
+      }
+    },
+    "20d": {
+      "samples": 34085,
+      "positive_rate": 0.4304532785682852,
+      "mean_cv_rank_ic": 0.061501273105413666,
+      "cv_rank_ic_by_fold": [
+        0.06784045046970322,
+        0.1199403628067694,
+        -0.0032769939602316236
+      ],
+      "directional_accuracy": {
+        "overall": {
+          "accuracy": 0.5584922661060219,
+          "n": 26636
+        },
+        "top_50pct_conf": {
+          "accuracy": 0.6010662261600841,
+          "n": 13318
+        },
+        "top_30pct_conf": {
+          "accuracy": 0.6260793392566637,
+          "n": 7991
+        },
+        "top_19pct_conf": {
+          "accuracy": 0.6313813813813813,
+          "n": 5328
+        },
+        "top_9pct_conf": {
+          "accuracy": 0.6403903903903904,
+          "n": 2664
+        }
+      }
+    }
+  },
+  "elapsed_seconds": 56.6
+}

@@ -1,0 +1,141 @@
+{
+  "generated_at": "2026-06-17T09:20:16",
+  "objective": "future 5/10/20 trading-day model-selected absolute/excess return scores",
+  "target_modes": {
+    "5d": "cross_sectional_excess",
+    "10d": "cross_sectional_excess",
+    "20d": "cross_sectional_excess"
+  },
+  "horizon_weights": {
+    "5": 0.28422814373527905,
+    "10": 0.36204724694993007,
+    "20": 0.3537246093147909
+  },
+  "sentiment_parameters": {
+    "source": "sentiment_scores.json",
+    "generated_at": "2026-06-15T19:46:32"
+  },
+  "holdings": [
+    {
+      "code": "300398",
+      "name": "飞凯材料",
+      "market": "创业板",
+      "date": "2026-06-17",
+      "close": 44.50066399999999,
+      "predictions": {
+        "5d": {
+          "xgb": 0.012896325439214706,
+          "lgb": 0.02007345976488482,
+          "xgb_weight": 0.25,
+          "target_mode": "cross_sectional_excess",
+          "raw_ensemble": 0.01827917618346729,
+          "sentiment_adjustment": 0.005286359473851877,
+          "ensemble": 0.02356553565731917
+        },
+        "10d": {
+          "xgb": -0.0012364082504063845,
+          "lgb": 0.02815599392147715,
+          "xgb_weight": 0.75,
+          "target_mode": "cross_sectional_excess",
+          "raw_ensemble": 0.006111692292564499,
+          "sentiment_adjustment": 0.003806178821173351,
+          "ensemble": 0.00991787111373785
+        },
+        "20d": {
+          "xgb": 0.006488280836492777,
+          "lgb": 0.0731998083648235,
+          "xgb_weight": 0.5,
+          "target_mode": "cross_sectional_excess",
+          "raw_ensemble": 0.039844044600658136,
+          "sentiment_adjustment": 0.0021145437895407505,
+          "ensemble": 0.041958588390198885
+        }
+      },
+      "sentiment": {
+        "score": 0.6783771458555328,
+        "confidence": 0.31170622454770375,
+        "freshness": 0.6965502224529693,
+        "sector": null,
+        "components": {
+          "stock": {
+            "score": 0.7802217708025598,
+            "confidence": 0.45
+          },
+          "sector": {
+            "score": 0.0,
+            "confidence": 0.0
+          },
+          "market": {
+            "score": 0.5523444224835865,
+            "confidence": 1.0
+          }
+        }
+      },
+      "composite_return": 0.025130511674063605,
+      "rsi_14": 58.38268942532526
+    },
+    {
+      "code": "688549",
+      "name": "中巨芯",
+      "market": "科创板",
+      "date": "2026-06-17",
+      "close": 30.000593000000006,
+      "predictions": {
+        "5d": {
+          "xgb": 0.011632934212684631,
+          "lgb": 0.011435186411127484,
+          "xgb_weight": 0.25,
+          "target_mode": "cross_sectional_excess",
+          "raw_ensemble": 0.01148462336151677,
+          "sentiment_adjustment": 0.005505112960705061,
+          "ensemble": 0.01698973632222183
+        },
+        "10d": {
+          "xgb": -0.000292535696644336,
+          "lgb": 0.017409022630751378,
+          "xgb_weight": 0.75,
+          "target_mode": "cross_sectional_excess",
+          "raw_ensemble": 0.0041328538852045925,
+          "sentiment_adjustment": 0.003963681331707643,
+          "ensemble": 0.008096535216912237
+        },
+        "20d": {
+          "xgb": -0.057870056480169296,
+          "lgb": 0.008524873248961312,
+          "xgb_weight": 0.5,
+          "target_mode": "cross_sectional_excess",
+          "raw_ensemble": -0.024672591615603992,
+          "sentiment_adjustment": 0.0022020451842820242,
+          "ensemble": -0.02247054643132197
+        }
+      },
+      "sentiment": {
+        "score": 0.7064488653535935,
+        "confidence": 0.3117062383814363,
+        "freshness": 0.6965502533663381,
+        "sector": null,
+        "components": {
+          "stock": {
+            "score": 0.8309777080768314,
+            "confidence": 0.45
+          },
+          "sector": {
+            "score": 0.0,
+            "confidence": 0.0
+          },
+          "market": {
+            "score": 0.5523444224835865,
+            "confidence": 1.0
+          }
+        }
+      },
+      "composite_return": -0.00018809575497604402,
+      "rsi_14": 76.15491125652987,
+      "regime_risk": [
+        "parabolic_momentum",
+        "high_volatility"
+      ],
+      "low_confidence": true
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+==> [1/5] 创建远程目录 /opt/stock-predict（归当前用户所有）
+==> [2/5] 传输代码与活跃模型（排除缓存/备份）
+==> [3/5] 安装系统依赖与 Python 虚拟环境
+==> [4/5] 安装 systemd 服务
+==> [5/5] 启动/重启服务（restart 确保加载新代码与配置）
+● stock-predict.service - Stock Prediction API
+     Loaded: loaded (/etc/systemd/system/stock-predict.service; enabled; preset: enabled)
+     Active: active (running) since Tue 2026-06-16 11:26:14 CST; 5s ago
+   Main PID: 494068 (uvicorn)
+      Tasks: 9 (limit: 4369)
+     Memory: 67.9M (peak: 68.4M)
+--- health ---
+{"status":"ok","time":"2026-06-16T11:26:19"}
+✅ 部署完成。接口（预测接口需带请求头 X-API-Key）：
+   curl http://111.231.20.251:8000/health
+   curl -H 'X-API-Key: ef0312d8240aeae3a6a8c34b04c835aa18b499f882a515b2' 'http://111.231.20.251:8000/predict/stock?q=300475'
+   curl -H 'X-API-Key: ef0312d8240aeae3a6a8c34b04c835aa18b499f882a515b2' 'http://111.231.20.251:8000/predict/concept?name=高带宽内存'
+   交互文档： http://111.231.20.251:8000/docs
+🔑 API Key: ef0312d8240aeae3a6a8c34b04c835aa18b499f882a515b2
+⚠️  记得在云控制台安全组放行 8000 端口。

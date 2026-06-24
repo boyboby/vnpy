@@ -1,0 +1,203 @@
+{
+  "generated_at": "2026-06-24T08:08:16",
+  "objective": "future 5/10/20 trading-day model-selected absolute/excess return scores",
+  "target_modes": {
+    "5d": "cross_sectional_excess",
+    "10d": "cross_sectional_excess",
+    "20d": "cross_sectional_excess"
+  },
+  "horizon_weights": {
+    "5": 0.28422814373527905,
+    "10": 0.36204724694993007,
+    "20": 0.3537246093147909
+  },
+  "sentiment_parameters": {
+    "source": "sentiment_scores.json",
+    "generated_at": "2026-06-15T19:46:32"
+  },
+  "holdings": [
+    {
+      "code": "688262",
+      "name": "国芯科技",
+      "market": "科创板",
+      "date": "2026-06-23",
+      "close": 38.98832000000001,
+      "predictions": {
+        "5d": {
+          "xgb": 0.00496002146974206,
+          "lgb": 0.0038501164787181955,
+          "xgb_weight": 0.25,
+          "target_mode": "cross_sectional_excess",
+          "raw_ensemble": 0.0041275927264741614,
+          "sentiment_adjustment": 0.0010348237329795178,
+          "ensemble": 0.0051624164594536795
+        },
+        "10d": {
+          "xgb": 0.019076252356171608,
+          "lgb": 0.015042730747743161,
+          "xgb_weight": 0.75,
+          "target_mode": "cross_sectional_excess",
+          "raw_ensemble": 0.018067871954064497,
+          "sentiment_adjustment": 0.0007450730877452529,
+          "ensemble": 0.01881294504180975
+        },
+        "20d": {
+          "xgb": 0.05746665596961975,
+          "lgb": 0.05947184931529046,
+          "xgb_weight": 0.5,
+          "target_mode": "cross_sectional_excess",
+          "raw_ensemble": 0.0584692526424551,
+          "sentiment_adjustment": 0.00041392949319180716,
+          "ensemble": 0.05888318213564691
+        }
+      },
+      "sentiment": {
+        "score": 0.6615563597138102,
+        "confidence": 0.06256904451358813,
+        "freshness": 0.13981909388511315,
+        "sector": null,
+        "components": {
+          "stock": {
+            "score": 0.7498084302028799,
+            "confidence": 0.45
+          },
+          "sector": {
+            "score": 0.0,
+            "confidence": 0.0
+          },
+          "market": {
+            "score": 0.5523444224835865,
+            "confidence": 1.0
+          }
+        }
+      },
+      "composite_return": 0.029106909603009906,
+      "rsi_14": 59.4964571538076
+    },
+    {
+      "code": "300302",
+      "name": "同有科技",
+      "market": "创业板",
+      "date": "2026-06-23",
+      "close": 55.768296,
+      "predictions": {
+        "5d": {
+          "xgb": -0.00028550089336931705,
+          "lgb": -0.002765761139701044,
+          "xgb_weight": 0.25,
+          "target_mode": "cross_sectional_excess",
+          "raw_ensemble": -0.002145696078118112,
+          "sentiment_adjustment": 0.000386141502838145,
+          "ensemble": -0.001759554575279967
+        },
+        "10d": {
+          "xgb": 0.0025440047029405832,
+          "lgb": 0.007642912443278069,
+          "xgb_weight": 0.75,
+          "target_mode": "cross_sectional_excess",
+          "raw_ensemble": 0.0038187316380249546,
+          "sentiment_adjustment": 0.0002780218820434643,
+          "ensemble": 0.004096753520068419
+        },
+        "20d": {
+          "xgb": 0.02328052558004856,
+          "lgb": 0.02580318206079313,
+          "xgb_weight": 0.5,
+          "target_mode": "cross_sectional_excess",
+          "raw_ensemble": 0.024541853820420845,
+          "sentiment_adjustment": 0.00015445660113525797,
+          "ensemble": 0.0246963104215561
+        }
+      },
+      "sentiment": {
+        "score": 0.5523444224835865,
+        "confidence": 0.027963820190444272,
+        "freshness": 0.13981910095222136,
+        "sector": null,
+        "components": {
+          "stock": {
+            "score": 0.0,
+            "confidence": 0.0
+          },
+          "sector": {
+            "score": 0.0,
+            "confidence": 0.0
+          },
+          "market": {
+            "score": 0.5523444224835865,
+            "confidence": 1.0
+          }
+        }
+      },
+      "composite_return": 0.009718796158022194,
+      "rsi_14": 63.604812314650545,
+      "regime_risk": [
+        "high_volatility"
+      ],
+      "low_confidence": true
+    },
+    {
+      "code": "300975",
+      "name": "商络电子",
+      "market": "创业板",
+      "date": "2026-06-23",
+      "close": 40.968512,
+      "predictions": {
+        "5d": {
+          "xgb": 0.004509235266596079,
+          "lgb": 0.004849354761860112,
+          "xgb_weight": 0.25,
+          "target_mode": "cross_sectional_excess",
+          "raw_ensemble": 0.004764324888044104,
+          "sentiment_adjustment": 0.0003861414709872454,
+          "ensemble": 0.005150466359031349
+        },
+        "10d": {
+          "xgb": 4.4222768337931484e-05,
+          "lgb": 0.0050110061560819106,
+          "xgb_weight": 0.75,
+          "target_mode": "cross_sectional_excess",
+          "raw_ensemble": 0.0012859186152739263,
+          "sentiment_adjustment": 0.00027802185911081665,
+          "ensemble": 0.0015639404743847429
+        },
+        "20d": {
+          "xgb": -0.015640202909708023,
+          "lgb": -0.014066500167240193,
+          "xgb_weight": 0.5,
+          "target_mode": "cross_sectional_excess",
+          "raw_ensemble": -0.014853351538474108,
+          "sentiment_adjustment": 0.00015445658839489815,
+          "ensemble": -0.01469889495007921
+        }
+      },
+      "sentiment": {
+        "score": 0.5523444224835865,
+        "confidence": 0.027963817883847282,
+        "freshness": 0.1398190894192364,
+        "sector": null,
+        "components": {
+          "stock": {
+            "score": 0.0,
+            "confidence": 0.0
+          },
+          "sector": {
+            "score": 0.0,
+            "confidence": 0.0
+          },
+          "market": {
+            "score": 0.5523444224835865,
+            "confidence": 1.0
+          }
+        }
+      },
+      "composite_return": -0.0031692330378328753,
+      "rsi_14": 45.9229013579989,
+      "regime_risk": [
+        "parabolic_momentum",
+        "high_volatility"
+      ],
+      "low_confidence": true
+    }
+  ]
+}

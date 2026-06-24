@@ -1,0 +1,145 @@
+{
+  "trained_at": "2026-06-16T11:24:12",
+  "task": "binary: beat cross-sectional median over horizon (market-neutral direction)",
+  "features": [
+    "ret_1d",
+    "ret_5d",
+    "ret_10d",
+    "ret_20d",
+    "ma_ratio_5",
+    "ma_ratio_10",
+    "ma_ratio_20",
+    "ma_ratio_30",
+    "vol_5d",
+    "vol_10d",
+    "vol_20d",
+    "rsi_6",
+    "rsi_14",
+    "macd",
+    "macd_signal",
+    "macd_hist",
+    "bb_position",
+    "bb_width",
+    "vol_ma_5",
+    "vol_ma_20",
+    "mom_5",
+    "mom_10",
+    "mom_20",
+    "hl_ratio",
+    "hl_ma5",
+    "accel_5",
+    "turn_ratio",
+    "turn_ma20",
+    "gap",
+    "close_position",
+    "atr_14",
+    "volume_cv_20",
+    "return_skew_20",
+    "return_kurt_20",
+    "amount_ratio_20",
+    "mom_20_sharpe",
+    "dist_high_20",
+    "dist_low_20",
+    "ma10_slope",
+    "downside_vol_20",
+    "illiq_20",
+    "up_day_ratio_20",
+    "limit_up_count_20",
+    "consec_up_streak",
+    "mom_accel_10",
+    "turn_surge_60",
+    "range_expansion_20"
+  ],
+  "models": {
+    "5d": {
+      "samples": 403639,
+      "overall_directional_accuracy": 0.5272506691115865,
+      "confident_subset_accuracy": {
+        "top_100pct_conf": {
+          "accuracy": 0.5272506691115865,
+          "n": 323937
+        },
+        "top_50pct_conf": {
+          "accuracy": 0.5454809199886421,
+          "n": 162002
+        },
+        "top_30pct_conf": {
+          "accuracy": 0.5561178830427403,
+          "n": 97215
+        },
+        "top_19pct_conf": {
+          "accuracy": 0.5646750443296584,
+          "n": 64855
+        },
+        "top_9pct_conf": {
+          "accuracy": 0.5783782118429971,
+          "n": 32458
+        },
+        "top_5pct_conf": {
+          "accuracy": 0.5891572930112484,
+          "n": 16269
+        }
+      }
+    },
+    "10d": {
+      "samples": 392564,
+      "overall_directional_accuracy": 0.528224564878566,
+      "confident_subset_accuracy": {
+        "top_100pct_conf": {
+          "accuracy": 0.528224564878566,
+          "n": 315027
+        },
+        "top_50pct_conf": {
+          "accuracy": 0.5486743638406317,
+          "n": 157547
+        },
+        "top_30pct_conf": {
+          "accuracy": 0.5643173716667196,
+          "n": 94539
+        },
+        "top_19pct_conf": {
+          "accuracy": 0.578493396121708,
+          "n": 63069
+        },
+        "top_9pct_conf": {
+          "accuracy": 0.5973194765691835,
+          "n": 31561
+        },
+        "top_5pct_conf": {
+          "accuracy": 0.6028566011502243,
+          "n": 15823
+        }
+      }
+    },
+    "20d": {
+      "samples": 370414,
+      "overall_directional_accuracy": 0.522194968489975,
+      "confident_subset_accuracy": {
+        "top_100pct_conf": {
+          "accuracy": 0.522194968489975,
+          "n": 297207
+        },
+        "top_50pct_conf": {
+          "accuracy": 0.5422772104037998,
+          "n": 148638
+        },
+        "top_30pct_conf": {
+          "accuracy": 0.5613956408646515,
+          "n": 89192
+        },
+        "top_19pct_conf": {
+          "accuracy": 0.5796329288379442,
+          "n": 59498
+        },
+        "top_9pct_conf": {
+          "accuracy": 0.610584995634361,
+          "n": 29778
+        },
+        "top_5pct_conf": {
+          "accuracy": 0.6392739937043734,
+          "n": 14931
+        }
+      }
+    }
+  }
+}

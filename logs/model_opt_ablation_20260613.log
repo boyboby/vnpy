@@ -1,0 +1,20 @@
+  scanned 250/2253 stocks, loaded 250
+  scanned 500/2253 stocks, loaded 500
+  scanned 750/2253 stocks, loaded 750
+  scanned 1000/2253 stocks, loaded 1000
+  scanned 1250/2253 stocks, loaded 1250
+  scanned 1500/2253 stocks, loaded 1492
+  scanned 1750/2253 stocks, loaded 1742
+  scanned 2000/2253 stocks, loaded 1977
+  scanned 2250/2253 stocks, loaded 2212
+Loaded 2215 stocks and 545,416 rows
+Building features...
+Added 7 cross-sectional rank features
+
+config                 5d RankIC  10d RankIC  20d RankIC      mean
+A_baseline                0.0751      0.0626      0.0258    0.0545
+B_rank_feats              0.0693      0.0515      0.0337    0.0515
+C_excess_target           0.0729      0.0653      0.0666    0.0683
+D_rank_and_excess         0.0714      0.0639      0.0655    0.0669
+
+Winner: C_excess_target  mean RankIC +0.0683 (baseline +0.0545, ++0.0138)

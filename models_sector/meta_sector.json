@@ -1,0 +1,127 @@
+{
+  "trained_at": "2026-06-23T09:26:57",
+  "universe_size": 316,
+  "rows": 77594,
+  "task": "ABSOLUTE forward return + P(>0) for semiconductors (sector timing)",
+  "target_mode": "absolute_return",
+  "base_features": [
+    "ret_1d",
+    "ret_5d",
+    "ret_10d",
+    "ret_20d",
+    "ma_ratio_5",
+    "ma_ratio_10",
+    "ma_ratio_20",
+    "ma_ratio_30",
+    "vol_5d",
+    "vol_10d",
+    "vol_20d",
+    "rsi_6",
+    "rsi_14",
+    "macd",
+    "macd_signal",
+    "macd_hist",
+    "bb_position",
+    "bb_width",
+    "vol_ma_5",
+    "vol_ma_20",
+    "mom_5",
+    "mom_10",
+    "mom_20",
+    "hl_ratio",
+    "hl_ma5",
+    "accel_5",
+    "turn_ratio",
+    "turn_ma20",
+    "gap",
+    "close_position",
+    "atr_14",
+    "volume_cv_20",
+    "return_skew_20",
+    "return_kurt_20",
+    "amount_ratio_20",
+    "mom_20_sharpe",
+    "dist_high_20",
+    "dist_low_20",
+    "ma10_slope",
+    "downside_vol_20",
+    "illiq_20",
+    "up_day_ratio_20",
+    "limit_up_count_20",
+    "consec_up_streak",
+    "mom_accel_10",
+    "turn_surge_60",
+    "range_expansion_20"
+  ],
+  "sector_features": [
+    "sec_mom_mean_5",
+    "sec_mom_mean_20",
+    "sec_breadth_up",
+    "sec_rel_20"
+  ],
+  "ablation": {
+    "5d": {
+      "base": {
+        "rank_ic": 0.007788885236849606,
+        "dir_overall": 0.5094999417181489,
+        "dir_top30pct": 0.5203719248401886,
+        "dir_top10pct": 0.5262653374233128
+      },
+      "+sector": {
+        "rank_ic": 0.019636582911237117,
+        "dir_overall": 0.5059058942378677,
+        "dir_top30pct": 0.5017111125460063,
+        "dir_top10pct": 0.5019171779141104
+      }
+    },
+    "10d": {
+      "base": {
+        "rank_ic": 0.013833077603262408,
+        "dir_overall": 0.5038744248122548,
+        "dir_top30pct": 0.5198331236341964,
+        "dir_top10pct": 0.5138588559072145
+      },
+      "+sector": {
+        "rank_ic": 0.028181125856218944,
+        "dir_overall": 0.5182566084340949,
+        "dir_top30pct": 0.5177140586716111,
+        "dir_top10pct": 0.5118930607430706
+      }
+    },
+    "20d": {
+      "base": {
+        "rank_ic": 0.01052672015167471,
+        "dir_overall": 0.5120344140174169,
+        "dir_top30pct": 0.5115094866071429,
+        "dir_top10pct": 0.49844688341271487
+      },
+      "+sector": {
+        "rank_ic": 0.04912258393466892,
+        "dir_overall": 0.5196306788374777,
+        "dir_top30pct": 0.5269252232142857,
+        "dir_top10pct": 0.5282667218885898
+      }
+    }
+  },
+  "models": {
+    "5d": {
+      "samples": 57370,
+      "cv_rank_ic": 0.019636582911237117,
+      "cv_dir_overall": 0.5059058942378677,
+      "cv_dir_top30pct": 0.5017111125460063
+    },
+    "10d": {
+      "samples": 55790,
+      "cv_rank_ic": 0.028181125856218944,
+      "cv_dir_overall": 0.5182566084340949,
+      "cv_dir_top30pct": 0.5177140586716111
+    },
+    "20d": {
+      "samples": 52630,
+      "cv_rank_ic": 0.04912258393466892,
+      "cv_dir_overall": 0.5196306788374777,
+      "cv_dir_top30pct": 0.5269252232142857
+    }
+  },
+  "elapsed_seconds": 72.4
+}

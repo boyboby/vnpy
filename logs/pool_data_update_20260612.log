@@ -1,0 +1,15 @@
+Updating 2253 stocks through 2026-06-12 ...
+Tencent close snapshots: 2253/2253
+  250/2253 done, 250 ok, 1s elapsed
+  500/2253 done, 500 ok, 2s elapsed
+  750/2253 done, 750 ok, 2s elapsed
+  1000/2253 done, 1000 ok, 3s elapsed
+  1250/2253 done, 1250 ok, 4s elapsed
+  1500/2253 done, 1500 ok, 4s elapsed
+  1750/2253 done, 1750 ok, 5s elapsed
+  2000/2253 done, 2000 ok, 6s elapsed
+  2250/2253 done, 2250 ok, 7s elapsed
+  2253/2253 done, 2253 ok, 7s elapsed
+Latest-date distribution: {'2026-06-12': 2253}
+Failed: 0
+Saved: output/pool_data_update_20260612.json

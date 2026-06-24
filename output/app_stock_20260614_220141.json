@@ -1,0 +1,81 @@
+{
+  "type": "stock",
+  "code": "920971",
+  "name": "天马新材",
+  "result": {
+    "code": "920971",
+    "name": "天马新材",
+    "market": "北交所",
+    "date": "2026-06-12",
+    "close": 33.86,
+    "predictions": {
+      "5d": {
+        "xgb": 0.022516343742609024,
+        "lgb": 0.02176263000928771,
+        "xgb_weight": 1.0,
+        "target_mode": "cross_sectional_excess",
+        "raw_ensemble": 0.022516343742609024,
+        "sentiment_adjustment": -0.002277276465797779,
+        "ensemble": 0.020239067276811244
+      },
+      "10d": {
+        "xgb": 0.06916247308254242,
+        "lgb": 0.046027766643758065,
+        "xgb_weight": 0.75,
+        "target_mode": "cross_sectional_excess",
+        "raw_ensemble": 0.06337879647284633,
+        "sentiment_adjustment": -0.0016396390553744008,
+        "ensemble": 0.061739157417471935
+      },
+      "20d": {
+        "xgb": 0.03270464017987251,
+        "lgb": 0.0273824749878135,
+        "xgb_weight": 1.0,
+        "target_mode": "cross_sectional_excess",
+        "raw_ensemble": 0.03270464017987251,
+        "sentiment_adjustment": -0.0009109105863191116,
+        "ensemble": 0.0317937295935534
+      }
+    },
+    "sentiment": {
+      "score": -0.32829111705950936,
+      "confidence": 0.27747037278318765,
+      "freshness": 0.6200455257724864,
+      "sector": null,
+      "components": {
+        "stock": {
+          "score": -0.6850340147394685,
+          "confidence": 0.45
+        },
+        "sector": {
+          "score": 0.0,
+          "confidence": 0.0
+        },
+        "market": {
+          "score": 0.11317821881944014,
+          "confidence": 1.0
+        }
+      }
+    },
+    "composite_return": 0.03717840493964771,
+    "rsi_14": 46.518668010466044,
+    "direction": {
+      "5d": {
+        "prob_beat_median": 0.601964752422222,
+        "confidence": 0.20392950484444405
+      },
+      "10d": {
+        "prob_beat_median": 0.5990791853872315,
+        "confidence": 0.19815837077446297
+      },
+      "20d": {
+        "prob_beat_median": 0.4839176899146815,
+        "confidence": 0.03216462017063704
+      }
+    },
+    "prob_beat_median": 0.5625114536989113,
+    "conviction": 0.12502290739782262,
+    "direction_call": "UP",
+    "horizon_agreement": false
+  }
+}

@@ -1,0 +1,1520 @@
+{
+  "type": "concept",
+  "concept": "高带宽内存",
+  "board": "BK1152",
+  "constituent_count": 28,
+  "predicted": 19,
+  "skipped": [
+    "002049",
+    "002371",
+    "002409",
+    "002436",
+    "002559",
+    "603005",
+    "603283",
+    "603690",
+    "605589"
+  ],
+  "results": [
+    {
+      "code": "300475",
+      "name": "香农芯创",
+      "market": "创业板",
+      "date": "2026-06-18",
+      "close": 254.87,
+      "predictions": {
+        "5d": {
+          "xgb": 0.01999833434820175,
+          "lgb": 0.018003185099634562,
+          "xgb_weight": 0.25,
+          "target_mode": "cross_sectional_excess",
+          "raw_ensemble": 0.01850197241177636,
+          "sentiment_adjustment": 0.0021915589697390145,
+          "ensemble": 0.020693531381515376
+        },
+        "10d": {
+          "xgb": 0.05516552925109863,
+          "lgb": 0.055293582488389864,
+          "xgb_weight": 0.75,
+          "target_mode": "cross_sectional_excess",
+          "raw_ensemble": 0.05519754256042144,
+          "sentiment_adjustment": 0.0015779224582120903,
+          "ensemble": 0.05677546501863353
+        },
+        "20d": {
+          "xgb": 0.08484450727701187,
+          "lgb": 0.09166927918605704,
+          "xgb_weight": 0.5,
+          "target_mode": "cross_sectional_excess",
+          "raw_ensemble": 0.08825689323153446,
+          "sentiment_adjustment": 0.0008766235878956059,
+          "ensemble": 0.08913351681943006
+        }
+      },
+      "sentiment": {
+        "score": 0.7434400473121952,
+        "confidence": 0.11791449640961868,
+        "freshness": 0.26349608136227637,
+        "sector": null,
+        "components": {
+          "stock": {
+            "score": 0.8978607542444041,
+            "confidence": 0.45
+          },
+          "sector": {
+            "score": 0.0,
+            "confidence": 0.0
+          },
+          "market": {
+            "score": 0.5523444224835865,
+            "confidence": 1.0
+          }
+        }
+      },
+      "composite_return": 0.05796580323000043,
+      "rsi_14": 74.52768302214419,
+      "direction": {
+        "5d": {
+          "prob_beat_median": 0.5456647373809955,
+          "confidence": 0.09132947476199105
+        },
+        "10d": {
+          "prob_beat_median": 0.6648055624850768,
+          "confidence": 0.32961112497015366
+        },
+        "20d": {
+          "prob_beat_median": 0.7028073699236537,
+          "confidence": 0.40561473984730734
+        }
+      },
+      "prob_beat_median": 0.6443845614121207,
+      "conviction": 0.2887691228242415,
+      "direction_call": "UP",
+      "horizon_agreement": true,
+      "regime_risk": [
+        "parabolic_momentum",
+        "high_volatility"
+      ],
+      "low_confidence": true
+    },
+    {
+      "code": "688361",
+      "name": "中科飞测",
+      "market": "科创板",
+      "date": "2026-06-18",
+      "close": 252.21,
+      "predictions": {
+        "5d": {
+          "xgb": 0.009939344599843025,
+          "lgb": 0.009428535507524519,
+          "xgb_weight": 0.25,
+          "target_mode": "cross_sectional_excess",
+          "raw_ensemble": 0.009556237780604146,
+          "sentiment_adjustment": 0.0019511862666649461,
+          "ensemble": 0.011507424047269092
+        },
+        "10d": {
+          "xgb": 0.03278578072786331,
+          "lgb": 0.03327117159030969,
+          "xgb_weight": 0.75,
+          "target_mode": "cross_sectional_excess",
+          "raw_ensemble": 0.0329071284434749,
+          "sentiment_adjustment": 0.001404854111998761,
+          "ensemble": 0.034311982555473665
+        },
+        "20d": {
+          "xgb": 0.10201557725667953,
+          "lgb": 0.12014359076266451,
+          "xgb_weight": 0.5,
+          "target_mode": "cross_sectional_excess",
+          "raw_ensemble": 0.11107958400967202,
+          "sentiment_adjustment": 0.0007804745066659785,
+          "ensemble": 0.111860058516338
+        }
+      },
+      "sentiment": {
+        "score": 0.6618988138129978,
+        "confidence": 0.11791447429402421,
+        "freshness": 0.26349603194195353,
+        "sector": null,
+        "components": {
+          "stock": {
+            "score": 0.7504276148872694,
+            "confidence": 0.45
+          },
+          "sector": {
+            "score": 0.0,
+            "confidence": 0.0
+          },
+          "market": {
+            "score": 0.5523444224835865,
+            "confidence": 1.0
+          }
+        }
+      },
+      "composite_return": 0.05526094809435458,
+      "rsi_14": 66.65049485645923,
+      "direction": {
+        "5d": {
+          "prob_beat_median": 0.5623267564704004,
+          "confidence": 0.12465351294080085
+        },
+        "10d": {
+          "prob_beat_median": 0.5729956280918134,
+          "confidence": 0.14599125618362674
+        },
+        "20d": {
+          "prob_beat_median": 0.6749537814171285,
+          "confidence": 0.34990756283425695
+        }
+      },
+      "prob_beat_median": 0.6060283424665638,
+      "conviction": 0.21205668493312757,
+      "direction_call": "UP",
+      "horizon_agreement": true
+    },
+    {
+      "code": "300398",
+      "name": "飞凯材料",
+      "market": "创业板",
+      "date": "2026-06-18",
+      "close": 46.1,
+      "predictions": {
+        "5d": {
+          "xgb": 0.015075844712555408,
+          "lgb": 0.016636415271628482,
+          "xgb_weight": 0.25,
+          "target_mode": "cross_sectional_excess",
+          "raw_ensemble": 0.016246272631860213,
+          "sentiment_adjustment": 0.001999761856357618,
+          "ensemble": 0.018246034488217832
+        },
+        "10d": {
+          "xgb": 0.02547396719455719,
+          "lgb": 0.026334732664385973,
+          "xgb_weight": 0.75,
+          "target_mode": "cross_sectional_excess",
+          "raw_ensemble": 0.025689158562014387,
+          "sentiment_adjustment": 0.0014398285365774847,
+          "ensemble": 0.02712898709859187
+        },
+        "20d": {
+          "xgb": 0.09210341423749924,
+          "lgb": 0.10960032069427247,
+          "xgb_weight": 0.5,
+          "target_mode": "cross_sectional_excess",
+          "raw_ensemble": 0.10085186746588586,
+          "sentiment_adjustment": 0.0007999047425430472,
+          "ensemble": 0.1016517722084289
+        }
+      },
+      "sentiment": {
+        "score": 0.6783771458555328,
+        "confidence": 0.11791445915151672,
+        "freshness": 0.26349599810394797,
+        "sector": null,
+        "components": {
+          "stock": {
+            "score": 0.7802217708025598,
+            "confidence": 0.45
+          },
+          "sector": {
+            "score": 0.0,
+            "confidence": 0.0
+          },
+          "market": {
+            "score": 0.5523444224835865,
+            "confidence": 1.0
+          }
+        }
+      },
+      "composite_return": 0.05096474501528402,
+      "rsi_14": 68.36308393104034,
+      "direction": {
+        "5d": {
+          "prob_beat_median": 0.5369498446808607,
+          "confidence": 0.07389968936172142
+        },
+        "10d": {
+          "prob_beat_median": 0.530009415328491,
+          "confidence": 0.06001883065698199
+        },
+        "20d": {
+          "prob_beat_median": 0.5968927804308508,
+          "confidence": 0.19378556086170162
+        }
+      },
+      "prob_beat_median": 0.5556403728705317,
+      "conviction": 0.11128074574106339,
+      "direction_call": "UP",
+      "horizon_agreement": true
+    },
+    {
+      "code": "688012",
+      "name": "中微公司",
+      "market": "科创板",
+      "date": "2026-06-18",
+      "close": 360.0,
+      "predictions": {
+        "5d": {
+          "xgb": 0.01466628909111023,
+          "lgb": 0.013737698794761652,
+          "xgb_weight": 0.25,
+          "target_mode": "cross_sectional_excess",
+          "raw_ensemble": 0.013969846368848796,
+          "sentiment_adjustment": 0.002033152781845205,
+          "ensemble": 0.016002999150694003
+        },
+        "10d": {
+          "xgb": 0.031372833997011185,
+          "lgb": 0.03289640028842203,
+          "xgb_weight": 0.75,
+          "target_mode": "cross_sectional_excess",
+          "raw_ensemble": 0.031753725569863896,
+          "sentiment_adjustment": 0.0014638700029285475,
+          "ensemble": 0.03321759557279244
+        },
+        "20d": {
+          "xgb": 0.0738593190908432,
+          "lgb": 0.07879901079697414,
+          "xgb_weight": 0.5,
+          "target_mode": "cross_sectional_excess",
+          "raw_ensemble": 0.07632916494390868,
+          "sentiment_adjustment": 0.000813261112738082,
+          "ensemble": 0.07714242605664676
+        }
+      },
+      "sentiment": {
+        "score": 0.6897041408693169,
+        "confidence": 0.11791448891593306,
+        "freshness": 0.2634960646166102,
+        "sector": null,
+        "components": {
+          "stock": {
+            "score": 0.8007018931002099,
+            "confidence": 0.45
+          },
+          "sector": {
+            "score": 0.0,
+            "confidence": 0.0
+          },
+          "market": {
+            "score": 0.5523444224835865,
+            "confidence": 1.0
+          }
+        }
+      },
+      "composite_return": 0.04386201628870721,
+      "rsi_14": 69.2965073068057,
+      "direction": {
+        "5d": {
+          "prob_beat_median": 0.5698688365639922,
+          "confidence": 0.13973767312798446
+        },
+        "10d": {
+          "prob_beat_median": 0.5673593937143033,
+          "confidence": 0.13471878742860666
+        },
+        "20d": {
+          "prob_beat_median": 0.6254576689706842,
+          "confidence": 0.25091533794136844
+        }
+      },
+      "prob_beat_median": 0.5886234377142067,
+      "conviction": 0.17724687542841333,
+      "direction_call": "UP",
+      "horizon_agreement": true
+    },
+    {
+      "code": "688120",
+      "name": "华海清科",
+      "market": "科创板",
+      "date": "2026-06-18",
+      "close": 226.86,
+      "predictions": {
+        "5d": {
+          "xgb": 0.014759897254407406,
+          "lgb": 0.014874325920054892,
+          "xgb_weight": 0.25,
+          "target_mode": "cross_sectional_excess",
+          "raw_ensemble": 0.01484571875364302,
+          "sentiment_adjustment": 0.0021879217194973113,
+          "ensemble": 0.01703364047314033
+        },
+        "10d": {
+          "xgb": 0.031781766563653946,
+          "lgb": 0.030230260361129448,
+          "xgb_weight": 0.75,
+          "target_mode": "cross_sectional_excess",
+          "raw_ensemble": 0.03139389001302282,
+          "sentiment_adjustment": 0.0015753036380380637,
+          "ensemble": 0.03296919365106089
+        },
+        "20d": {
+          "xgb": 0.04933997243642807,
+          "lgb": 0.05674278114238806,
+          "xgb_weight": 0.5,
+          "target_mode": "cross_sectional_excess",
+          "raw_ensemble": 0.05304137678940807,
+          "sentiment_adjustment": 0.0008751686877989243,
+          "ensemble": 0.05391654547720699
+        }
+      },
+      "sentiment": {
+        "score": 0.7422062802670429,
+        "confidence": 0.1179144816026135,
+        "freshness": 0.26349604827399664,
+        "sector": null,
+        "components": {
+          "stock": {
+            "score": 0.8956300037284218,
+            "confidence": 0.45
+          },
+          "sector": {
+            "score": 0.0,
+            "confidence": 0.0
+          },
+          "market": {
+            "score": 0.5523444224835865,
+            "confidence": 1.0
+          }
+        }
+      },
+      "composite_return": 0.0358494547927887,
+      "rsi_14": 72.26204918825225,
+      "direction": {
+        "5d": {
+          "prob_beat_median": 0.5714020825961375,
+          "confidence": 0.1428041651922749
+        },
+        "10d": {
+          "prob_beat_median": 0.5581696221046129,
+          "confidence": 0.1163392442092257
+        },
+        "20d": {
+          "prob_beat_median": 0.5527921852629263,
+          "confidence": 0.10558437052585257
+        }
+      },
+      "prob_beat_median": 0.5600285280412287,
+      "conviction": 0.12005705608245743,
+      "direction_call": "UP",
+      "horizon_agreement": true
+    },
+    {
+      "code": "688035",
+      "name": "德邦科技",
+      "market": "科创板",
+      "date": "2026-06-18",
+      "close": 103.36,
+      "predictions": {
+        "5d": {
+          "xgb": 0.008950881659984589,
+          "lgb": 0.005571449067898208,
+          "xgb_weight": 0.25,
+          "target_mode": "cross_sectional_excess",
+          "raw_ensemble": 0.006416307215919803,
+          "sentiment_adjustment": 0.002070695869760427,
+          "ensemble": 0.00848700308568023
+        },
+        "10d": {
+          "xgb": 0.020279880613088608,
+          "lgb": 0.020496444956751448,
+          "xgb_weight": 0.75,
+          "target_mode": "cross_sectional_excess",
+          "raw_ensemble": 0.020334021699004317,
+          "sentiment_adjustment": 0.0014909010262275071,
+          "ensemble": 0.021824922725231823
+        },
+        "20d": {
+          "xgb": 0.056667353957891464,
+          "lgb": 0.06507901163178982,
+          "xgb_weight": 0.5,
+          "target_mode": "cross_sectional_excess",
+          "raw_ensemble": 0.06087318279484064,
+          "sentiment_adjustment": 0.0008282783479041708,
+          "ensemble": 0.061701461142744815
+        }
+      },
+      "sentiment": {
+        "score": 0.7024397069658408,
+        "confidence": 0.11791451133676437,
+        "freshness": 0.2634961147190265,
+        "sector": null,
+        "components": {
+          "stock": {
+            "score": 0.8237288257393796,
+            "confidence": 0.45
+          },
+          "sector": {
+            "score": 0.0,
+            "confidence": 0.0
+          },
+          "market": {
+            "score": 0.5523444224835865,
+            "confidence": 1.0
+          }
+        }
+      },
+      "composite_return": 0.03213922355735278,
+      "rsi_14": 79.27164937304723,
+      "direction": {
+        "5d": {
+          "prob_beat_median": 0.5136900019061303,
+          "confidence": 0.02738000381226069
+        },
+        "10d": {
+          "prob_beat_median": 0.5305639924536908,
+          "confidence": 0.06112798490738158
+        },
+        "20d": {
+          "prob_beat_median": 0.584916106585472,
+          "confidence": 0.169832213170944
+        }
+      },
+      "prob_beat_median": 0.5449936097796483,
+      "conviction": 0.08998721955929656,
+      "direction_call": "UP",
+      "horizon_agreement": true,
+      "regime_risk": [
+        "rsi_extreme"
+      ],
+      "low_confidence": true
+    },
+    {
+      "code": "688300",
+      "name": "联瑞新材",
+      "market": "科创板",
+      "date": "2026-06-18",
+      "close": 270.47,
+      "predictions": {
+        "5d": {
+          "xgb": 0.01685897819697857,
+          "lgb": 0.020508773622430403,
+          "xgb_weight": 0.25,
+          "target_mode": "cross_sectional_excess",
+          "raw_ensemble": 0.019596324766067444,
+          "sentiment_adjustment": 0.0020406504213130953,
+          "ensemble": 0.021636975187380537
+        },
+        "10d": {
+          "xgb": 0.002706822007894516,
+          "lgb": 0.007745586911686932,
+          "xgb_weight": 0.75,
+          "target_mode": "cross_sectional_excess",
+          "raw_ensemble": 0.00396651323384262,
+          "sentiment_adjustment": 0.0014692683033454283,
+          "ensemble": 0.005435781537188048
+        },
+        "20d": {
+          "xgb": 0.06752035021781921,
+          "lgb": 0.06398551913121353,
+          "xgb_weight": 0.5,
+          "target_mode": "cross_sectional_excess",
+          "raw_ensemble": 0.06575293467451637,
+          "sentiment_adjustment": 0.0008162601685252381,
+          "ensemble": 0.06656919484304161
+        }
+      },
+      "sentiment": {
+        "score": 0.692247345720037,
+        "confidence": 0.11791452485472659,
+        "freshness": 0.2634961449267633,
+        "sector": null,
+        "components": {
+          "stock": {
+            "score": 0.8053002129818152,
+            "confidence": 0.45
+          },
+          "sector": {
+            "score": 0.0,
+            "confidence": 0.0
+          },
+          "market": {
+            "score": 0.5523444224835865,
+            "confidence": 1.0
+          }
+        }
+      },
+      "composite_return": 0.03166500947237074,
+      "rsi_14": 81.29317658396673,
+      "direction": {
+        "5d": {
+          "prob_beat_median": 0.5550615840440548,
+          "confidence": 0.11012316808810962
+        },
+        "10d": {
+          "prob_beat_median": 0.4606686263068951,
+          "confidence": 0.07866274738620982
+        },
+        "20d": {
+          "prob_beat_median": 0.5382671599070508,
+          "confidence": 0.07653431981410153
+        }
+      },
+      "prob_beat_median": 0.5149462724473264,
+      "conviction": 0.02989254489465276,
+      "direction_call": "UP",
+      "horizon_agreement": false,
+      "regime_risk": [
+        "rsi_extreme",
+        "parabolic_momentum",
+        "high_volatility"
+      ],
+      "low_confidence": true
+    },
+    {
+      "code": "688262",
+      "name": "国芯科技",
+      "market": "科创板",
+      "date": "2026-06-18",
+      "close": 39.63,
+      "predictions": {
+        "5d": {
+          "xgb": 0.0024544126354157925,
+          "lgb": 0.00247621758067113,
+          "xgb_weight": 0.25,
+          "target_mode": "cross_sectional_excess",
+          "raw_ensemble": 0.0024707663443572954,
+          "sentiment_adjustment": 0.0019501770618955132,
+          "ensemble": 0.004420943406252808
+        },
+        "10d": {
+          "xgb": 0.018509207293391228,
+          "lgb": 0.01247101858428344,
+          "xgb_weight": 0.75,
+          "target_mode": "cross_sectional_excess",
+          "raw_ensemble": 0.01699966011611428,
+          "sentiment_adjustment": 0.0014041274845647696,
+          "ensemble": 0.01840378760067905
+        },
+        "20d": {
+          "xgb": 0.06080295890569687,
+          "lgb": 0.06027587132503135,
+          "xgb_weight": 0.5,
+          "target_mode": "cross_sectional_excess",
+          "raw_ensemble": 0.060539415115364106,
+          "sentiment_adjustment": 0.0007800708247582053,
+          "ensemble": 0.06131948594012231
+        }
+      },
+      "sentiment": {
+        "score": 0.6615563597138102,
+        "confidence": 0.11791449259072417,
+        "freshness": 0.2634960728284339,
+        "sector": null,
+        "components": {
+          "stock": {
+            "score": 0.7498084302028799,
+            "confidence": 0.45
+          },
+          "sector": {
+            "score": 0.0,
+            "confidence": 0.0
+          },
+          "market": {
+            "score": 0.5523444224835865,
+            "confidence": 1.0
+          }
+        }
+      },
+      "composite_return": 0.029609808379748644,
+      "rsi_14": 58.42618383831501,
+      "direction": {
+        "5d": {
+          "prob_beat_median": 0.523094565824805,
+          "confidence": 0.046189131649609916
+        },
+        "10d": {
+          "prob_beat_median": 0.5712674649699858,
+          "confidence": 0.14253492993997163
+        },
+        "20d": {
+          "prob_beat_median": 0.6373538243059985,
+          "confidence": 0.27470764861199704
+        }
+      },
+      "prob_beat_median": 0.5809517429047723,
+      "conviction": 0.1619034858095445,
+      "direction_call": "UP",
+      "horizon_agreement": true
+    },
+    {
+      "code": "688627",
+      "name": "精智达",
+      "market": "科创板",
+      "date": "2026-06-18",
+      "close": 566.0,
+      "predictions": {
+        "5d": {
+          "xgb": 0.004036362282931805,
+          "lgb": 0.0041460285326734595,
+          "xgb_weight": 0.25,
+          "target_mode": "cross_sectional_excess",
+          "raw_ensemble": 0.004118611970238046,
+          "sentiment_adjustment": 0.0021501592523189396,
+          "ensemble": 0.006268771222556985
+        },
+        "10d": {
+          "xgb": 0.025840260088443756,
+          "lgb": 0.03132817996652818,
+          "xgb_weight": 0.75,
+          "target_mode": "cross_sectional_excess",
+          "raw_ensemble": 0.02721224005796486,
+          "sentiment_adjustment": 0.0015481146616696364,
+          "ensemble": 0.028760354719634496
+        },
+        "20d": {
+          "xgb": 0.03307187557220459,
+          "lgb": 0.043799515879866774,
+          "xgb_weight": 0.5,
+          "target_mode": "cross_sectional_excess",
+          "raw_ensemble": 0.03843569572603568,
+          "sentiment_adjustment": 0.0008600637009275757,
+          "ensemble": 0.039295759426963256
+        }
+      },
+      "sentiment": {
+        "score": 0.7293960458348973,
+        "confidence": 0.11791450006328329,
+        "freshness": 0.26349608952689,
+        "sector": null,
+        "components": {
+          "stock": {
+            "score": 0.8724680647046432,
+            "confidence": 0.45
+          },
+          "sector": {
+            "score": 0.0,
+            "confidence": 0.0
+          },
+          "market": {
+            "score": 0.5523444224835865,
+            "confidence": 1.0
+          }
+        }
+      },
+      "composite_return": 0.02609424560666619,
+      "rsi_14": 86.35136121406872,
+      "direction": {
+        "5d": {
+          "prob_beat_median": 0.5031629717569759,
+          "confidence": 0.006325943513951771
+        },
+        "10d": {
+          "prob_beat_median": 0.5777183306592804,
+          "confidence": 0.1554366613185607
+        },
+        "20d": {
+          "prob_beat_median": 0.5349072563199969,
+          "confidence": 0.06981451263999383
+        }
+      },
+      "prob_beat_median": 0.5413842688479513,
+      "conviction": 0.08276853769590264,
+      "direction_call": "UP",
+      "horizon_agreement": true,
+      "regime_risk": [
+        "rsi_extreme"
+      ],
+      "low_confidence": true
+    },
+    {
+      "code": "688082",
+      "name": "盛美上海",
+      "market": "科创板",
+      "date": "2026-06-18",
+      "close": 378.75,
+      "predictions": {
+        "5d": {
+          "xgb": 0.019774870947003365,
+          "lgb": 0.02003169050190055,
+          "xgb_weight": 0.25,
+          "target_mode": "cross_sectional_excess",
+          "raw_ensemble": 0.019967485613176253,
+          "sentiment_adjustment": 0.0018944288233725649,
+          "ensemble": 0.021861914436548818
+        },
+        "10d": {
+          "xgb": 0.03519130125641823,
+          "lgb": 0.03238446551632866,
+          "xgb_weight": 0.75,
+          "target_mode": "cross_sectional_excess",
+          "raw_ensemble": 0.03448959232139584,
+          "sentiment_adjustment": 0.0013639887528282464,
+          "ensemble": 0.03585358107422409
+        },
+        "20d": {
+          "xgb": 0.006175018381327391,
+          "lgb": 0.026036389924749635,
+          "xgb_weight": 0.5,
+          "target_mode": "cross_sectional_excess",
+          "raw_ensemble": 0.01610570415303851,
+          "sentiment_adjustment": 0.000757771529349026,
+          "ensemble": 0.016863475682387538
+        }
+      },
+      "sentiment": {
+        "score": 0.6426448873353571,
+        "confidence": 0.11791450368352363,
+        "freshness": 0.2634960976168126,
+        "sector": null,
+        "components": {
+          "stock": {
+            "score": 0.7156149599428485,
+            "confidence": 0.45
+          },
+          "sector": {
+            "score": 0.0,
+            "confidence": 0.0
+          },
+          "market": {
+            "score": 0.5523444224835865,
+            "confidence": 1.0
+          }
+        }
+      },
+      "composite_return": 0.025159488027460725,
+      "rsi_14": 79.32155587719437,
+      "direction": {
+        "5d": {
+          "prob_beat_median": 0.49419849191358384,
+          "confidence": 0.011603016172832326
+        },
+        "10d": {
+          "prob_beat_median": 0.5558080193863688,
+          "confidence": 0.11161603877273762
+        },
+        "20d": {
+          "prob_beat_median": 0.42610965787616867,
+          "confidence": 0.14778068424766266
+        }
+      },
+      "prob_beat_median": 0.4924193555024074,
+      "conviction": 0.015161288995185207,
+      "direction_call": "DOWN",
+      "horizon_agreement": false,
+      "regime_risk": [
+        "rsi_extreme",
+        "parabolic_momentum",
+        "high_volatility"
+      ],
+      "low_confidence": true
+    },
+    {
+      "code": "688072",
+      "name": "拓荆科技",
+      "market": "科创板",
+      "date": "2026-06-18",
+      "close": 734.0,
+      "predictions": {
+        "5d": {
+          "xgb": 0.00966302677989006,
+          "lgb": 0.013456138890906171,
+          "xgb_weight": 0.25,
+          "target_mode": "cross_sectional_excess",
+          "raw_ensemble": 0.012507860863152143,
+          "sentiment_adjustment": 0.0019296669182382578,
+          "ensemble": 0.0144375277813904
+        },
+        "10d": {
+          "xgb": 0.014264737255871296,
+          "lgb": 0.018606994524342634,
+          "xgb_weight": 0.75,
+          "target_mode": "cross_sectional_excess",
+          "raw_ensemble": 0.01535030157298913,
+          "sentiment_adjustment": 0.0013893601811315456,
+          "ensemble": 0.016739661754120675
+        },
+        "20d": {
+          "xgb": 0.03350529819726944,
+          "lgb": 0.029155016772632568,
+          "xgb_weight": 0.5,
+          "target_mode": "cross_sectional_excess",
+          "raw_ensemble": 0.03133015748495101,
+          "sentiment_adjustment": 0.0007718667672953031,
+          "ensemble": 0.03210202425224631
+        }
+      },
+      "sentiment": {
+        "score": 0.6545988484704947,
+        "confidence": 0.11791447068671312,
+        "freshness": 0.2634960238809232,
+        "sector": null,
+        "components": {
+          "stock": {
+            "score": 0.7372286876518345,
+            "confidence": 0.45
+          },
+          "sector": {
+            "score": 0.0,
+            "confidence": 0.0
+          },
+          "market": {
+            "score": 0.5523444224835865,
+            "confidence": 1.0
+          }
+        }
+      },
+      "composite_return": 0.021519376161223312,
+      "rsi_14": 64.5799056704771,
+      "direction": {
+        "5d": {
+          "prob_beat_median": 0.5083222375772682,
+          "confidence": 0.016644475154536487
+        },
+        "10d": {
+          "prob_beat_median": 0.5139124020024997,
+          "confidence": 0.027824804004999315
+        },
+        "20d": {
+          "prob_beat_median": 0.5134470115448184,
+          "confidence": 0.026894023089636843
+        }
+      },
+      "prob_beat_median": 0.512158899886919,
+      "conviction": 0.024317799773837967,
+      "direction_call": "UP",
+      "horizon_agreement": true,
+      "regime_risk": [
+        "high_volatility"
+      ],
+      "low_confidence": true
+    },
+    {
+      "code": "300567",
+      "name": "精测电子",
+      "market": "创业板",
+      "date": "2026-06-18",
+      "close": 213.86,
+      "predictions": {
+        "5d": {
+          "xgb": 0.007360469549894333,
+          "lgb": 0.008023085431046502,
+          "xgb_weight": 0.25,
+          "target_mode": "cross_sectional_excess",
+          "raw_ensemble": 0.007857431460758459,
+          "sentiment_adjustment": 0.0020279660129906498,
+          "ensemble": 0.009885397473749108
+        },
+        "10d": {
+          "xgb": 0.01239052228629589,
+          "lgb": 0.014705382562588194,
+          "xgb_weight": 0.75,
+          "target_mode": "cross_sectional_excess",
+          "raw_ensemble": 0.012969237355368967,
+          "sentiment_adjustment": 0.0014601355293532676,
+          "ensemble": 0.014429372884722234
+        },
+        "20d": {
+          "xgb": 0.03179245442152023,
+          "lgb": 0.033519960812903905,
+          "xgb_weight": 0.5,
+          "target_mode": "cross_sectional_excess",
+          "raw_ensemble": 0.032656207617212066,
+          "sentiment_adjustment": 0.00081118640519626,
+          "ensemble": 0.03346739402240832
+        }
+      },
+      "sentiment": {
+        "score": 0.687944770097445,
+        "confidence": 0.11791446645947437,
+        "freshness": 0.2634960144345796,
+        "sector": null,
+        "components": {
+          "stock": {
+            "score": 0.7975208085732903,
+            "confidence": 0.45
+          },
+          "sector": {
+            "score": 0.0,
+            "confidence": 0.0
+          },
+          "market": {
+            "score": 0.5523444224835865,
+            "confidence": 1.0
+          }
+        }
+      },
+      "composite_return": 0.019872063777537332,
+      "rsi_14": 59.558537533222676,
+      "direction": {
+        "5d": {
+          "prob_beat_median": 0.49344037062781276,
+          "confidence": 0.013119258744374473
+        },
+        "10d": {
+          "prob_beat_median": 0.49517119875288007,
+          "confidence": 0.009657602494239859
+        },
+        "20d": {
+          "prob_beat_median": 0.5154990234576714,
+          "confidence": 0.030998046915342803
+        }
+      },
+      "prob_beat_median": 0.5018697005396893,
+      "conviction": 0.003739401079378535,
+      "direction_call": "UP",
+      "horizon_agreement": false
+    },
+    {
+      "code": "688535",
+      "name": "华海诚科",
+      "market": "科创板",
+      "date": "2026-06-18",
+      "close": 152.9,
+      "predictions": {
+        "5d": {
+          "xgb": 0.009149099700152874,
+          "lgb": 0.006507385112327962,
+          "xgb_weight": 0.25,
+          "target_mode": "cross_sectional_excess",
+          "raw_ensemble": 0.00716781375928419,
+          "sentiment_adjustment": 0.0019893231765758116,
+          "ensemble": 0.00915713693586
+        },
+        "10d": {
+          "xgb": 0.012572328560054302,
+          "lgb": 0.00937596718993574,
+          "xgb_weight": 0.75,
+          "target_mode": "cross_sectional_excess",
+          "raw_ensemble": 0.011773238217524662,
+          "sentiment_adjustment": 0.0014323126871345843,
+          "ensemble": 0.013205550904659247
+        },
+        "20d": {
+          "xgb": 0.0059607187286019325,
+          "lgb": 0.013411863589774234,
+          "xgb_weight": 0.5,
+          "target_mode": "cross_sectional_excess",
+          "raw_ensemble": 0.009686291159188083,
+          "sentiment_adjustment": 0.0007957292706303247,
+          "ensemble": 0.010482020429818406
+        }
+      },
+      "sentiment": {
+        "score": 0.6748357015215044,
+        "confidence": 0.11791451887270488,
+        "freshness": 0.26349613155911705,
+        "sector": null,
+        "components": {
+          "stock": {
+            "score": 0.7738185532693168,
+            "confidence": 0.45
+          },
+          "sector": {
+            "score": 0.0,
+            "confidence": 0.0
+          },
+          "market": {
+            "score": 0.5523444224835865,
+            "confidence": 1.0
+          }
+        }
+      },
+      "composite_return": 0.01109149796406546,
+      "rsi_14": 67.45277985172945,
+      "direction": {
+        "5d": {
+          "prob_beat_median": 0.4613731374165905,
+          "confidence": 0.07725372516681905
+        },
+        "10d": {
+          "prob_beat_median": 0.47487917147121533,
+          "confidence": 0.05024165705756933
+        },
+        "20d": {
+          "prob_beat_median": 0.4411827896715636,
+          "confidence": 0.1176344206568728
+        }
+      },
+      "prob_beat_median": 0.45912113699524,
+      "conviction": 0.08175772600952003,
+      "direction_call": "DOWN",
+      "horizon_agreement": true,
+      "regime_risk": [
+        "high_volatility"
+      ],
+      "low_confidence": true
+    },
+    {
+      "code": "688167",
+      "name": "炬光科技",
+      "market": "科创板",
+      "date": "2026-06-18",
+      "close": 393.0,
+      "predictions": {
+        "5d": {
+          "xgb": -0.0005664910422638059,
+          "lgb": 0.0023243270751872177,
+          "xgb_weight": 0.25,
+          "target_mode": "cross_sectional_excess",
+          "raw_ensemble": 0.0016016225458244618,
+          "sentiment_adjustment": 0.0022825291482627716,
+          "ensemble": 0.0038841516940872336
+        },
+        "10d": {
+          "xgb": -0.0031636510975658894,
+          "lgb": 0.00015964106293404862,
+          "xgb_weight": 0.75,
+          "target_mode": "cross_sectional_excess",
+          "raw_ensemble": -0.002332828057440905,
+          "sentiment_adjustment": 0.0016434209867491954,
+          "ensemble": -0.0006894070706917094
+        },
+        "20d": {
+          "xgb": 0.008300033397972584,
+          "lgb": 0.014956051312052101,
+          "xgb_weight": 0.5,
+          "target_mode": "cross_sectional_excess",
+          "raw_ensemble": 0.011628042355012342,
+          "sentiment_adjustment": 0.0009130116593051086,
+          "ensemble": 0.012541054014317451
+        }
+      },
+      "sentiment": {
+        "score": 0.7742999774800228,
+        "confidence": 0.11791446285153284,
+        "freshness": 0.26349600637214043,
+        "sector": null,
+        "components": {
+          "stock": {
+            "score": 0.9536580017195672,
+            "confidence": 0.45
+          },
+          "sector": {
+            "score": 0.0,
+            "confidence": 0.0
+          },
+          "market": {
+            "score": 0.5523444224835865,
+            "confidence": 1.0
+          }
+        }
+      },
+      "composite_return": 0.005290466725635035,
+      "rsi_14": 63.76322599636626,
+      "direction": {
+        "5d": {
+          "prob_beat_median": 0.46525342412157333,
+          "confidence": 0.06949315175685333
+        },
+        "10d": {
+          "prob_beat_median": 0.4585812222246475,
+          "confidence": 0.08283755555070504
+        },
+        "20d": {
+          "prob_beat_median": 0.4894588132316839,
+          "confidence": 0.021082373536632226
+        }
+      },
+      "prob_beat_median": 0.4713998135999836,
+      "conviction": 0.05720037280003276,
+      "direction_call": "DOWN",
+      "horizon_agreement": true,
+      "regime_risk": [
+        "high_volatility"
+      ],
+      "low_confidence": true
+    },
+    {
+      "code": "688733",
+      "name": "壹石通",
+      "market": "科创板",
+      "date": "2026-06-18",
+      "close": 44.9,
+      "predictions": {
+        "5d": {
+          "xgb": -0.005060604773461819,
+          "lgb": -0.0037798839111361877,
+          "xgb_weight": 0.25,
+          "target_mode": "cross_sectional_excess",
+          "raw_ensemble": -0.004100064126717595,
+          "sentiment_adjustment": 0.0022157242506324823,
+          "ensemble": -0.001884339876085113
+        },
+        "10d": {
+          "xgb": -0.002348440233618021,
+          "lgb": -0.004803810067156774,
+          "xgb_weight": 0.75,
+          "target_mode": "cross_sectional_excess",
+          "raw_ensemble": -0.002962282692002709,
+          "sentiment_adjustment": 0.0015953214604553872,
+          "ensemble": -0.001366961231547322
+        },
+        "20d": {
+          "xgb": -0.0070075588300824165,
+          "lgb": -0.0011546168656428153,
+          "xgb_weight": 0.5,
+          "target_mode": "cross_sectional_excess",
+          "raw_ensemble": -0.004081087847862616,
+          "sentiment_adjustment": 0.0008862897002529929,
+          "ensemble": -0.003194798147609623
+        }
+      },
+      "sentiment": {
+        "score": 0.751637537060192,
+        "confidence": 0.11791450753237431,
+        "freshness": 0.2634961062175962,
+        "sector": null,
+        "components": {
+          "stock": {
+            "score": 0.9126824781321964,
+            "confidence": 0.45
+          },
+          "sector": {
+            "score": 0.0,
+            "confidence": 0.0
+          },
+          "market": {
+            "score": 0.5523444224835865,
+            "confidence": 1.0
+          }
+        }
+      },
+      "composite_return": -0.0021605657023178624,
+      "rsi_14": 68.30955468674304,
+      "direction": {
+        "5d": {
+          "prob_beat_median": 0.44913606970961795,
+          "confidence": 0.1017278605807641
+        },
+        "10d": {
+          "prob_beat_median": 0.4461521939759193,
+          "confidence": 0.10769561204816136
+        },
+        "20d": {
+          "prob_beat_median": 0.41528427873980356,
+          "confidence": 0.16943144252039288
+        }
+      },
+      "prob_beat_median": 0.4360815541795881,
+      "conviction": 0.1278368916408238,
+      "direction_call": "DOWN",
+      "horizon_agreement": true
+    },
+    {
+      "code": "688549",
+      "name": "中巨芯-U",
+      "market": "科创板",
+      "date": "2026-06-18",
+      "close": 34.77,
+      "predictions": {
+        "5d": {
+          "xgb": 0.008470000699162483,
+          "lgb": 0.013925115913169056,
+          "xgb_weight": 0.25,
+          "target_mode": "cross_sectional_excess",
+          "raw_ensemble": 0.012561337109667413,
+          "sentiment_adjustment": 0.002082513857689516,
+          "ensemble": 0.014643850967356929
+        },
+        "10d": {
+          "xgb": 0.0032060653902590275,
+          "lgb": 0.003251516768609388,
+          "xgb_weight": 0.75,
+          "target_mode": "cross_sectional_excess",
+          "raw_ensemble": 0.0032174282348466175,
+          "sentiment_adjustment": 0.0014994099775364515,
+          "ensemble": 0.004716838212383069
+        },
+        "20d": {
+          "xgb": -0.049630917608737946,
+          "lgb": -0.046148283246506626,
+          "xgb_weight": 0.5,
+          "target_mode": "cross_sectional_excess",
+          "raw_ensemble": -0.04788960042762229,
+          "sentiment_adjustment": 0.0008330055430758064,
+          "ensemble": -0.047056594884546485
+        }
+      },
+      "sentiment": {
+        "score": 0.7064488653535935,
+        "confidence": 0.11791448524145741,
+        "freshness": 0.2634960564054914,
+        "sector": null,
+        "components": {
+          "stock": {
+            "score": 0.8309777080768314,
+            "confidence": 0.45
+          },
+          "sector": {
+            "score": 0.0,
+            "confidence": 0.0
+          },
+          "market": {
+            "score": 0.5523444224835865,
+            "confidence": 1.0
+          }
+        }
+      },
+      "composite_return": -0.010775162774531142,
+      "rsi_14": 82.57817485272466,
+      "direction": {
+        "5d": {
+          "prob_beat_median": 0.46532113443273315,
+          "confidence": 0.0693577311345337
+        },
+        "10d": {
+          "prob_beat_median": 0.5158249888432163,
+          "confidence": 0.03164997768643252
+        },
+        "20d": {
+          "prob_beat_median": 0.34289534600573857,
+          "confidence": 0.31420930798852287
+        }
+      },
+      "prob_beat_median": 0.44030090170101477,
+      "conviction": 0.11939819659797046,
+      "direction_call": "DOWN",
+      "horizon_agreement": false,
+      "regime_risk": [
+        "rsi_extreme",
+        "parabolic_momentum",
+        "high_volatility"
+      ],
+      "low_confidence": true
+    },
+    {
+      "code": "688783",
+      "name": "西安奕材-U",
+      "market": "科创板",
+      "date": "2026-06-18",
+      "close": 50.39,
+      "predictions": {
+        "5d": {
+          "xgb": -0.0035467816051095724,
+          "lgb": 0.002049926488881477,
+          "xgb_weight": 0.25,
+          "target_mode": "cross_sectional_excess",
+          "raw_ensemble": 0.0006507494653837146,
+          "sentiment_adjustment": 0.0017564156299462424,
+          "ensemble": 0.0024071650953299568
+        },
+        "10d": {
+          "xgb": -0.011098056100308895,
+          "lgb": -0.0115886637790474,
+          "xgb_weight": 0.75,
+          "target_mode": "cross_sectional_excess",
+          "raw_ensemble": -0.011220708019993522,
+          "sentiment_adjustment": 0.0012646192535612942,
+          "ensemble": -0.009956088766432229
+        },
+        "20d": {
+          "xgb": -0.057041674852371216,
+          "lgb": -0.040943886331436544,
+          "xgb_weight": 0.5,
+          "target_mode": "cross_sectional_excess",
+          "raw_ensemble": -0.04899278059190388,
+          "sentiment_adjustment": 0.0007025662519784969,
+          "ensemble": -0.048290214339925384
+        }
+      },
+      "sentiment": {
+        "score": 0.5958270754780095,
+        "confidence": 0.11791445553474632,
+        "freshness": 0.2634959900217795,
+        "sector": null,
+        "components": {
+          "stock": {
+            "score": 0.6309645728472403,
+            "confidence": 0.45
+          },
+          "sector": {
+            "score": 0.0,
+            "confidence": 0.0
+          },
+          "market": {
+            "score": 0.5523444224835865,
+            "confidence": 1.0
+          }
+        }
+      },
+      "composite_return": -0.020001827662683543,
+      "rsi_14": 64.28079834618049,
+      "direction": {
+        "5d": {
+          "prob_beat_median": 0.4290967992768719,
+          "confidence": 0.14180640144625623
+        },
+        "10d": {
+          "prob_beat_median": 0.40546065287518757,
+          "confidence": 0.18907869424962487
+        },
+        "20d": {
+          "prob_beat_median": 0.3750413014140006,
+          "confidence": 0.2499173971719988
+        }
+      },
+      "prob_beat_median": 0.4014186376807759,
+      "conviction": 0.1971627246384482,
+      "direction_call": "DOWN",
+      "horizon_agreement": true,
+      "regime_risk": [
+        "parabolic_momentum",
+        "high_volatility"
+      ],
+      "low_confidence": true
+    },
+    {
+      "code": "688268",
+      "name": "华特气体",
+      "market": "科创板",
+      "date": "2026-06-18",
+      "close": 188.36,
+      "predictions": {
+        "5d": {
+          "xgb": -0.011365330778062344,
+          "lgb": -0.007515003818914601,
+          "xgb_weight": 0.25,
+          "target_mode": "cross_sectional_excess",
+          "raw_ensemble": -0.008477585558701536,
+          "sentiment_adjustment": 0.0004852604895597545,
+          "ensemble": -0.00799232506914178
+        },
+        "10d": {
+          "xgb": -0.025283396244049072,
+          "lgb": -0.029333522968427832,
+          "xgb_weight": 0.75,
+          "target_mode": "cross_sectional_excess",
+          "raw_ensemble": -0.026295927925143764,
+          "sentiment_adjustment": 0.0003493875524830232,
+          "ensemble": -0.02594654037266074
+        },
+        "20d": {
+          "xgb": -0.06987340748310089,
+          "lgb": -0.0680404956249256,
+          "xgb_weight": 0.5,
+          "target_mode": "cross_sectional_excess",
+          "raw_ensemble": -0.06895695155401324,
+          "sentiment_adjustment": 0.00019410419582390178,
+          "ensemble": -0.06876284735818934
+        }
+      },
+      "sentiment": {
+        "score": 0.164614387699862,
+        "confidence": 0.11791447791174119,
+        "freshness": 0.2634960400262373,
+        "sector": null,
+        "components": {
+          "stock": {
+            "score": -0.14870281212536993,
+            "confidence": 0.45
+          },
+          "sector": {
+            "score": 0.0,
+            "confidence": 0.0
+          },
+          "market": {
+            "score": 0.5523444224835865,
+            "confidence": 1.0
+          }
+        }
+      },
+      "composite_return": -0.03598862854547626,
+      "rsi_14": 62.73351339135817,
+      "direction": {
+        "5d": {
+          "prob_beat_median": 0.41935493813398883,
+          "confidence": 0.16129012373202234
+        },
+        "10d": {
+          "prob_beat_median": 0.3581859043355149,
+          "confidence": 0.2836281913289702
+        },
+        "20d": {
+          "prob_beat_median": 0.2306008797234993,
+          "confidence": 0.5387982405530014
+        }
+      },
+      "prob_beat_median": 0.3304419022808325,
+      "conviction": 0.33911619543833504,
+      "direction_call": "DOWN",
+      "horizon_agreement": true,
+      "regime_risk": [
+        "high_volatility"
+      ],
+      "low_confidence": true
+    },
+    {
+      "code": "920971",
+      "name": "天马新材",
+      "market": "北交所",
+      "date": "2026-06-18",
+      "close": 42.55,
+      "predictions": {
+        "5d": {
+          "xgb": -0.01801249198615551,
+          "lgb": -0.01885872357771526,
+          "xgb_weight": 0.25,
+          "target_mode": "cross_sectional_excess",
+          "raw_ensemble": -0.01864716567982532,
+          "sentiment_adjustment": 0.0009714898906425155,
+          "ensemble": -0.017675675789182804
+        },
+        "10d": {
+          "xgb": -0.03619462996721268,
+          "lgb": -0.03972864519695704,
+          "xgb_weight": 0.75,
+          "target_mode": "cross_sectional_excess",
+          "raw_ensemble": -0.03707813377464877,
+          "sentiment_adjustment": 0.0006994727212626111,
+          "ensemble": -0.036378661053386156
+        },
+        "20d": {
+          "xgb": -0.09861316531896591,
+          "lgb": -0.09605091923636815,
+          "xgb_weight": 0.5,
+          "target_mode": "cross_sectional_excess",
+          "raw_ensemble": -0.09733204227766704,
+          "sentiment_adjustment": 0.00038859595625700624,
+          "ensemble": -0.09694344632141003
+        }
+      },
+      "sentiment": {
+        "score": 0.3295573545492737,
+        "confidence": 0.11791451499799721,
+        "freshness": 0.2634961229005524,
+        "sector": null,
+        "components": {
+          "stock": {
+            "score": 0.14952740066296027,
+            "confidence": 0.45
+          },
+          "sector": {
+            "score": 0.0,
+            "confidence": 0.0
+          },
+          "market": {
+            "score": 0.5523444224835865,
+            "confidence": 1.0
+          }
+        }
+      },
+      "composite_return": -0.05248600127659931,
+      "rsi_14": 55.575773327844914,
+      "direction": {
+        "5d": {
+          "prob_beat_median": 0.3680231784234403,
+          "confidence": 0.2639536431531194
+        },
+        "10d": {
+          "prob_beat_median": 0.3666525524280172,
+          "confidence": 0.2666948951439656
+        },
+        "20d": {
+          "prob_beat_median": 0.2504725183500601,
+          "confidence": 0.49905496329987975
+        }
+      },
+      "prob_beat_median": 0.3259463857460472,
+      "conviction": 0.34810722850790565,
+      "direction_call": "DOWN",
+      "horizon_agreement": true,
+      "regime_risk": [
+        "high_volatility"
+      ],
+      "low_confidence": true
+    }
+  ]
+}

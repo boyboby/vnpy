@@ -1,0 +1,38 @@
+  scanned 250/2253 stocks, loaded 250
+  scanned 500/2253 stocks, loaded 500
+  scanned 750/2253 stocks, loaded 750
+  scanned 1000/2253 stocks, loaded 1000
+  scanned 1250/2253 stocks, loaded 1250
+  scanned 1500/2253 stocks, loaded 1492
+  scanned 1750/2253 stocks, loaded 1742
+  scanned 2000/2253 stocks, loaded 1977
+  scanned 2250/2253 stocks, loaded 2212
+Loaded 2215 stocks and 545,416 rows
+Building features...
+
+Merged OOF rows: 344,087
+
+[A] Single-horizon 5d classifier — precision vs selectivity:
+      top_5pct: 0.593  (n=17,278)
+      top_2pct: 0.611  (n=6,969)
+      top_1pct: 0.631  (n=3,515)
+    top_0.5pct: 0.638  (n=1,788)
+
+[B] Blended 3-horizon conviction — precision vs selectivity:
+      top_5pct: 0.585  (n=17,278)
+      top_2pct: 0.606  (n=6,969)
+      top_1pct: 0.625  (n=3,515)
+    top_0.5pct: 0.649  (n=1,788)
+
+[C] Blended + require 5/10/20d agreement — precision vs selectivity:
+    (agreement subset = 225,938 / 344,087 = 65.7%)
+      top_5pct: 0.594  (n=11,368)
+      top_2pct: 0.613  (n=4,595)
+      top_1pct: 0.628  (n=2,338)
+    top_0.5pct: 0.671  (n=1,206)
+
+[D] UP vs DOWN precision (agreement subset, top-1% conviction/day):
+      UP: 0.570  (n=1,120)
+    DOWN: 0.705  (n=1,289)
+
+Saved: output/precision_curve.json

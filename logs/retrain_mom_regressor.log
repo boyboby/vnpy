@@ -1,0 +1,33 @@
+  scanned 250/2253 stocks, loaded 250
+  scanned 500/2253 stocks, loaded 500
+  scanned 750/2253 stocks, loaded 750
+  scanned 1000/2253 stocks, loaded 1000
+  scanned 1250/2253 stocks, loaded 1250
+  scanned 1500/2253 stocks, loaded 1492
+  scanned 1750/2253 stocks, loaded 1742
+  scanned 2000/2253 stocks, loaded 1977
+  scanned 2250/2253 stocks, loaded 2212
+Loaded 2215 stocks and 545,399 rows
+Building stationary technical features...
+Feature matrix ready: 545,399 rows x 47 features
+
+Selecting future 5-trading-day return model
+  baseline    RankIC=+0.0738, top-decile excess=+0.0048, positive folds=4/4, xgb weight=1.00
+  regularized RankIC=+0.0782, top-decile excess=+0.0047, positive folds=4/4, xgb weight=1.00
+  shallow     RankIC=+0.0797, top-decile excess=+0.0043, positive folds=4/4, xgb weight=0.25
+  selected: shallow
+
+Selecting future 10-trading-day return model
+  baseline    RankIC=+0.0958, top-decile excess=+0.0103, positive folds=4/4, xgb weight=0.50
+  regularized RankIC=+0.0996, top-decile excess=+0.0106, positive folds=4/4, xgb weight=0.75
+  shallow     RankIC=+0.1015, top-decile excess=+0.0106, positive folds=4/4, xgb weight=0.75
+  selected: shallow
+
+Selecting future 20-trading-day return model
+  baseline    RankIC=+0.0919, top-decile excess=+0.0201, positive folds=4/4, xgb weight=0.25
+  regularized RankIC=+0.0961, top-decile excess=+0.0208, positive folds=4/4, xgb weight=0.50
+  shallow     RankIC=+0.0992, top-decile excess=+0.0205, positive folds=4/4, xgb weight=0.50
+  selected: shallow
+Backed up incumbent models to models_v14/backup_multi_horizon_20260616_112339
+
+Training complete in 210.3s

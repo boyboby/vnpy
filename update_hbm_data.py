@@ -12,7 +12,6 @@ from pathlib import Path
 
 import pandas as pd
 import requests
-import akshare as ak
 
 BASE_URL = "https://push2his.eastmoney.com/api/qt/stock/kline/get"
 TENCENT_URL = "https://qt.gtimg.cn/q="
@@ -130,6 +129,7 @@ def fetch_history(session, code, start_date, end_date, retries=4):
 
 
 def fetch_sina_history(code, start_date, end_date):
+    import akshare as ak  # lazy: only needed for the Sina fallback, keeps API startup light
     prefix = "bj" if code.startswith(("8", "92")) else ("sh" if code.startswith("6") else "sz")
     frame = ak.stock_zh_a_daily(
         symbol=f"{prefix}{code}",
@@ -143,17 +143,23 @@ def fetch_sina_history(code, start_date, end_date):
     frame["pctChg"] = frame["close"].pct_change().fillna(0) * 100
     records = []
     for _, row in frame.iterrows():
+        volume = float(row["volume"])
+        close = float(row["close"])
+        # Normalize to the units the models were trained on (Eastmoney source):
+        #   turnover: Sina returns a fraction (0.21 == 21%) -> ×100 to match percent.
+        #   amount:   Sina omits it -> approximate traded value as volume×close (consistent
+        #             scale for amount_ratio_20 / illiq_20, which are self-relative ratios).
         records.append({
             "date": pd.Timestamp(row["date"]).strftime("%Y-%m-%d"),
             "code": to_cache_code(code),
             "open": float(row["open"]),
-            "close": float(row["close"]),
+            "close": close,
             "high": float(row["high"]),
             "low": float(row["low"]),
-            "volume": float(row["volume"]),
-            "amount": 0.0,
+            "volume": volume,
+            "amount": volume * close,
             "pctChg": float(row["pctChg"]),
-            "turn": float(row.get("turnover", 0.0)),
+            "turn": float(row.get("turnover", 0.0)) * 100.0,
         })
     return records
 

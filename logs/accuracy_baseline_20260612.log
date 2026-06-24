@@ -1,0 +1,58 @@
+  scanned 250/2253 stocks, loaded 250
+  scanned 500/2253 stocks, loaded 500
+  scanned 750/2253 stocks, loaded 750
+  scanned 1000/2253 stocks, loaded 1000
+  scanned 1250/2253 stocks, loaded 1250
+  scanned 1500/2253 stocks, loaded 1492
+  scanned 1750/2253 stocks, loaded 1742
+  scanned 2000/2253 stocks, loaded 1977
+  scanned 2250/2253 stocks, loaded 2212
+Loaded 2215 stocks and 545,416 rows
+Building features...
+
+=== 5d horizon (n=377,312) ===
+  raw directional accuracy (sign of return): 0.475
+  beat-cross-sectional-median accuracy:      0.525
+  selective directional accuracy (|pred| top X% each day):
+    top_100pct: 0.475  (n=377,312)
+     top_50pct: 0.482  (n=188,703)
+     top_30pct: 0.487  (n=113,241)
+     top_19pct: 0.488  (n=75,534)
+      top_9pct: 0.493  (n=37,817)
+      top_5pct: 0.493  (n=18,943)
+  top-K precision (positive realized return):
+       top_5pct_positive: 0.484  (n=18,773)
+      top_10pct_positive: 0.490  (n=37,664)
+      top_20pct_positive: 0.489  (n=75,397)
+
+=== 10d horizon (n=368,403) ===
+  raw directional accuracy (sign of return): 0.466
+  beat-cross-sectional-median accuracy:      0.522
+  selective directional accuracy (|pred| top X% each day):
+    top_100pct: 0.466  (n=368,403)
+     top_50pct: 0.472  (n=184,247)
+     top_30pct: 0.476  (n=110,566)
+     top_19pct: 0.481  (n=73,749)
+      top_9pct: 0.483  (n=36,920)
+      top_5pct: 0.479  (n=18,497)
+  top-K precision (positive realized return):
+       top_5pct_positive: 0.483  (n=18,331)
+      top_10pct_positive: 0.491  (n=36,772)
+      top_20pct_positive: 0.491  (n=73,617)
+
+=== 20d horizon (n=350,583) ===
+  raw directional accuracy (sign of return): 0.486
+  beat-cross-sectional-median accuracy:      0.506
+  selective directional accuracy (|pred| top X% each day):
+    top_100pct: 0.486  (n=350,583)
+     top_50pct: 0.488  (n=175,335)
+     top_30pct: 0.485  (n=105,217)
+     top_19pct: 0.481  (n=70,179)
+      top_9pct: 0.479  (n=35,131)
+      top_5pct: 0.485  (n=17,605)
+  top-K precision (positive realized return):
+       top_5pct_positive: 0.474  (n=17,447)
+      top_10pct_positive: 0.468  (n=34,989)
+      top_20pct_positive: 0.470  (n=70,056)
+
+Saved: output/accuracy_baseline.json

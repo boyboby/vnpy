@@ -1,0 +1,81 @@
+{
+  "type": "stock",
+  "code": "300475",
+  "name": "香农芯创",
+  "result": {
+    "code": "300475",
+    "name": "香农芯创",
+    "market": "创业板",
+    "date": "2026-06-12",
+    "close": 187.5,
+    "predictions": {
+      "5d": {
+        "xgb": -0.007236919831484556,
+        "lgb": -0.0034315893941462908,
+        "xgb_weight": 1.0,
+        "target_mode": "cross_sectional_excess",
+        "raw_ensemble": -0.007236919831484556,
+        "sentiment_adjustment": 0.002786515019946192,
+        "ensemble": -0.004450404811538364
+      },
+      "10d": {
+        "xgb": -0.00666453642770648,
+        "lgb": 0.00042108345386900775,
+        "xgb_weight": 0.75,
+        "target_mode": "cross_sectional_excess",
+        "raw_ensemble": -0.004893131457312608,
+        "sentiment_adjustment": 0.002006290814361258,
+        "ensemble": -0.00288684064295135
+      },
+      "20d": {
+        "xgb": 0.037111103534698486,
+        "lgb": 0.050824226809033,
+        "xgb_weight": 1.0,
+        "target_mode": "cross_sectional_excess",
+        "raw_ensemble": 0.037111103534698486,
+        "sentiment_adjustment": 0.0011146060079784768,
+        "ensemble": 0.03822570954267696
+      }
+    },
+    "sentiment": {
+      "score": 0.412468571437468,
+      "confidence": 0.27022810588793084,
+      "freshness": 0.603861689135041,
+      "sector": null,
+      "components": {
+        "stock": {
+          "score": 0.654319361431834,
+          "confidence": 0.45
+        },
+        "sector": {
+          "score": 0.0,
+          "confidence": 0.0
+        },
+        "market": {
+          "score": 0.11317821881944014,
+          "confidence": 1.0
+        }
+      }
+    },
+    "composite_return": 0.00997777175191591,
+    "rsi_14": 42.21289026785559,
+    "direction": {
+      "5d": {
+        "prob_beat_median": 0.3405590658780755,
+        "confidence": 0.318881868243849
+      },
+      "10d": {
+        "prob_beat_median": 0.4333081341956616,
+        "confidence": 0.13338373160867678
+      },
+      "20d": {
+        "prob_beat_median": 0.46515841341784236,
+        "confidence": 0.06968317316431527
+      }
+    },
+    "prob_beat_median": 0.41066341357334357,
+    "conviction": 0.17867317285331286,
+    "direction_call": "DOWN",
+    "horizon_agreement": true
+  }
+}

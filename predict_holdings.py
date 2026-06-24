@@ -9,9 +9,9 @@ from multi_horizon_predict import HOLDINGS, load_horizon_weights, load_models, p
 from sentiment_overlay import load_sentiment_context
 
 HOLDING_NAMES = {
-    "688549": "中巨芯",
-    "688783": "西安奕材",
-    "920971": "天马新材",
+    "300302": "同有科技",
+    "688262": "国芯科技",
+    "300975": "商络电子",
 }
 
 

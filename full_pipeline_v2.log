@@ -1,82 +1,0 @@
-======================================================================
-🚀 全流程v2: 鲁棒版
-======================================================================
-
-📋 Step 1: 获取5个概念板块股票...
-  ⚠️ 概念文件不全, 从akshare获取...
-    重试 1/3: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without ...等待5秒
-    重试 2/3: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without ...等待10秒
-    ❌ 最终失败: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without
-  ✅ 人工智能: 0 只
-    重试 1/3: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without ...等待5秒
-    重试 2/3: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without ...等待10秒
-    ❌ 最终失败: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without
-  ✅ 固态电池: 0 只
-    重试 1/3: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without ...等待5秒
-    重试 2/3: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without ...等待10秒
-    ❌ 最终失败: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without
-  ✅ 存储芯片: 0 只
-    重试 1/3: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without ...等待5秒
-    重试 2/3: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without ...等待10秒
-  0%|          | 0/4 [00:00<?, ?it/s] 25%|██▌       | 1/4 [00:00<00:00,  3.32it/s] 50%|█████     | 2/4 [00:00<00:00,  3.65it/s] 75%|███████▌  | 3/4 [00:00<00:00,  3.76it/s]                                                 ❌ 最终失败: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without
-    重试 1/3: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without ...等待5秒
-    重试 2/3: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without ...等待10秒
-    ❌ 最终失败: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without
-    重试 1/3: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without ...等待5秒
-  0%|          | 0/4 [00:00<?, ?it/s] 25%|██▌       | 1/4 [00:00<00:00,  3.89it/s] 50%|█████     | 2/4 [00:00<00:00,  3.93it/s] 75%|███████▌  | 3/4 [00:00<00:00,  3.65it/s]                                                 重试 2/3: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without ...等待10秒
-    ❌ 最终失败: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without
-    重试 1/3: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without ...等待5秒
-    重试 2/3: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without ...等待10秒
-    ❌ 最终失败: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without
-  ✅ 机器人: 0 只
-    重试 1/3: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without ...等待5秒
-  0%|          | 0/4 [00:00<?, ?it/s] 25%|██▌       | 1/4 [00:00<00:01,  2.53it/s]                                                 重试 2/3: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without ...等待10秒
-    ❌ 最终失败: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without
-  ✅ 高带宽内存: 0 只
-
-  📊 5个概念合计(去重): 0 只
-
-📋 Step 2: 构建全量股票池...
-  从 full_stock_pool.txt 加载...
-  ✅ 股票池: 2253 只 (创/科/北交所, 剔除ST)
-     其中 北交所: 311 只
-
-📋 Step 3: 筛选预测池 (股票池 ∩ 概念) ...
-  📊 预测池: 0 只
-     创业板:0 科创板:0 北交所:0
-  💾 已保存: predict_stock_pool.txt
-  💾 concept_人工智能.txt: 0 只
-  💾 concept_固态电池.txt: 0 只
-  💾 concept_存储芯片.txt: 0 只
-  💾 concept_机器人.txt: 0 只
-  💾 concept_高带宽内存.txt: 0 只
-
-📥 Step 4: 更新数据...
-  创/科创: 0 + 北交所: 0
-✅ 配置文件加载成功（优化版 v11.0）
-login success!
-✅ baostock 登录成功
-  ✅ 创/科创: 0/0 | 0秒
-logout success!
-✅ baostock 已登出
-
-🔮 Step 5: 批量预测...
-login success!
-✅ baostock 登录成功
-  ✅ 预测完成: 0/0 | 0秒
-logout success!
-✅ baostock 已登出
-
-======================================================================
-📊 预测结果
-======================================================================
-
-🔥 TOP 20
-
-======================================================================
-🏆 🏆 🏆  最值得买入 2 支  🏆 🏆 🏆
-======================================================================
-
-======================================================================
-✅ 完成! 股票池2253→预测池0→成功0
-======================================================================

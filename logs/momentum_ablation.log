@@ -1,0 +1,20 @@
+  scanned 250/2253 stocks, loaded 250
+  scanned 500/2253 stocks, loaded 500
+  scanned 750/2253 stocks, loaded 750
+  scanned 1000/2253 stocks, loaded 1000
+  scanned 1250/2253 stocks, loaded 1250
+  scanned 1500/2253 stocks, loaded 1492
+  scanned 1750/2253 stocks, loaded 1742
+  scanned 2000/2253 stocks, loaded 1977
+  scanned 2250/2253 stocks, loaded 2212
+Loaded 2215 stocks and 545,399 rows
+Building features...
+Added momentum features: ['up_day_ratio_20', 'limit_up_count_20', 'consec_up_streak', 'mom_accel_10', 'turn_surge_60', 'range_expansion_20']
+
+horizon config          overall IC   hi-mom IC  hi-mom dir-acc        n
+5d    base                0.0726      0.0746          0.5280    10382
+5d    +momentum           0.0796      0.0513          0.5222     9280
+10d    base                0.0645      0.0684          0.5267    10073
+10d    +momentum           0.1010      0.0806          0.5320     8934
+20d    base                0.0645      0.0797          0.5338     8790
+20d    +momentum           0.0992      0.0762          0.5292     7566

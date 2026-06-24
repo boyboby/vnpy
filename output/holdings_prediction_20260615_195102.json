@@ -1,0 +1,136 @@
+{
+  "generated_at": "2026-06-15T19:51:02",
+  "objective": "future 5/10/20 trading-day model-selected absolute/excess return scores",
+  "target_modes": {
+    "5d": "cross_sectional_excess",
+    "10d": "cross_sectional_excess",
+    "20d": "cross_sectional_excess"
+  },
+  "horizon_weights": {
+    "5": 0.35625797105777995,
+    "10": 0.3172810205010918,
+    "20": 0.32646100844112824
+  },
+  "sentiment_parameters": {
+    "source": "sentiment_scores.json",
+    "generated_at": "2026-06-15T19:46:32"
+  },
+  "holdings": [
+    {
+      "code": "688120",
+      "name": "华海清科",
+      "market": "科创板",
+      "date": "2026-06-15",
+      "close": 199.33,
+      "predictions": {
+        "5d": {
+          "xgb": 0.02575111575424671,
+          "lgb": 0.013855547975115026,
+          "xgb_weight": 1.0,
+          "target_mode": "cross_sectional_excess",
+          "raw_ensemble": 0.02575111575424671,
+          "sentiment_adjustment": 0.008297424503620731,
+          "ensemble": 0.034048540257867445
+        },
+        "10d": {
+          "xgb": 0.05625623092055321,
+          "lgb": 0.0223423669006126,
+          "xgb_weight": 0.75,
+          "target_mode": "cross_sectional_excess",
+          "raw_ensemble": 0.04777776491556805,
+          "sentiment_adjustment": 0.005974145642606926,
+          "ensemble": 0.05375191055817498
+        },
+        "20d": {
+          "xgb": 0.08110295981168747,
+          "lgb": 0.038481428249330665,
+          "xgb_weight": 1.0,
+          "target_mode": "cross_sectional_excess",
+          "raw_ensemble": 0.08110295981168747,
+          "sentiment_adjustment": 0.0033189698014482925,
+          "ensemble": 0.08442192961313576
+        }
+      },
+      "sentiment": {
+        "score": 0.7422062802670429,
+        "confidence": 0.4471761947708311,
+        "freshness": 0.9992764128957119,
+        "sector": null,
+        "components": {
+          "stock": {
+            "score": 0.8956300037284218,
+            "confidence": 0.45
+          },
+          "sector": {
+            "score": 0.0,
+            "confidence": 0.0
+          },
+          "market": {
+            "score": 0.5523444224835865,
+            "confidence": 1.0
+          }
+        }
+      },
+      "composite_return": 0.05674499318157841,
+      "rsi_14": 43.628633803733436
+    },
+    {
+      "code": "688549",
+      "name": "中巨芯",
+      "market": "科创板",
+      "date": "2026-06-15",
+      "close": 27.02,
+      "predictions": {
+        "5d": {
+          "xgb": -0.003278465010225773,
+          "lgb": -0.020143001921490405,
+          "xgb_weight": 1.0,
+          "target_mode": "cross_sectional_excess",
+          "raw_ensemble": -0.003278465010225773,
+          "sentiment_adjustment": 0.007897678214039014,
+          "ensemble": 0.004619213203813241
+        },
+        "10d": {
+          "xgb": 0.021819788962602615,
+          "lgb": -0.01935831942447147,
+          "xgb_weight": 0.75,
+          "target_mode": "cross_sectional_excess",
+          "raw_ensemble": 0.011525261865834094,
+          "sentiment_adjustment": 0.005686328314108089,
+          "ensemble": 0.017211590179942185
+        },
+        "20d": {
+          "xgb": 0.0206772368401289,
+          "lgb": -0.05416071104088695,
+          "xgb_weight": 1.0,
+          "target_mode": "cross_sectional_excess",
+          "raw_ensemble": 0.0206772368401289,
+          "sentiment_adjustment": 0.0031590712856156052,
+          "ensemble": 0.023836308125744506
+        }
+      },
+      "sentiment": {
+        "score": 0.7064488653535935,
+        "confidence": 0.44717621338869573,
+        "freshness": 0.9992764544998787,
+        "sector": null,
+        "components": {
+          "stock": {
+            "score": 0.8309777080768314,
+            "confidence": 0.45
+          },
+          "sector": {
+            "score": 0.0,
+            "confidence": 0.0
+          },
+          "market": {
+            "score": 0.5523444224835865,
+            "confidence": 1.0
+          }
+        }
+      },
+      "composite_return": 0.01488816760885645,
+      "rsi_14": 72.77947932228594
+    }
+  ]
+}

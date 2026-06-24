@@ -1,0 +1,15 @@
+  scanned 250/2253 stocks, loaded 250
+  scanned 500/2253 stocks, loaded 500
+  scanned 750/2253 stocks, loaded 750
+  scanned 1000/2253 stocks, loaded 1000
+  scanned 1250/2253 stocks, loaded 1250
+  scanned 1500/2253 stocks, loaded 1492
+  scanned 1750/2253 stocks, loaded 1742
+  scanned 2000/2253 stocks, loaded 1977
+  scanned 2250/2253 stocks, loaded 2212
+Loaded 2215 stocks and 545,399 rows
+Building features...
+5d: overall=0.527  top5%conf=0.589  top19%conf=0.565
+10d: overall=0.528  top5%conf=0.603  top19%conf=0.578
+20d: overall=0.522  top5%conf=0.639  top19%conf=0.580
+Saved direction models + models_v14/meta_direction.json
