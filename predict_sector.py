@@ -37,22 +37,27 @@ def load_sector_models():
     meta = SECTOR_MODEL_DIR / "meta_sector.json"
     if not meta.exists():
         return None
-    models = {"meta": json.loads(meta.read_text(encoding="utf-8")),
+    m = json.loads(meta.read_text(encoding="utf-8"))
+    models = {"meta": m, "format": m.get("format", "v1"),
               "features": joblib.load(SECTOR_MODEL_DIR / "feature_cols_sector.joblib")}
-    for days in HORIZONS:
-        models[days] = {
-            "xgb": joblib.load(SECTOR_MODEL_DIR / f"xgb_{days}d.joblib"),
-            "lgb": joblib.load(SECTOR_MODEL_DIR / f"lgb_{days}d.joblib"),
-            "scaler": joblib.load(SECTOR_MODEL_DIR / f"scaler_{days}d.joblib"),
-            "dir_xgb": joblib.load(SECTOR_MODEL_DIR / f"dir_xgb_{days}d.joblib"),
-            "dir_lgb": joblib.load(SECTOR_MODEL_DIR / f"dir_lgb_{days}d.joblib"),
-            "dir_scaler": joblib.load(SECTOR_MODEL_DIR / f"dir_scaler_{days}d.joblib"),
-        }
+    if models["format"] == "v2":
+        for days in HORIZONS:
+            models[days] = joblib.load(SECTOR_MODEL_DIR / f"ensemble_{days}d.joblib")
+    else:
+        for days in HORIZONS:
+            models[days] = {
+                "xgb": joblib.load(SECTOR_MODEL_DIR / f"xgb_{days}d.joblib"),
+                "lgb": joblib.load(SECTOR_MODEL_DIR / f"lgb_{days}d.joblib"),
+                "scaler": joblib.load(SECTOR_MODEL_DIR / f"scaler_{days}d.joblib"),
+                "dir_xgb": joblib.load(SECTOR_MODEL_DIR / f"dir_xgb_{days}d.joblib"),
+                "dir_lgb": joblib.load(SECTOR_MODEL_DIR / f"dir_lgb_{days}d.joblib"),
+                "dir_scaler": joblib.load(SECTOR_MODEL_DIR / f"dir_scaler_{days}d.joblib"),
+            }
     return models
 
 
 def compute_sector_context(universe_codes):
-    """Latest-date sector aggregates across the semi universe + per-stock latest mom for sec_rel."""
+    """Latest-date sector aggregates across the semi universe (covers v1 + v2 ext features)."""
     latest_rows = []
     for code in universe_codes:
         df = load_history(code)
@@ -63,8 +68,9 @@ def compute_sector_context(universe_codes):
         if pd.isna(row.get("mom_20")) or pd.isna(row.get("mom_5")) or pd.isna(row.get("ret_1d")):
             continue
         latest_rows.append({"code": code, "date": pd.Timestamp(row["date"]).date(),
-                            "mom_5": float(row["mom_5"]), "mom_20": float(row["mom_20"]),
-                            "ret_1d": float(row["ret_1d"])})
+                            "mom_5": float(row["mom_5"]), "mom_10": float(row.get("mom_10", np.nan)),
+                            "mom_20": float(row["mom_20"]), "ret_1d": float(row["ret_1d"]),
+                            "vol_20d": float(row.get("vol_20d", np.nan))})
     frame = pd.DataFrame(latest_rows)
     # use the dominant latest date for a coherent cross-section
     dom = frame["date"].mode().iloc[0]
@@ -73,34 +79,57 @@ def compute_sector_context(universe_codes):
         "date": dom,
         "n": len(cs),
         "sec_mom_mean_5": float(cs["mom_5"].mean()),
+        "sec_mom_mean_10": float(cs["mom_10"].mean()),
         "sec_mom_mean_20": float(cs["mom_20"].mean()),
         "sec_breadth_up": float((cs["ret_1d"] > 0).mean()),
+        "sec_breadth_up_20": float((cs["mom_20"] > 0).mean()),
+        "sec_vol_20": float(cs["vol_20d"].mean()),
     }
 
 
+def _build_feature_values(latest, feats, sector_ctx):
+    """Assemble the model's feature vector from a stock's latest bar + sector context."""
+    base = latest[FEATURES].to_dict()
+    mom_5 = float(latest["mom_5"]); mom_20 = float(latest["mom_20"])
+    sec = {
+        "sec_mom_mean_5": sector_ctx["sec_mom_mean_5"],
+        "sec_mom_mean_10": sector_ctx.get("sec_mom_mean_10", np.nan),
+        "sec_mom_mean_20": sector_ctx["sec_mom_mean_20"],
+        "sec_breadth_up": sector_ctx["sec_breadth_up"],
+        "sec_breadth_up_20": sector_ctx.get("sec_breadth_up_20", np.nan),
+        "sec_vol_20": sector_ctx.get("sec_vol_20", np.nan),
+        "sec_rel_5": mom_5 - sector_ctx["sec_mom_mean_5"],
+        "sec_rel_20": mom_20 - sector_ctx["sec_mom_mean_20"],
+    }
+    base.update(sec)
+    return np.array([[base[f] for f in feats]], dtype=float)
+
+
 def predict_sector_timing(code, sector_models, sector_ctx):
-    """Absolute-return + P(up) sector-timing prediction for one semi stock."""
+    """Absolute-return + P(up) sector-timing prediction for one semi stock (v1 or v2 ensemble)."""
     df = load_history(code)
     if df is None or len(df) < 40:
         return None
     df = calc_features(df)
     latest = df.iloc[-1]
-    base = latest[FEATURES].to_dict()
-    base["sec_mom_mean_5"] = sector_ctx["sec_mom_mean_5"]
-    base["sec_mom_mean_20"] = sector_ctx["sec_mom_mean_20"]
-    base["sec_breadth_up"] = sector_ctx["sec_breadth_up"]
-    base["sec_rel_20"] = float(latest["mom_20"]) - sector_ctx["sec_mom_mean_20"]
     feats = sector_models["features"]
-    values = np.array([[base[f] for f in feats]], dtype=float)
+    values = _build_feature_values(latest, feats, sector_ctx)
     if not np.isfinite(values).all():
         return None
     out = {}
     for days in HORIZONS:
         m = sector_models[days]
-        rs = m["scaler"].transform(values)
-        ret = 0.5 * float(m["xgb"].predict(rs)[0]) + 0.5 * float(m["lgb"].predict(rs)[0])
-        ds = m["dir_scaler"].transform(values)
-        prob = 0.5 * float(m["dir_xgb"].predict_proba(ds)[0, 1]) + 0.5 * float(m["dir_lgb"].predict_proba(ds)[0, 1])
+        if sector_models.get("format") == "v2":
+            rs = m["scaler"].transform(values)
+            ret = sum(w * float(est.predict(rs)[0])
+                      for (nm, est), w in zip(m["reg_estimators"], m["reg_weights"]))
+            prob = sum(w * float(est.predict_proba(rs)[0, 1])
+                       for (nm, est), w in zip(m["cls_estimators"], m["cls_weights"]))
+        else:
+            rs = m["scaler"].transform(values)
+            ret = 0.5 * float(m["xgb"].predict(rs)[0]) + 0.5 * float(m["lgb"].predict(rs)[0])
+            ds = m["dir_scaler"].transform(values)
+            prob = 0.5 * float(m["dir_xgb"].predict_proba(ds)[0, 1]) + 0.5 * float(m["dir_lgb"].predict_proba(ds)[0, 1])
         out[f"{days}d"] = {"abs_return": ret, "prob_up": prob}
     weights = {5: 0.25, 10: 0.35, 20: 0.40}
     prob_w = sum(out[f"{d}d"]["prob_up"] * weights[d] for d in HORIZONS)
