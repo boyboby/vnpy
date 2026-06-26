@@ -1,0 +1,11 @@
+{
+  "requested_end_date": "2026-06-26",
+  "updated_at": "2026-06-26T15:36:56",
+  "pool_size": 2253,
+  "success_count": 2253,
+  "failed_count": 0,
+  "latest_date_distribution": {
+    "2026-06-26": 2253
+  },
+  "failures": []
+}
